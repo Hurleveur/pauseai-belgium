@@ -1,5 +1,5 @@
 # Rebuild the site daily so the events list (fetched from Luma at build time) stays current.
-# Needs the repo secret NETLIFY_BUILD_HOOK (Netlify: Site configuration > Build hooks).
+# Needs the repo secret NETLIFY_BUILD_HOOK (Netlify: Project configuration > Developer settings > Continuous deployment > Build hooks).
 name: Daily rebuild
 on:
   schedule:
