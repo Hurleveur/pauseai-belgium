@@ -23,7 +23,7 @@ jobs:
       - name: Translate
         env:
           DEEPL_API_KEY: ${{ secrets.DEEPL }}
-        run: node scripts/translate.ts
+        run: node scripts/translate.ts && npx prettier --write src/content/nl src/content/fr
       - name: Commit drafts
         run: |
           git add src/content/nl src/content/fr
