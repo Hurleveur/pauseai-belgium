@@ -6,6 +6,7 @@ import { decide, hashOf, protect, restore, translateDoc } from './translate.ts';
 const sample = `---
 title: Join us
 lead: 'Worried about AI?'
+date: June 2026
 cta_href: /en/join/
 image: /images/a.jpg
 ---
@@ -31,10 +32,11 @@ test('translates text and keeps markdown, urls and non-text fields', async () =>
 		`---
 title: JOIN US
 lead: 'WORRIED ABOUT AI?'
+date: june 2026
 cta_href: /nl/join/
 image: /images/a.jpg
 machine_translated: true
-translated_from: "${hashOf(sample)}"
+translated_from: ${hashOf(sample)}
 ---
 
 ## WHAT WE DO

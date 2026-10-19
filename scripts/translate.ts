@@ -8,7 +8,7 @@ import { parseDocument, visit, isScalar } from 'yaml';
 
 export type Translate = (texts: string[]) => Promise<string[]>;
 
-// Frontmatter fields read by visitors; everything else (urls, images, dates, names) is kept as is.
+// Frontmatter fields read by visitors; everything else (urls, images, type) is kept as is.
 const textKeys = new Set([
 	'title',
 	'lead',
@@ -21,7 +21,9 @@ const textKeys = new Set([
 	'date',
 	'alt',
 	'caption',
-	'quote'
+	'quote',
+	'by',
+	'author'
 ]);
 const hrefKeys = new Set(['cta_href', 'link_href']);
 
@@ -100,7 +102,8 @@ export async function translateDoc(source: string, lang: string, translate: Tran
 			const k = isScalar(pair.key) ? String(pair.key.value) : '';
 			const v = pair.value;
 			if (!isScalar(v) || typeof v.value !== 'string') return;
-			if (textKeys.has(k)) add(v.value, (s) => (v.value = s));
+			// Dutch and French months are lowercase; DeepL capitalises a date that starts with one.
+			if (textKeys.has(k)) add(v.value, (s) => (v.value = k === 'date' ? s.toLowerCase() : s));
 			if (hrefKeys.has(k)) v.value = localizeHref(v.value, lang);
 		}
 	});
