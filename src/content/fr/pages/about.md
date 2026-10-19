@@ -3,7 +3,7 @@ title: À propos de nous
 lead: Un groupe de bénévoles à Bruxelles et dans toute la Belgique qui souhaitent que l'humanité garde le contrôle de son avenir.
 description: Qui est PauseAI Belgium, comment nous fonctionnons et ce que nous avons accompli jusqu’à présent.
 machine_translated: true
-translated_from: 09dc168d1736
+translated_from: 2f5dfcea0af4
 ---
 
 PauseAI Belgium est la section belge de [PauseAI](https://pauseai.info/about), un mouvement citoyen international qui demande une pause dans le développement des systèmes d’IA les plus puissants jusqu’à ce que l’on sache comment les rendre sûrs. Certains d’entre nous travaillent dans le domaine de l’IA, de la cybersécurité ou de la politique européenne ; beaucoup d’autres n’y travaillent pas. Personne n’est rémunéré.
@@ -12,20 +12,20 @@ Nous sommes indépendants de tout parti politique, pacifiques et non violents. N
 
 ## Notre fonctionnement
 
-**Nous partons des faits.** Une affirmation exagérée coûte plus cher à un mouvement que dix affirmations correctes ne lui rapportent. Nous vérifions chaque chiffre que nous utilisons par rapport à sa source et nous y ajoutons un lien.
+**Nous partons des faits.** Une affirmation exagérée coûte plus cher à un mouvement que dix affirmations correctes ne lui rapportent. Nous vérifions chaque chiffre que nous utilisons à sa source et nous renvoyons vers elle.
 
 **Nous commençons par écouter.** Les gens abordent cette question pour diverses raisons : leur travail, leur vie privée, les deepfakes, la consommation énergétique des centres de données, leurs enfants. Ces inquiétudes sont réelles. Nous les prenons au sérieux, puis nous montrons en quoi elles sont liées au risque plus général de perdre totalement le contrôle de l’IA.
 
-**Nous montrons l’exemple.** Les mentalités évoluent lorsque les gens voient d’autres personnes agir, plutôt que lorsqu’ils entendent une plainte de plus. Quelques personnes qui s’engagent, calmement et régulièrement, changent ce qu’il est considéré comme normal d’évoquer.
+**Nous montrons l’exemple.** Les mentalités évoluent lorsque les gens voient d’autres personnes agir, plutôt que lorsqu’ils entendent une plainte de plus. Quelques personnes qui s’engagent, calmement et régulièrement, changent ce qui paraît normal d’évoquer.
 
 **Nous utilisons la démocratie telle qu’elle est censée l’être.** Les lois sont l’expression de la volonté du peuple consignée par écrit. Les responsables politiques agissent lorsqu’ils constatent que leurs électeurs se sentent concernés, et c’est à nous de leur montrer que c’est le cas. Pas besoin d’être un militant pour y parvenir : un simple e-mail adressé à votre représentant fait déjà la différence.
 
-**Nous travaillons en collaboration avec d’autres acteurs.** Nous avons rejoint la [pétition WeMove Europe](https://action.wemove.eu/sign/2026-08-rogue-AI-petition-EN) lancée avec PauseAI, que plus de 60 000 personnes à travers l’Europe ont signée au cours de ses premières semaines. Nous restons en contact avec les sections de PauseAI en France et au Royaume-Uni, ainsi qu’avec d’autres groupes œuvrant pour la sécurité de l’IA à Bruxelles.
+**Nous travaillons avec d’autres.** Nous avons rejoint la [pétition WeMove Europe](https://action.wemove.eu/sign/2026-08-rogue-AI-petition-EN) lancée avec PauseAI, que plus de 60 000 personnes à travers l’Europe ont signée au cours de ses premières semaines. Nous restons en contact avec les sections de PauseAI en France et au Royaume-Uni, ainsi qu’avec d’autres groupes œuvrant pour la sécurité de l’IA à Bruxelles.
 
 ## Ce que nous avons réalisé
 
-- **Depuis juillet 2026**, une réunion téléphonique hebdomadaire, ouverte à tous les membres.
-- **Été 2026 :** nous avons contribué à la rédaction d’une lettre adressée aux députés européens au sujet de l’incident impliquant OpenAI et Hugging Face, leur demandant d’interroger la Commission sur la question de savoir si la loi sur l’IA (AI Act) s’applique à ce cas et de signer la [Déclaration sur la superintelligence](https://superintelligence-statement.org/).
+- **Depuis juillet 2026**, un appel hebdomadaire, ouverte à tous les membres.
+- **Été 2026 :** nous avons contribué à la rédaction d’une lettre adressée aux députés européens au sujet de l’incident impliquant OpenAI et Hugging Face, leur demandant d’interroger la Commission européenne sur la question de savoir si le règlement sur l’IA s’applique à ce cas et de signer la [Déclaration sur la superintelligence](https://superintelligence-statement.org/).
 - **Septembre 2026 :** certains d’entre nous se sont rendus à la PauseCon à Londres, où des sections de nombreux pays se sont formées ensemble et ont rencontré des députés britanniques.
 - **21 septembre 2026 :** une manifestation rassemblant plus de 30 personnes devant le Parlement européen, dans le cadre d’une semaine d’action PauseAI organisée à l’échelle mondiale. Deux journalistes étaient présents.
 - **11 octobre 2026 :** nous avons distribué 750 tracts lors de la Marche pour le climat à Bruxelles.
@@ -34,10 +34,10 @@ Nous sommes indépendants de tout parti politique, pacifiques et non violents. N
 
 Tout est coordonné lors d'une visioconférence hebdomadaire et via un groupe de discussion. Deux groupes de travail assurent l'essentiel du travail :
 
-- **Députés européens et responsables politiques** : écrire aux députés européens belges et aux membres du Parlement, et nouer des relations avec eux au fil du temps. [Comment vous pouvez nous aider](/fr/meps/).
-- **Événements** : manifestations, stands, distribution de tracts et une rencontre mensuelle en présentiel que nous organisons désormais le week-end.
+- **Députés européens et responsables politiques** : écrire aux députés européens belges et aux parlementaires, et nouer des relations avec eux au fil du temps. [Comment vous pouvez nous aider](/fr/meps/).
+- **Événements** : manifestations, stands, [distribution de tracts](/fr/flyers/) et une rencontre mensuelle en présentiel que nous lançons le week-end.
 
-Chaque membre s'implique en fonction de son temps disponible et de ses compétences. Certains participent à une manifestation par an, d'autres rédigent des e-mails chaque semaine, traduisent, prennent des photos ou animent nos réseaux sociaux.
+Chaque membre s'implique en fonction de son temps disponible et de ses compétences. Certains viennent à une manifestation par an, d'autres rédigent des e-mails chaque semaine, traduisent, prennent des photos ou animent nos réseaux sociaux.
 
 ## Nous contacter
 

@@ -3,42 +3,42 @@ title: Over ons
 lead: Een groep vrijwilligers in Brussel en in heel België die ervoor wil zorgen dat de mensheid de regie over haar toekomst behoudt.
 description: Wie PauseAI Belgium is, hoe wij te werk gaan en wat wij tot nu toe hebben gedaan.
 machine_translated: true
-translated_from: 09dc168d1736
+translated_from: 2f5dfcea0af4
 ---
 
-PauseAI Belgium is de Belgische afdeling van [PauseAI](https://pauseai.info/about), een internationale grassrootsbeweging die oproept tot een pauze in de ontwikkeling van de krachtigste AI-systemen totdat wij weten hoe wij deze veilig kunnen maken. Sommigen van ons zijn werkzaam in de AI-sector, op het gebied van cyberbeveiliging of in het EU-beleid; velen van ons zijn dat niet. Niemand wordt hiervoor betaald.
+PauseAI Belgium is de Belgische afdeling van [PauseAI](https://pauseai.info/about), een internationale grassrootsbeweging die oproept tot een pauze in de ontwikkeling van de krachtigste AI-systemen totdat wij weten hoe wij deze veilig kunnen maken. Sommigen van ons werken in AI, cyberbeveiliging of EU-beleid; velen niet. Niemand wordt hiervoor betaald.
 
-Wij zijn onafhankelijk van welke politieke partij dan ook, vreedzaam en geweldloos. Wij zijn niet tegen AI: wij maken zelf gebruik van AI-tools. Wij verzetten ons tegen één wedloop, namelijk de wedloop om systemen te bouwen die krachtiger zijn dan wijzelf, voordat iemand weet hoe deze te beheersen.
+Wij zijn onafhankelijk van welke politieke partij dan ook, vreedzaam en geweldloos. Wij zijn niet tegen AI: wij maken zelf gebruik van AI-tools. Wij verzetten ons tegen één wedloop: de race om systemen te bouwen die krachtiger zijn dan wijzelf, voordat iemand weet hoe ze te beheersen.
 
 ## Hoe wij te werk gaan
 
-**Wij gaan uit van feiten.** Eén overdreven bewering kost een beweging meer dan tien correcte beweringen haar opleveren. Wij toetsen elk cijfer dat wij gebruiken aan de bron en vermelden de link ernaar.
+**Wij gaan uit van feiten.** Eén overdreven bewering kost een beweging meer dan tien correcte beweringen haar opleveren. Wij toetsen elk cijfer dat wij gebruiken aan de bron, en we linken ernaar.
 
-**Wij luisteren eerst.** Mensen komen hier vanuit allerlei invalshoeken op af: hun werk, hun privacy, deepfakes, het energieverbruik van datacentra, hun kinderen. Die zorgen zijn reëel. Wij nemen ze serieus en laten vervolgens zien hoe ze verband houden met het grotere risico dat wij de controle over AI volledig verliezen.
+**Wij luisteren eerst.** Mensen komen hier via heel verschillende wegen bij: hun werk, hun privacy, deepfakes, het energieverbruik van datacentra, hun kinderen. Die zorgen zijn reëel. Wij nemen ze serieus en laten vervolgens zien hoe ze verband houden met het grotere risico dat wij de controle over AI volledig verliezen.
 
-**Wij geven het goede voorbeeld.** Mensen veranderen van mening wanneer zij zien dat anderen actie ondernemen, in plaats van wanneer zij weer eens een klacht te horen krijgen. Een klein aantal mensen dat zich rustig en regelmatig inzet, verandert wat als normaal wordt beschouwd om over te praten.
+**Wij geven het goede voorbeeld.** Mensen veranderen van mening wanneer ze anderen in actie zien, niet wanneer ze nog maar eens een klacht horen. Een paar mensen die rustig en regelmatig komen opdagen, veranderen waarover het normaal voelt om te praten.
 
-**Wij gebruiken democratie zoals die bedoeld is.** Wetten zijn de wil van het volk, vastgelegd op papier. Politici ondernemen actie wanneer zij zien dat hun kiezers zich hierom bekommeren, en het is onze taak om hen dat te laten zien. U hoeft hiervoor geen activist te zijn: een e-mail aan uw volksvertegenwoordiger telt al mee.
+**Wij gebruiken democratie zoals die bedoeld is.** Wetten zijn de wil van het volk, vastgelegd op papier. Politici komen in actie wanneer ze zien dat hun kiezers erom geven, en het is onze taak om hen dat te laten zien. U hoeft hiervoor geen activist te zijn: een e-mail aan uw volksvertegenwoordiger telt al mee.
 
-**Wij werken samen met anderen.** Wij hebben ons aangesloten bij de [WeMove Europe-petitie](https://action.wemove.eu/sign/2026-08-rogue-AI-petition-EN) die samen met PauseAI is opgesteld en die in de eerste weken door meer dan 60.000 mensen in heel Europa is ondertekend. Wij onderhouden contacten met de afdelingen van PauseAI in Frankrijk en het Verenigd Koninkrijk, en met andere groepen die zich bezighouden met AI-veiligheid in Brussel.
+**Wij werken samen met anderen.** Wij steunden de [petitie van WeMove Europe](https://action.wemove.eu/sign/2026-08-rogue-AI-petition-EN) die samen met PauseAI is opgesteld en die in de eerste weken door meer dan 60.000 mensen in heel Europa is ondertekend. Wij houden contact met de afdelingen van PauseAI in Frankrijk en het Verenigd Koninkrijk, en met andere groepen rond AI-veiligheid in Brussel.
 
 ## Wat wij hebben gedaan
 
-- **Sinds juli 2026 vindt er** wekelijks een telefonische vergadering plaats, die openstaat voor alle leden.
-- **Zomer 2026:** wij hebben meegeholpen bij het opstellen van een brief aan de leden van het Europees Parlement over het incident met OpenAI en Hugging Face, waarin wij hen verzochten de Commissie te vragen of de AI-wet hierop van toepassing is en de [Verklaring over superintelligentie](https://superintelligence-statement.org/) te ondertekenen.
-- **September 2026:** een aantal van ons bezocht de PauseCon in Londen, waar afdelingen uit tal van landen gezamenlijk een training volgden en Britse parlementsleden ontmoetten.
-- **21 september 2026:** een demonstratie van meer dan 30 mensen voor het Europees Parlement, als onderdeel van een wereldwijde actieweek van PauseAI. Er waren twee journalisten aanwezig.
+- **Sinds juli 2026** elke week een online overleg, open voor alle leden.
+- **Zomer 2026:** wij hielpen Europarlementsleden aan te schrijven over het incident met OpenAI en Hugging Face, met de vraag om de Commissie te ondervragen over de vraag of de AI-verordening dit dekt, en om de [Verklaring over superintelligentie](https://superintelligence-statement.org/) te ondertekenen.
+- **September 2026:** enkelen van ons gingen naar PauseCon in Londen, waar afdelingen uit veel landen samen trainden en Britse parlementsleden ontmoetten.
+- **21 september 2026:** een demonstratie van meer dan 30 mensen voor het Europees Parlement, als onderdeel van een wereldwijde actieweek van PauseAI. Er kwamen twee journalisten.
 - **11 oktober 2026:** wij hebben 750 flyers uitgedeeld tijdens de Klimaatmars in Brussel.
 
 ## Hoe wij zijn georganiseerd
 
-De coördinatie vindt plaats via een wekelijks online overleg en een groepschat. Twee werkgroepen verzorgen het grootste deel van het werk:
+Alles wordt gecoördineerd in een wekelijks online overleg en een groepschat. Twee werkgroepen doen het meeste werk:
 
-- **Leden van het Europees Parlement en politici**: brieven schrijven aan Belgische leden van het Europees Parlement en parlementsleden, en in de loop van de tijd een band met hen opbouwen. [Hoe u kunt helpen](/nl/meps/).
-- **Evenementen**: demonstraties, stands, het uitdelen van flyers en een maandelijkse bijeenkomst waar u persoonlijk aanwezig kunt zijn, die wij in het weekend gaan organiseren.
+- **Europarlementsleden en politici**: Belgische Europarlementsleden en parlementsleden aanschrijven, en na verloop van tijd een band met hen opbouwen. [Hoe u kunt helpen](/nl/meps/).
+- **Evenementen**: demonstraties, stands, [flyeren](/nl/flyers/), en een maandelijkse fysieke bijeenkomst in het weekend die we nu opstarten.
 
-Elk lid draagt bij op een manier die past bij zijn of haar beschikbare tijd en vaardigheden. Sommigen nemen één keer per jaar deel aan een demonstratie, anderen schrijven wekelijks e-mails, vertalen, maken foto’s of onderhouden onze sociale media.
+Elk lid doet wat past bij de eigen tijd en vaardigheden. Sommigen nemen één keer per jaar deel aan een demonstratie, anderen schrijven wekelijks e-mails, vertalen, maken foto’s of onderhouden onze sociale media.
 
 ## Neem contact op
 
-De eenvoudigste manier om mee te doen is door een e-mail te sturen naar [alexandre@pauseai.info](mailto:alexandre@pauseai.info). Vertel ons iets over uzelf en wat u graag zou willen doen, dan nodigen wij u uit voor een telefoongesprek, voegen wij u toe aan de groep en helpen wij u bij het zetten van een eerste stap. U kunt [zich ook aanmelden als PauseAI-vrijwilliger](https://pauseai.info/join) en daarbij België selecteren.
+De makkelijkste manier om in te stappen is een e-mail naar [alexandre@pauseai.info](mailto:alexandre@pauseai.info). Vertel ons iets over uzelf en wat u graag zou willen doen, dan verwelkomen we u in een online gesprek, voegen we u toe aan de groep en helpen we u een eerste stap te zetten. U kunt [zich ook aanmelden als PauseAI-vrijwilliger](https://pauseai.info/join) en daarbij België selecteren.
