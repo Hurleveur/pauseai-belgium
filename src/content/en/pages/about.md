@@ -12,7 +12,7 @@ We are independent of any political party, peaceful and non-violent. We are not 
 
 Each of us came to this for our own reasons. In our own words:
 
-> I used to work on making AI more capable myself. When I realised how dangerous that was, I took my research offline. The people building these systems now say openly that they cannot fully control them, yet most people around me had no idea. I joined PauseAI because it had already worked out what ordinary people can do with little time and few resources. Now is the time to tell others.
+> I used to work in an AI lab, where I came to see the risks that come with AI. The people building these systems now say openly that they cannot fully control them, yet most people around me had no idea. I joined PauseAI because it had already worked out what ordinary people can do with little time and few resources. Now is the time to tell others.
 > A PauseAI Belgium volunteer
 
 ## How we work
@@ -29,6 +29,7 @@ Each of us came to this for our own reasons. In our own words:
 
 ## What we have done
 
+- **21–23 February 2026:** PauseCon came to Brussels: two days of training for PauseAI organisers from many countries, then a public conference in the European Parliament with Stuart Russell and Brando Benifei MEP, who steered the AI Act through Parliament as co-rapporteur.
 - **Since July 2026**, a call every week, open to all members.
 - **Summer 2026:** we helped write to Members of the European Parliament about the OpenAI and Hugging Face incident, asking them to question the Commission on whether the AI Act covers it and to sign the [Statement on Superintelligence](https://superintelligence-statement.org/).
 - **September 2026:** some of us went to PauseCon in London, where chapters from many countries trained together and met British members of parliament.

@@ -49,13 +49,6 @@ resources:
     by: 80,000 Hours
     date: October 2026
     why: What the OpenAI agents that hacked Hugging Face this summer actually did, and why it suggests we may not be far from losing control.
-  - title: 'The King and the Golem'
-    type: video
-    url: https://www.youtube.com/watch?v=KUkHhVYv3jU
-    youtube_id: KUkHhVYv3jU
-    by: Rational Animations
-    date: November 2024
-    why: An animated fable by Richard Ngo about automation and trust, in 10 minutes.
   - title: Investigation of the OpenAI / Hugging Face hacking incident
     type: reading
     url: https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
