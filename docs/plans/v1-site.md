@@ -1,0 +1,49 @@
+# Plan: PauseAI Belgium site, first version
+
+## Decisions (2026-10-19, with Alexandre)
+
+- Stack: SvelteKit + mdsvex, like pauseai.info and pauseia.fr. Static build (`adapter-static`) on Netlify.
+- Languages: EN, NL, FR under `/en/`, `/nl/`, `/fr/`. English is the source; NL and FR are DeepL drafts that a translator reviews. Netlify `Language=` redirects send `/` to the visitor's language.
+- CMS: Sveltia CMS at `/admin/`, GitHub backend, i18n structure `multiple_folders`. DeepL runs in a GitHub Action, not in the CMS (Sveltia disabled its DeepL integration).
+- Look: close to the planned global refresh (dark plum, PauseAI orange, bold geometric sans, full-bleed protest photo hero, rounded photo cards). Reference screenshot from Alexandre, not in the repo.
+- Repo: `Hurleveur/pauseai-belgium`, private for now.
+- Source material lives in `source/` (gitignored): WhatsApp exports of "PauseAI Belgium" and "PauseAI Discussion (previously PauseCon Brussels 2026)" with images. Nothing from `source/` is published unless chosen for the site and copied into `static/`.
+
+## Home page asks
+
+- Hero background: a strong recent photo (latest protest or PauseCon Brussels).
+- A section of videos and resources: recent, important or informative only.
+- A gallery of chapter photos.
+- Alexandre's essay "I think AI is the most pressing issue of our time" (hurleveur.github.io/alignment/...) on its own page, linked from home.
+- Armand's pamphlets (sent as images in the Belgium chat) turned into site content.
+
+## Chunks
+
+### 1. Content inventory (Sonnet subagent)
+- Reads: `source/whatsapp/*/chat.md`, `source/whatsapp/*/media/*`.
+- Writes: `source/inventory.md` only (gitignored, holds private chat content).
+- Output: pamphlets (file, transcription, which topic), PauseCon Brussels photos, protest photos with dates, best hero candidates, links to videos/articles shared in the chats, chapter facts (events, actions, dates).
+- Done-check: every listed file path exists; every pamphlet has a full transcription.
+
+### 2. Resource curation (Sonnet subagent)
+- Writes: `source/resources.md`.
+- Output: 8–12 videos and readings, each with URL checked live, date, one-line why. Bias to 2025–2026 and to primary sources.
+- Done-check: every URL answers 200.
+
+### 3. Scaffold (Opus, inline)
+- Files: SvelteKit project at repo root, `src/routes/[lang]/...`, `src/content/{en,nl,fr}/`, `static/admin/` (Sveltia), `netlify.toml`.
+- Done-check: `npm run build` passes; `/en/`, `/nl/`, `/fr/` and `/admin/` exist in `build/`; missing NL/FR pages fall back to EN.
+
+### 4. Design and pages (Opus, inline)
+- Home (hero, intro, pamphlet-derived sections, resources, gallery, essay teaser), essay page, join/contact.
+- Done-check: build passes; screenshots at 1280 and 390 px reviewed; keyboard focus visible; reduced motion respected.
+
+### 5. DeepL action (later)
+- `.github/workflows/translate.yml` + `scripts/translate.mjs`. Needs a DeepL API key as a repo secret, set by Alexandre.
+
+### 6. Deploy (later, ask first)
+- Netlify site, OVH DNS records for pauseai.be, Sveltia GitHub OAuth.
+
+## Open with Alexandre
+- Consent from people visible in published photos.
+- DeepL API key; Netlify account.
