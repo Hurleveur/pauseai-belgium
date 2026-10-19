@@ -112,8 +112,9 @@ export async function translateDoc(source: string, lang: string, translate: Tran
 	lines.forEach((line, n) => {
 		if (/^\s*(```|~~~)/.test(line)) fence = !fence;
 		if (fence || /^\s*</.test(line) || !/\p{L}/u.test(line)) return;
+		// A heading's {#id} anchor stays out of the text sent to DeepL (src/lib/heading-ids.ts).
 		const [, pre, text, post] = line.match(
-			/^(\s*(?:#{1,6}\s+|[-*+]\s+|\d+\.\s+|>\s*)*)(.*?)(\s*)$/
+			/^(\s*(?:#{1,6}\s+|[-*+]\s+|\d+\.\s+|>\s*)*)(.*?)(\s*(?:\{#[\w-]+\}\s*)?)$/
 		)!;
 		if (text) add(text, (s) => (lines[n] = pre + s + post));
 	});

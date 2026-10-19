@@ -2,7 +2,7 @@
 
 SvelteKit + mdsvex static site, deployed on Netlify, edited through Sveltia CMS at `/admin/`.
 
-- Content: `src/content/<locale>/home.md` and `src/content/<locale>/pages/*.md`. English is the source; a missing NL or FR page falls back to English with a notice.
+- Content: `src/content/<locale>/home.md` and `src/content/<locale>/pages/*.md`. English is the source; a missing NL or FR page falls back to English with a notice. A heading written as `## Nobody knows how to control it {#control}` gets the id `control` in every language, so links such as `/en/problem/#control` keep working once the heading is translated. Keep the `{#…}` part identical in all three languages; translation leaves it untouched.
 - Translations: a GitHub Action (`.github/workflows/translate.yml`, secret `DEEPL`) drafts NL and FR with DeepL whenever English content changes, and commits them to `main`. A draft shows a "translated automatically" notice while its frontmatter has `machine_translated: true`. To mark a page reviewed, set that to `false` (or remove it): the Action then never overwrites it, and lists it as `reviewed-stale` in the run summary when the English changes.
 - Photos: `scripts/add-photo.sh <image> <name>` strips metadata and resizes into `static/images/`.
 - Events: fetched from the two Luma calendars at build time (`src/lib/events.server.ts`); a daily GitHub Action triggers a Netlify rebuild. The home page lists every upcoming event on the PauseAI Belgium calendar plus events on the worldwide calendar whose title or location names a Belgian city. Online events on the worldwide calendar are left out. With none of those, it shows "No event is scheduled yet": add the event on Luma, and it appears after the next daily rebuild.

@@ -11,7 +11,7 @@ cta_href: /en/join/
 image: /images/a.jpg
 ---
 
-## What we do
+## What we do {#what}
 
 - **Demonstrations.** See [the calendar](https://luma.com/x) or [our proposal](/en/proposal/).
 Write to [alexandre@pauseai.info](mailto:alexandre@pauseai.info): https://pauseai.info/join
@@ -39,7 +39,7 @@ machine_translated: true
 translated_from: ${hashOf(sample)}
 ---
 
-## WHAT WE DO
+## WHAT WE DO {#what}
 
 - **DEMONSTRATIONS.** SEE [THE CALENDAR](https://luma.com/x) OR [OUR PROPOSAL](/nl/proposal/).
 WRITE TO [alexandre@pauseai.info](mailto:alexandre@pauseai.info): https://pauseai.info/join
