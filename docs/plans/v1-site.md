@@ -61,5 +61,4 @@
 - The proposal page's "Why Belgium has a role" section is a Claude draft; needs group approval.
 - The AI Impacts "10%" figure is left off the site until its source and date are checked.
 - PauseCon Brussels photos: ask the organisers or the PauseAI Instagram.
-- Netlify account.
-- Netlify build hook URL as repo secret `NETLIFY_BUILD_HOOK`, so `.github/workflows/rebuild.yml` refreshes the events list daily (events are fetched from Luma at build time: its feeds send no CORS headers, so the browser cannot read them).
+- Hosting: Netlify's free plan allows 20 production deploys a month (15 of 300 credits each) and pauses the site at zero; 59 credits were left on 2026-10-19. The daily events rebuild is disabled for that reason, so new Luma events appear only on the next deploy. Moving to Cloudflare Pages (500 free builds a month) is deferred: it needs Sveltia's own login service and a small Pages Function for the language redirect on `/`, since Cloudflare's `_redirects` cannot match on language.
