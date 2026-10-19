@@ -20,30 +20,44 @@
 ## Chunks
 
 ### 1. Content inventory (Sonnet subagent)
+
 - Reads: `source/whatsapp/*/chat.md`, `source/whatsapp/*/media/*`.
 - Writes: `source/inventory.md` only (gitignored, holds private chat content).
 - Output: pamphlets (file, transcription, which topic), PauseCon Brussels photos, protest photos with dates, best hero candidates, links to videos/articles shared in the chats, chapter facts (events, actions, dates).
 - Done-check: every listed file path exists; every pamphlet has a full transcription.
+- Status: done 2026-10-19. No PauseCon Brussels photos exist in either chat.
 
 ### 2. Resource curation (Sonnet subagent)
+
 - Writes: `source/resources.md`.
 - Output: 8–12 videos and readings, each with URL checked live, date, one-line why. Bias to 2025–2026 and to primary sources.
 - Done-check: every URL answers 200.
+- Status: done 2026-10-19; 12 resources on the home page.
 
 ### 3. Scaffold (Opus, inline)
+
 - Files: SvelteKit project at repo root, `src/routes/[lang]/...`, `src/content/{en,nl,fr}/`, `static/admin/` (Sveltia), `netlify.toml`.
 - Done-check: `npm run build` passes; `/en/`, `/nl/`, `/fr/` and `/admin/` exist in `build/`; missing NL/FR pages fall back to EN.
+- Status: done 2026-10-19. Content lives in `src/content/<locale>/home.md` and `src/content/<locale>/pages/*.md`.
 
 ### 4. Design and pages (Opus, inline)
+
 - Home (hero, intro, pamphlet-derived sections, resources, gallery, essay teaser), essay page, join/contact.
 - Done-check: build passes; screenshots at 1280 and 390 px reviewed; keyboard focus visible; reduced motion respected.
+- Status: done 2026-10-19 in English (problem, proposal, why-i-joined, join). Photos go through `scripts/add-photo.sh` (strips metadata).
 
 ### 5. DeepL action (later)
+
 - `.github/workflows/translate.yml` + `scripts/translate.mjs`. Needs a DeepL API key as a repo secret, set by Alexandre.
 
 ### 6. Deploy (later, ask first)
+
 - Netlify site, OVH DNS records for pauseai.be, Sveltia GitHub OAuth.
 
 ## Open with Alexandre
-- Consent from people visible in published photos.
+
+- Consent from people visible in published photos (all gallery photos show faces).
+- The proposal page's "Why Belgium has a role" section is a Claude draft; needs group approval.
+- The AI Impacts "10%" figure is left off the site until its source and date are checked.
+- PauseCon Brussels photos: ask the organisers or the PauseAI Instagram.
 - DeepL API key; Netlify account.

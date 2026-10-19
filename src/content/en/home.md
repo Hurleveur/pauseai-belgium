@@ -1,0 +1,140 @@
+---
+title: PauseAI Belgium
+description: PauseAI Belgium is a volunteer group asking for an international treaty to pause the training of the most powerful AI systems, until we know how to build them safely and keep them under democratic control.
+hero:
+  heading: Do you want a say in what happens next?
+  lead: PauseAI Belgium is a volunteer group asking for an international treaty to pause the training of the most powerful AI systems, until we know how to build them safely and keep them under democratic control.
+  image: /images/hero-timeline-european-parliament-2026-09-21.jpg
+  cta_label: Join PauseAI Belgium
+  cta_href: /en/join/
+points:
+  - title: It is coming fast
+    body: The big labs, researchers and independent forecasters expect AI as capable as the best humans at most tasks within a few years. Far more capable systems could follow quickly.
+    link_label: The problem
+    link_href: /en/problem/
+  - title: Nobody knows how to control it
+    body: Modern AI is grown, not built. In safety tests, current models cheat, lie, hide what they are doing and try to escape. Their makers cannot fully explain how they think.
+    link_label: Why scientists are worried
+    link_href: /en/problem/
+  - title: You can stop this. We know how.
+    body: An international pause on training the most powerful AI, verified the way nuclear treaties are. Humanity has held back technologies before, from CFCs to human cloning.
+    link_label: Our proposal
+    link_href: /en/proposal/
+resources:
+  - title: 'AI Is Conscious, Superintelligence Is Coming, And We Should Be Worried'
+    type: video
+    url: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+    youtube_id: p7t1Q_p2gZs
+    by: Geoffrey Hinton
+    date: June 2026
+    why: The Nobel laureate on superintelligence timelines and why AI companies cannot police themselves, in a long, calm interview.
+  - title: "We're Not Ready for Superintelligence"
+    type: video
+    url: https://www.youtube.com/watch?v=5KVDDfAkRgc
+    youtube_id: 5KVDDfAkRgc
+    by: AI In Context
+    date: July 2025
+    why: A concrete scenario showing both an extreme concentration of power and a loss of control, in 34 minutes.
+  - title: "11 'Hugging Face' details that reveal what's coming next"
+    type: video
+    url: https://www.youtube.com/watch?v=3zNRoQmzaME
+    youtube_id: 3zNRoQmzaME
+    by: 80,000 Hours
+    date: October 2026
+    why: What the OpenAI agents that hacked Hugging Face this summer actually did, and why it suggests we may not be far from losing control.
+  - title: 'The Catastrophic Risks of AI, and a Safer Path'
+    type: video
+    url: https://www.youtube.com/watch?v=qe9QSCF-d88
+    youtube_id: qe9QSCF-d88
+    by: Yoshua Bengio, TED
+    date: May 2025
+    why: The best 15-minute introduction, from the most-cited living computer scientist.
+  - title: Investigation of the OpenAI / Hugging Face hacking incident
+    type: reading
+    url: https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+    by: METR
+    date: August 2026
+    why: An independent look at how the agents reasoned and worked together during the first known AI breach of this kind.
+  - title: International AI Safety Report 2026
+    type: reading
+    url: https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026
+    by: Yoshua Bengio and 100+ experts, backed by 30+ countries
+    date: February 2026
+    why: The closest thing to a scientific consensus on what frontier AI can do and where it fails.
+  - title: Statement on Superintelligence
+    type: reading
+    url: https://superintelligence-statement.org/
+    by: Future of Life Institute, signed by Hinton, Bengio, Russell and 77,000+ others
+    date: October 2025
+    why: Calls for a prohibition on superintelligence until it is proven safe and controllable and has public support. You can sign it.
+  - title: AI 2027
+    type: reading
+    url: https://ai-2027.com/
+    by: Daniel Kokotajlo, Scott Alexander and others
+    date: April 2025
+    why: The most detailed scenario of the next few years, written by former OpenAI researchers.
+  - title: 'AI 2040: Plan A'
+    type: reading
+    url: https://ai-2040.com/
+    by: The AI 2027 team
+    date: 2026
+    why: What a good outcome would look like, and what the US, China and the rest of the world would have to do to get there.
+  - title: Seven in ten Belgians want strict AI rules
+    type: reading
+    url: https://cdn.uc.assets.prezly.com/f12de076-18e3-4f55-8654-1dfa7c8976e1/-/inline/no/Focus_AI_2025_NL%20-%20Zeven%20op%20tien%20Belgen%20willen%20strenge%20AI-wetgeving.pdf
+    by: ING Belgium survey
+    date: September 2025
+    why: 71% of Belgians favour strict AI rules even at the cost of some benefits, the highest among neighbouring countries.
+  - title: If Anyone Builds It, Everyone Dies
+    type: reading
+    url: https://www.hachettebookgroup.com/titles/eliezer-yudkowsky/if-anyone-builds-it-everyone-dies/9780316595643/
+    by: Eliezer Yudkowsky and Nate Soares
+    date: September 2025
+    why: The bestselling case that building superhuman AI with today's methods ends badly.
+  - title: The EU General-Purpose AI Code of Practice
+    type: reading
+    url: https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai
+    by: European Commission
+    date: July 2025
+    why: The EU's own safety rules for the most advanced models, written a few streets from where we demonstrate.
+gallery:
+  - image: /images/demo-2026-09-21-overview.jpg
+    alt: Volunteers in orange PauseAI T-shirts hold timeline posters on Place du Luxembourg while a TV camera films.
+    caption: Our first demonstration, Place du Luxembourg, Brussels, 21 September 2026.
+  - image: /images/demo-2026-09-21-crowd.jpg
+    alt: A group of about twenty people with posters on the square, the European Parliament behind them.
+    caption: Volunteers and supporters in front of the European Parliament.
+  - image: /images/demo-2026-09-21-afp-interview.jpg
+    alt: A volunteer in a PauseAI T-shirt is interviewed by an AFP camera crew.
+    caption: AFP interviews a volunteer at the demonstration.
+  - image: /images/demo-2026-09-21-speaker.jpg
+    alt: A woman in a denim jacket speaks into a megaphone under a clear blue sky.
+    caption: Speeches on Place du Luxembourg.
+  - image: /images/demo-2026-09-21-wemove-sign.jpg
+    alt: A volunteer holds a purple sign reading "60,000 Europeans say AI should serve us, not tech billionaires".
+    caption: With WeMove Europe, 60,000 Europeans say AI should serve us, not tech billionaires.
+  - image: /images/demo-2026-09-21-megaphone.jpg
+    alt: A grey-haired man in an orange PauseAI T-shirt speaks into a megaphone.
+    caption: Taking the megaphone on Place du Luxembourg.
+  - image: /images/climate-march-2026-10-11-boards.jpg
+    alt: Three volunteers wearing PauseAI sandwich boards in French at the climate march.
+    caption: Sandwich boards at the Climate March, Brussels, 11 October 2026. We handed out 750 flyers.
+  - image: /images/demo-2026-09-21-timeline-2021.jpg
+    alt: Three volunteers hold the 2020, 2021 and 2022 posters of the AI timeline.
+    caption: 'The timeline: AI cracks protein folding in 2020, writes code in 2021, ChatGPT launches in 2022.'
+  - image: /images/poster-2027.jpg
+    alt: A printed black-and-white poster reading "2027. Do you want a say in what happens next?"
+    caption: The last poster of the timeline.
+  - image: /images/demo-2026-09-21-flat-cap.jpg
+    alt: A man in a flat cap and PauseAI T-shirt speaks into a megaphone.
+    caption: Megaphone speeches in front of the Parliament.
+thoughts:
+  quote: Are we going to risk the world because we are lazy? Because we couldn't wake up in time?
+  author: Alexandre De Groodt, PauseAI Belgium volunteer
+  link_label: Read why I joined
+join:
+  heading: Worried about AI? You can make a difference.
+  body: We are volunteers from all over Belgium, in Dutch, French and English. We demonstrate, hand out flyers, write to politicians and meet every week. No experience needed.
+  cta_label: Join us
+  cta_href: /en/join/
+---
