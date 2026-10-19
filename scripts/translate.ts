@@ -18,6 +18,7 @@ const textKeys = new Set([
 	'cta_label',
 	'link_label',
 	'why',
+	'date',
 	'alt',
 	'caption',
 	'quote'
@@ -45,9 +46,11 @@ export function protect(md: string): { xml: string; kept: string[] } {
 	const keep = (v: string) => kept.push(v) - 1;
 	const s = md
 		.replace(/`[^`]+`/g, (m) => `${O}x i="${keep(m)}"/${C}`)
-		.replace(
-			/\[([^\]]+)\]\(([^)\s]+)\)/g,
-			(_, text, url) => `${O}a i="${keep(url)}"${C}${text}${O}/a${C}`
+		.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, text, url) =>
+			// A link whose text is itself an address has nothing to translate; DeepL drops its tag.
+			/^(\S+@\S+|https?:\S+)$/.test(text)
+				? `${O}x i="${keep(m)}"/${C}`
+				: `${O}a i="${keep(url)}"${C}${text}${O}/a${C}`
 		)
 		.replace(/https?:\/\/[^\s)\u0001\u0002]+/g, (m) => `${O}x i="${keep(m)}"/${C}`)
 		.replace(/\*\*(.+?)\*\*/g, `${O}b${C}$1${O}/b${C}`)
@@ -57,7 +60,13 @@ export function protect(md: string): { xml: string; kept: string[] } {
 
 /** The reverse of protect, on DeepL's output. Spaces DeepL moved inside a tag are moved back out. */
 export function restore(xml: string, kept: string[], lang: string): string {
-	const marked = xml
+	// DeepL can split one link in two when it reorders words: <a i="0">de</a> <a i="0">code</a>.
+	let joined = xml;
+	for (let prev = ''; prev !== joined;) {
+		prev = joined;
+		joined = joined.replace(/<a i="(\d+)">([^<]*)<\/a>(\s*)<a i="\1">/g, '<a i="$1">$2$3');
+	}
+	const marked = joined
 		.replace(/<x i="(\d+)"\s*\/>|<x i="(\d+)"><\/x>/g, (_, a, b) => `${O}X${a ?? b}${C}`)
 		.replace(/<a i="(\d+)">/g, `${O}A$1${C}`)
 		.replace(/<\/a>/g, `${O}/A${C}`)
@@ -75,7 +84,7 @@ export function restore(xml: string, kept: string[], lang: string): string {
 export const hashOf = (text: string) =>
 	createHash('sha256').update(text).digest('hex').slice(0, 12);
 
-/** A translated markdown file (frontmatter and body) from the English one. */
+/** A translated markdown file (frontmatter and body) from the English one, and the lines that lost a link. */
 export async function translateDoc(source: string, lang: string, translate: Translate) {
 	const m = source.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
 	if (!m) throw new Error('no frontmatter');
@@ -107,11 +116,16 @@ export async function translateDoc(source: string, lang: string, translate: Tran
 	});
 
 	const out = await translate(jobs.map((j) => j.xml));
-	jobs.forEach((j, i) => j.put(restore(out[i], j.kept, lang).trim()));
+	const lost: string[] = [];
+	jobs.forEach((j, i) => {
+		const text = restore(out[i], j.kept, lang).trim();
+		if (j.kept.some((_, k) => !out[i].includes(`i="${k}"`))) lost.push(text);
+		j.put(text);
+	});
 
 	doc.set('machine_translated', true);
 	doc.set('translated_from', hashOf(source));
-	return `---\n${doc.toString({ lineWidth: 0 })}---\n${lines.join('\n')}`;
+	return { text: `---\n${doc.toString({ lineWidth: 0 })}---\n${lines.join('\n')}`, lost };
 }
 
 export type Decision = 'translate' | 'current' | 'reviewed-stale' | 'reviewed';
@@ -168,7 +182,9 @@ async function main() {
 			const d = decide(source, target);
 			if (d === 'translate') {
 				await mkdir(dirname(path), { recursive: true });
-				await writeFile(path, await translateDoc(source, lang, deepl(key, lang)));
+				const { text, lost } = await translateDoc(source, lang, deepl(key, lang));
+				await writeFile(path, text);
+				for (const line of lost) report.push(`- ${path}: a link was lost, fix by hand: ${line}`);
 			}
 			if (d !== 'current' && d !== 'reviewed') report.push(`- ${path}: ${d}`);
 		}

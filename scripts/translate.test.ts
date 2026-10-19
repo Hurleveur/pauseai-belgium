@@ -24,9 +24,10 @@ test('translates text and keeps markdown, urls and non-text fields', async () =>
 		texts.map((s) =>
 			s.replace(/(^|>)([^<]+)/g, (_, a, t) => a + t.toUpperCase()).replace(/<b>/g, '<b> ')
 		);
-	const out = await translateDoc(sample, 'nl', fake);
+	const { text, lost } = await translateDoc(sample, 'nl', fake);
+	assert.deepEqual(lost, []);
 	assert.equal(
-		out,
+		text,
 		`---
 title: JOIN US
 lead: 'WORRIED ABOUT AI?'
@@ -39,7 +40,7 @@ translated_from: "${hashOf(sample)}"
 ## WHAT WE DO
 
 - **DEMONSTRATIONS.** SEE [THE CALENDAR](https://luma.com/x) OR [OUR PROPOSAL](/nl/proposal/).
-WRITE TO [ALEXANDRE@PAUSEAI.INFO](mailto:alexandre@pauseai.info): https://pauseai.info/join
+WRITE TO [alexandre@pauseai.info](mailto:alexandre@pauseai.info): https://pauseai.info/join
 
 _FIRST PUBLISHED BY ME._
 `
@@ -60,6 +61,27 @@ test('every real content line survives the round trip unchanged', async () => {
 		const { xml, kept } = protect(line);
 		assert.equal(restore(xml, kept, 'en'), line);
 	}
+});
+
+test('mends what DeepL does to links', () => {
+	const { xml, kept } = protect(
+		'its [Code of Practice](https://x.eu/c) and [a@b.be](mailto:a@b.be)'
+	);
+	assert.equal(xml, 'its <a i="0">Code of Practice</a> and <x i="1"/>');
+	// DeepL reordered the words and split the link around them.
+	const out = 'en <a i="0">de bijbehorende</a> <a i="0">gedragscode</a> en <x i="1"/>';
+	assert.equal(
+		restore(out, kept, 'nl'),
+		'en [de bijbehorende gedragscode](https://x.eu/c) en [a@b.be](mailto:a@b.be)'
+	);
+});
+
+test('reports a line whose link DeepL dropped', async () => {
+	const src = '---\ntitle: T\n---\nWrite to [us](mailto:a@b.be) today.\n';
+	const { lost } = await translateDoc(src, 'fr', async (t) =>
+		t.map((s) => s.replace(/<\/?a[^>]*>/g, ''))
+	);
+	assert.deepEqual(lost, ['Write to us today.']);
 });
 
 test('decides when to redraft', () => {
