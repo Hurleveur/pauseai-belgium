@@ -5,8 +5,26 @@ SvelteKit + mdsvex static site, deployed on Netlify, edited through Sveltia CMS 
 - Content: `src/content/<locale>/home.md` and `src/content/<locale>/pages/*.md`. English is the source; a missing NL or FR page falls back to English with a notice.
 - Translations: a GitHub Action (`.github/workflows/translate.yml`, secret `DEEPL`) drafts NL and FR with DeepL whenever English content changes, and commits them to `main`. A draft shows a "translated automatically" notice while its frontmatter has `machine_translated: true`. To mark a page reviewed, set that to `false` (or remove it): the Action then never overwrites it, and lists it as `reviewed-stale` in the run summary when the English changes.
 - Photos: `scripts/add-photo.sh <image> <name>` strips metadata and resizes into `static/images/`.
-- Events: fetched from the two Luma calendars at build time (`src/lib/events.server.ts`); a daily GitHub Action triggers a Netlify rebuild.
+- Events: fetched from the two Luma calendars at build time (`src/lib/events.server.ts`); a daily GitHub Action triggers a Netlify rebuild. The home page lists every upcoming event on the PauseAI Belgium calendar plus events on the worldwide calendar whose title or location names a Belgian city. Online events on the worldwide calendar are left out. With none of those, it shows "No event is scheduled yet": add the event on Luma, and it appears after the next daily rebuild.
 - `source/` holds private chat exports and is gitignored. Never commit it.
+
+## Giving someone edit access
+
+Sveltia signs in with GitHub, so every editor needs a free GitHub account.
+
+1. They create an account at <https://github.com/signup>.
+2. The repo owner adds them under Settings > Collaborators > Add people, and they accept the emailed invitation.
+3. They open <https://pauseaibe.netlify.app/admin/> and click **Sign In with GitHub**.
+
+Before they start, tell them:
+
+- Every save is committed to `main` and goes live within a few minutes.
+- GitHub keeps every earlier version, so any edit can be undone.
+- A collaborator on this personal repo has full write access to everything in it, code and settings included.
+
+**Sign In with GitHub** goes through Netlify's OAuth provider (a GitHub OAuth App set up under Netlify > Project configuration > Security > OAuth). It asks for the `repo` scope, which covers all of the editor's own repositories, because GitHub OAuth Apps cannot be limited to one repo. An editor who prefers narrower access can use **Sign In with Token** instead, with a fine-grained personal access token. That only works for the repo owner: GitHub does not let a fine-grained token write to a personal repo the user only collaborates on. Moving the repo to a GitHub organisation would lift that limit and allow finer roles.
+
+## Development
 
 ```sh
 npm install
