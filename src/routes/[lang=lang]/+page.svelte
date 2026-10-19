@@ -5,7 +5,10 @@
 	let { data }: PageProps = $props();
 	const home = $derived(data.home);
 	const lang = $derived(data.lang);
-	const [featured, ...more] = $derived(home.resources);
+	// Videos first, the first one featured; reading has no thumbnail, so it gets its own rows.
+	const videos = $derived(home.resources.filter((r) => r.youtube_id));
+	const reads = $derived(home.resources.filter((r) => !r.youtube_id));
+	const featured = $derived(videos[0]);
 
 	const thumb = (id: string) => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
 	// Date-only starts (all-day events) have no time to show.
@@ -74,25 +77,32 @@
 	</p>
 </section>
 
-{#if featured}
+{#if home.resources.length}
 	<section class="wrap resources" aria-labelledby="resources-title">
 		<h2 id="resources-title">{t(lang, 'resources')}</h2>
-		<div class="resource-grid">
-			{#each [featured, ...more] as r, i (r.url)}
-				<a class="resource" class:featured={i === 0} href={r.url} rel="noopener">
-					{#if r.youtube_id}
-						<span class="thumb">
-							<img src={thumb(r.youtube_id)} alt="" loading="lazy" width="480" height="360" />
-							<span class="play" aria-hidden="true"></span>
-						</span>
-					{/if}
-					<span class="meta">{r.by}, {r.date}</span>
-					<span class="r-title">{r.title}</span>
-					<span class="why">{r.why}</span>
-					<span class="go">{r.youtube_id ? t(lang, 'watch') : t(lang, 'read')}</span>
-				</a>
-			{/each}
-		</div>
+		{#snippet card(r: (typeof home.resources)[number])}
+			<a class="resource" class:featured={r === featured} href={r.url} rel="noopener">
+				{#if r.youtube_id}
+					<span class="thumb">
+						<img src={thumb(r.youtube_id)} alt="" loading="lazy" width="480" height="360" />
+						<span class="play" aria-hidden="true"></span>
+					</span>
+				{/if}
+				<span class="meta">{r.by}, {r.date}</span>
+				<span class="r-title">{r.title}</span>
+				<span class="why">{r.why}</span>
+				<span class="go">{r.youtube_id ? t(lang, 'watch') : t(lang, 'read')}</span>
+			</a>
+		{/snippet}
+		{#each [videos, reads] as group, g (g)}
+			{#if group.length}
+				<div class="resource-grid">
+					{#each group as r (r.url)}
+						{@render card(r)}
+					{/each}
+				</div>
+			{/if}
+		{/each}
 	</section>
 {/if}
 
@@ -231,6 +241,9 @@
 		grid-template-columns: repeat(3, 1fr);
 		gap: 1.5rem;
 	}
+	.resource-grid + .resource-grid {
+		margin-top: 1.5rem;
+	}
 	.resource {
 		display: flex;
 		flex-direction: column;
@@ -244,9 +257,23 @@
 	.resource:hover {
 		background: #3c3647;
 	}
+	/* Thumbnail left, text right, so the card is as tall as its picture. */
 	.resource.featured {
-		grid-column: span 2;
-		grid-row: span 2;
+		grid-column: 1 / -1;
+		display: grid;
+		grid-template-columns: 3fr 2fr;
+		align-content: center;
+		column-gap: 2rem;
+		padding-left: 0;
+	}
+	.featured .thumb {
+		grid-column: 1;
+		grid-row: 1 / span 4;
+		margin: -1.2rem 0;
+		border-radius: var(--radius-photo) 0 0 var(--radius-photo);
+	}
+	.featured .go {
+		margin-top: 0;
 	}
 	.thumb {
 		position: relative;
@@ -386,8 +413,12 @@
 			grid-template-columns: 1fr;
 		}
 		.resource.featured {
-			grid-column: auto;
-			grid-row: auto;
+			display: flex;
+			padding-left: 1.2rem;
+		}
+		.featured .thumb {
+			margin: -1.2rem -1.2rem 0.6rem;
+			border-radius: var(--radius-photo) var(--radius-photo) 0 0;
 		}
 	}
 </style>
