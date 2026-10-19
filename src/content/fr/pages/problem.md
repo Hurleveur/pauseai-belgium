@@ -3,7 +3,7 @@ title: Le problème
 lead: Une IA plus intelligente que nous pourrait entraîner l'extinction de l'humanité. Ce sont les personnes qui la développent qui le disent elles-mêmes.
 description: Pourquoi les scientifiques et les responsables de laboratoires d'IA avertissent-ils que l'IA surhumaine pourrait échapper à notre contrôle, et pourquoi une course à l'IA ne fait qu'aggraver la situation ?
 machine_translated: true
-translated_from: 0dab92e0c8d3
+translated_from: bd090c15daf0
 ---
 
 ## Cela approche à grands pas {#coming-fast}
@@ -11,6 +11,9 @@ translated_from: 0dab92e0c8d3
 Les grands laboratoires d’IA, les chercheurs et les prévisionnistes indépendants s’attendent à ce que, d’ici quelques années, les systèmes d’IA soient aussi performants que les meilleurs humains dans la plupart des tâches. Des systèmes bien plus performants pourraient suivre rapidement. L’IA contribue aujourd’hui à la mise au point de la prochaine génération d’IA ; les progrès pourraient donc bientôt nous échapper.
 
 En juillet 2025, une IA de Google DeepMind a obtenu un score de 35 sur 42 aux Olympiades internationales de mathématiques, ce qui lui a valu une médaille d’or officiellement certifiée par les organisateurs ; seuls environ 8 % des meilleurs jeunes mathématiciens du monde remportent l’or ([Google DeepMind](https://deepmind.google/en/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/)). En juin 2026, Anthropic a indiqué que ses données internes montraient que son IA, Claude, « accélère le développement de l’IA », « une voie possible vers l’auto-amélioration récursive, ou vers la création par l’IA, de manière autonome, d’un successeur plus performant » ([CNBC](https://www.cnbc.com/2026/09/11/anthropic-openai-ai-existential-concerns.html)).
+
+![Trois bénévoles tiennent les affiches 2020, 2021 et 2022 de la chronologie de l'IA.](/images/demo-2026-09-21-timeline-2021.jpg)
+_Chronologie : l’IA résout le problème du repliement des protéines en 2020, écrit du code en 2021, et ChatGPT est lancé en 2022._
 
 ## Les scientifiques tirent la sonnette d'alarme
 

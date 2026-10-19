@@ -3,7 +3,7 @@ title: Het probleem
 lead: Een AI die slimmer is dan wij zou het uitsterven van de mensheid kunnen veroorzaken. Dat zeggen de mensen die deze AI ontwikkelen zelf.
 description: Waarom wetenschappers en leiders van AI-laboratoria waarschuwen dat bovenmenselijke AI aan onze controle zou kunnen ontsnappen, en waarom een wedloop de situatie nog verergert.
 machine_translated: true
-translated_from: 0dab92e0c8d3
+translated_from: bd090c15daf0
 ---
 
 ## Het komt met rasse schreden aan {#coming-fast}
@@ -11,6 +11,9 @@ translated_from: 0dab92e0c8d3
 De grote AI-laboratoria, onderzoekers en onafhankelijke voorspellers verwachten dat AI-systemen binnen enkele jaren bij de meeste taken even bekwaam zullen zijn als de beste mensen. Nog veel bekwamere systemen zouden snel kunnen volgen. AI helpt nu al bij het ontwikkelen van de volgende generatie AI, waardoor de vooruitgang ons binnenkort wel eens te snel zou kunnen gaan.
 
 In juli 2025 behaalde een AI van Google DeepMind 35 van de 42 punten op de Internationale Wiskundeolympiade, wat door de organisatoren officieel werd erkend als een gouden medaille; slechts ongeveer 8 % van ’s werelds beste jonge wiskundigen behaalt goud ([Google DeepMind](https://deepmind.google/en/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/)). In juni 2026 schreef Anthropic dat uit hun interne gegevens blijkt dat hun AI, Claude, „de ontwikkeling van AI versnelt“, „een mogelijke weg naar recursieve zelfverbetering, of een AI die autonoom een capabelere opvolger bouwt“ ([CNBC](https://www.cnbc.com/2026/09/11/anthropic-openai-ai-existential-concerns.html)).
+
+![Drie vrijwilligers houden de posters van 2020, 2021 en 2022 van de AI-tijdlijn vast.](/images/demo-2026-09-21-timeline-2021.jpg)
+_De tijdlijn: AI ontrafelt het vouwproces van eiwitten in 2020, schrijft code in 2021 en ChatGPT wordt gelanceerd in 2022._
 
 ## Wetenschappers luiden de alarmklok
 

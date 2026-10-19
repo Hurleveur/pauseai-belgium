@@ -3,7 +3,7 @@ title: Adressez-vous à vos députés européens
 lead: L'Union européenne élabore ses règles en matière d'IA à Bruxelles. Les députés européens sont à l'écoute de ceux qui les ont élus, et un simple e-mail personnel suffit pour les interpeller.
 description: Comment aider PauseAI Belgium à sensibiliser les députés belges au Parlement européen aux risques liés à l'IA avancée.
 machine_translated: true
-translated_from: 0f692ce65eba
+translated_from: 332bd277386b
 ---
 
 La Belgique élit 22 des 720 députés européens. Ceux-ci votent sur la législation européenne relative à l’IA, interrogent la Commission européenne et peuvent inciter l’UE à prendre l’initiative d’un accord international. C’est en écoutant les électeurs qu’ils prennent conscience de l’importance de cette question.
@@ -18,6 +18,9 @@ Notre message reste le même d’un e-mail à l’autre et tient en quatre phras
 4. L'Union européenne devrait prendre l'initiative d'une action internationale visant à interdire le développement de la superintelligence jusqu'à ce qu'un consensus scientifique s'établisse quant à la possibilité de la mettre en œuvre de manière sûre et contrôlée.
 
 La mesure concrète la plus simple que nous demandons à un député européen est de signer la « [Déclaration sur la superintelligence](https://superintelligence-statement.org/) », que quelques députés européens en exercice ont déjà signée.
+
+![Un bénévole tient une pancarte violette sur laquelle on peut lire : « 60 000 Européens affirment que l’IA doit être au service de la population, et non des milliardaires du secteur technologique ».](/images/demo-2026-09-21-wemove-sign.jpg)
+_Avec WeMove Europe, 60 000 Européens affirment que l'IA doit être au service de la population, et non des milliardaires du secteur technologique._
 
 ## Comment écrire à votre député européen
 

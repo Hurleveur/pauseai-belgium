@@ -3,7 +3,7 @@ title: Over ons
 lead: Een groep vrijwilligers in Brussel en in heel België die ervoor wil zorgen dat de mensheid de regie over haar toekomst behoudt.
 description: Wie PauseAI Belgium is, hoe wij te werk gaan en wat wij tot nu toe hebben gedaan.
 machine_translated: true
-translated_from: 19219e95b8c2
+translated_from: 72795c963826
 ---
 
 PauseAI Belgium is de Belgische afdeling van [PauseAI](https://pauseai.info/about), een internationale grassrootsbeweging die oproept tot een pauze in de ontwikkeling van de krachtigste AI-systemen totdat wij weten hoe wij deze veilig kunnen maken. Sommigen van ons zijn werkzaam in de AI-sector, op het gebied van cyberbeveiliging of binnen het EU-beleid; velen van ons zijn dat niet. Niemand wordt hiervoor betaald.
@@ -12,10 +12,12 @@ Wij zijn onafhankelijk van welke politieke partij dan ook, vreedzaam en geweldlo
 
 ## Waarom wij ons bij deze groep hebben aangesloten {#why-we-joined}
 
-Ieder van ons is hier om zijn of haar eigen redenen terechtgekomen. In onze eigen woorden:
+Mensen komen om verschillende redenen naar PauseAI Belgium. Hier volgt er één:
 
-> Ik werkte vroeger in een AI-laboratorium, waar ik de risico’s van AI heb leren inzien. De mensen die deze systemen bouwen, zeggen nu openlijk dat zij er geen volledige controle over hebben, maar de meeste mensen om mij heen hadden daar geen idee van. Ik ben lid geworden van PauseAI omdat deze organisatie al had uitgewerkt wat gewone mensen kunnen doen met weinig tijd en beperkte middelen. Nu is het moment aangebroken om anderen hierover te informeren.
+> Ik werkte vroeger in een klein AI-laboratorium, waar ik de risico’s van AI heb leren inzien. De mensen die deze systemen ontwikkelen, zeggen nu openlijk dat zij er geen volledige controle over hebben, maar de meeste mensen om mij heen hadden daar geen idee van. Ik ben lid geworden van PauseAI omdat deze organisatie al had uitgewerkt wat gewone mensen kunnen doen met weinig tijd en beperkte middelen. Nu is het moment aangebroken om anderen hierover te informeren.
 > Een vrijwilliger van PauseAI Belgium
+
+Maakt u zich ook zorgen? U hoeft geen achtergrond in AI te hebben om te helpen: [ontdek hoe u mee kunt doen](/nl/join/).
 
 ## Hoe wij te werk gaan
 
@@ -31,12 +33,15 @@ Ieder van ons is hier om zijn of haar eigen redenen terechtgekomen. In onze eige
 
 ## Wat wij hebben gedaan
 
-- **21–23 februari 2026:** PauseCon vond plaats in Brussel: twee dagen training voor PauseAI-organisatoren uit tal van landen, gevolgd door een openbare conferentie in het Europees Parlement met Stuart Russell en Europarlementariër Brando Benifei, die als mederapporteur de AI-wet door het Parlement heeft geloodst.
+- **21–23 februari 2026:** [PauseCon](https://forum.effectivealtruism.org/posts/BpzBacaPFFnnAPdbK/one-year-of-pauseai-uk) vond plaats in Brussel: twee dagen training voor PauseAI-organisatoren uit tal van landen, gevolgd door een openbare conferentie in het Europees Parlement met Stuart Russell en Europarlementariër Brando Benifei, die als mederapporteur de AI-wet door het Parlement heeft geloodst.
 - **Sinds juli 2026 vindt er** wekelijks een telefonische vergadering plaats, die openstaat voor alle leden.
 - **Zomer 2026:** wij hebben meegeholpen bij het opstellen van een brief aan de leden van het Europees Parlement over het incident met OpenAI en Hugging Face, waarin wij hen verzochten de Commissie te vragen of de AI-wet hierop van toepassing is en de [Verklaring over superintelligentie](https://superintelligence-statement.org/) te ondertekenen.
-- **September 2026:** een aantal van ons bezocht de PauseCon in Londen, waar afdelingen uit tal van landen gezamenlijk een training volgden en Britse parlementsleden ontmoetten.
-- **21 september 2026:** een demonstratie van meer dan 30 mensen voor het Europees Parlement, als onderdeel van een wereldwijde actieweek van PauseAI. Er waren twee journalisten aanwezig.
+- **5–7 september 2026:** een aantal van ons is naar [PauseCon in Londen](https://luma.com/4be2eqz9) geweest, waar afdelingen uit vele landen gezamenlijk een training hebben gevolgd en Britse parlementsleden hebben ontmoet.
+- **21 september 2026:** een [demonstratie](https://luma.com/s8bbku99) van meer dan 30 mensen voor het Europees Parlement, als onderdeel van een wereldwijde actieweek van PauseAI. Er waren twee journalisten aanwezig.
 - **11 oktober 2026:** wij hebben 750 flyers uitgedeeld tijdens de Klimaatmars in Brussel.
+
+![Drie vrijwilligers met sandwichborden van PauseAI in het Frans tijdens de klimaatmars.](/images/climate-march-2026-10-11-boards.jpg)
+_Bordjes tijdens de Klimaatmars in Brussel, 11 oktober 2026. Wij hebben 750 flyers uitgedeeld._
 
 ## Hoe wij zijn georganiseerd
 

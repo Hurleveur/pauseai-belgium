@@ -3,7 +3,7 @@ title: Neem contact op met uw leden van het Europees Parlement
 lead: De EU stelt haar AI-regels op in Brussel. Leden van het Europees Parlement luisteren naar de mensen die hen hebben gekozen, en een kort persoonlijk e-mailbericht is voldoende om een begin te maken.
 description: Hoe kunt u PauseAI Belgium helpen om de Belgische leden van het Europees Parlement te informeren over de risico’s van geavanceerde AI?
 machine_translated: true
-translated_from: 0f692ce65eba
+translated_from: 332bd277386b
 ---
 
 België kiest 22 van de 720 leden van het Europees Parlement (EP-leden). Zij stemmen over de EU-wetgeving inzake AI, stellen vragen aan de Europese Commissie en kunnen er bij de EU op aandringen het voortouw te nemen bij het sluiten van een internationale overeenkomst. Door te luisteren naar de kiezers leren zij dat dit een belangrijke kwestie is.
@@ -18,6 +18,9 @@ Onze boodschap blijft in elke e-mail hetzelfde en kan in vier zinnen worden same
 4. De EU zou het voortouw moeten nemen bij een internationaal initiatief om de ontwikkeling van superintelligentie te verbieden totdat er wetenschappelijke consensus bestaat dat dit op een veilige en beheersbare manier kan worden gerealiseerd.
 
 De eenvoudigste concrete stap die wij van een lid van het Europees Parlement vragen, is het ondertekenen van de [Verklaring inzake superintelligentie](https://superintelligence-statement.org/), die enkele zittende leden van het Europees Parlement reeds hebben ondertekend.
+
+![Een vrijwilliger houdt een paars bord omhoog met de tekst „60.000 Europeanen vinden dat AI ons moet dienen, niet de techmiljardairs“.](/images/demo-2026-09-21-wemove-sign.jpg)
+_Via WeMove Europe stellen 60.000 Europeanen dat AI ons ten dienste moet staan, en niet de techmiljardairs._
 
 ## Hoe kunt u uw lid van het Europees Parlement aanschrijven?
 

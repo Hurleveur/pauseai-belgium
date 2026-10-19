@@ -3,7 +3,7 @@ title: Notre proposition
 lead: Une pause internationale temporaire dans l'entraînement des systèmes d'IA générale les plus puissants, jusqu'à ce que nous sachions comment les construire en toute sécurité et les maintenir sous contrôle démocratique.
 description: Ce que demande PauseAI Belgium, sur la base de la proposition de PauseAI.
 machine_translated: true
-translated_from: ddde66318a19
+translated_from: 6ba8b6be93f6
 ---
 
 Aucun pays ni aucune entreprise ne s'arrêtera de son propre chef tant que les autres continueront à se livrer à une course effrénée. C'est pourquoi cette pause doit être **internationale**, convenue dans le cadre d'un traité et appliquée conjointement.
@@ -26,6 +26,9 @@ Cette suspension vise les plus grands modèles d’IA _générale_, c’est-à-d
 ## Pourquoi la Belgique a un rôle à jouer
 
 C’est à Bruxelles que l’UE élabore ses règles en matière d’IA. Le règlement européen sur l’IA considère déjà les modèles les plus performants comme une source de risque systémique, et son [code de bonnes pratiques](https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai) demande à leurs concepteurs d’évaluer et de réduire ces risques. La Belgique peut inciter l’UE à aller plus loin : mettre sur la table une pause internationale lors du prochain sommet sur l’IA, et soutenir les outils de vérification qui permettraient de la rendre applicable.
+
+![Un groupe d’une vingtaine de personnes brandissant des pancartes sur la place, avec le Parlement européen en arrière-plan.](/images/demo-2026-09-21-crowd.jpg)
+_Des bénévoles et des sympathisants devant le Parlement européen._
 
 ## Et si tout se passait bien ?
 

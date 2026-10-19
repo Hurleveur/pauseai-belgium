@@ -3,7 +3,7 @@ title: Ons voorstel
 lead: Een tijdelijke, internationale pauze in het trainen van de krachtigste algemene AI-systemen, totdat wij weten hoe wij deze op veilige wijze kunnen bouwen en onder democratische controle kunnen houden.
 description: Wat PauseAI België vraagt, op basis van het voorstel van PauseAI.
 machine_translated: true
-translated_from: ddde66318a19
+translated_from: 6ba8b6be93f6
 ---
 
 Geen enkel land of bedrijf zal uit eigen beweging stoppen zolang anderen de race voortzetten. Daarom moet de pauze **internationaal** zijn, in een verdrag worden vastgelegd en gezamenlijk worden gehandhaafd.
@@ -26,6 +26,9 @@ De pauze is gericht op de grootste _algemene_ AI-modellen, namelijk die welke ta
 ## Waarom België hierin een rol speelt
 
 Brussel is de plaats waar de EU haar AI-regels opstelt. De EU-AI-verordening beschouwt de meest geavanceerde modellen nu al als een bron van systeemrisico’s, en [de bijbehorende gedragscode](https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai) vraagt de makers ervan om die risico’s te beoordelen en te beperken. België kan er bij de EU op aandringen om verder te gaan: om tijdens de volgende AI-top een internationale pauze ter discussie te stellen en om de verificatie-instrumenten te ondersteunen die dit afdwingbaar zouden maken.
+
+![Een groep van ongeveer twintig mensen met posters op het plein, met het Europees Parlement op de achtergrond.](/images/demo-2026-09-21-crowd.jpg)
+_Vrijwilligers en sympathisanten voor het Europees Parlement._
 
 ## Wat als het goed zou verlopen?
 
