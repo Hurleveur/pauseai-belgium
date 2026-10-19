@@ -157,7 +157,7 @@
 		padding-block: 9rem 5rem;
 	}
 	.hero h1 {
-		max-width: 13ch;
+		max-width: 18ch;
 	}
 	.lead {
 		max-width: 46ch;
