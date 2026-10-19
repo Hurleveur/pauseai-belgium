@@ -31,11 +31,11 @@ Worried too? You do not need a background in AI to help: [see how you can join](
 
 ## What we have done
 
-- **21–23 February 2026:** PauseCon came to Brussels: two days of training for PauseAI organisers from many countries, then a public conference in the European Parliament with Stuart Russell and Brando Benifei MEP, who steered the AI Act through Parliament as co-rapporteur.
+- **21–23 February 2026:** [PauseCon](https://forum.effectivealtruism.org/posts/BpzBacaPFFnnAPdbK/one-year-of-pauseai-uk) came to Brussels: two days of training for PauseAI organisers from many countries, then a public conference in the European Parliament with Stuart Russell and Brando Benifei MEP, who steered the AI Act through Parliament as co-rapporteur.
 - **Since July 2026**, a call every week, open to all members.
 - **Summer 2026:** we helped write to Members of the European Parliament about the OpenAI and Hugging Face incident, asking them to question the Commission on whether the AI Act covers it and to sign the [Statement on Superintelligence](https://superintelligence-statement.org/).
-- **September 2026:** some of us went to PauseCon in London, where chapters from many countries trained together and met British members of parliament.
-- **21 September 2026:** a demonstration of over 30 people in front of the European Parliament, as part of a PauseAI week of action across the world. Two journalists came.
+- **5–7 September 2026:** some of us went to [PauseCon in London](https://luma.com/4be2eqz9), where chapters from many countries trained together and met British members of parliament.
+- **21 September 2026:** a [demonstration](https://luma.com/s8bbku99) of over 30 people in front of the European Parliament, as part of a PauseAI week of action across the world. Two journalists came.
 - **11 October 2026:** we handed out 750 flyers at the Brussels Climate March.
 
 ## How we are organised
