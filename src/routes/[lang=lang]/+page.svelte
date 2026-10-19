@@ -34,7 +34,6 @@
 		<p class="lead">{home.hero.lead}</p>
 		<div class="actions">
 			<a class="button" href={home.hero.cta_href}>{home.hero.cta_label}</a>
-			<a class="button ghost" href="/{lang}/why-i-joined/">{t(lang, 'nav_thoughts')}</a>
 		</div>
 	</div>
 </section>
@@ -111,7 +110,6 @@
 		<p>{home.thoughts.quote}</p>
 		<footer>{home.thoughts.author}</footer>
 	</blockquote>
-	<a class="button ghost" href="/{lang}/why-i-joined/">{home.thoughts.link_label}</a>
 </section>
 
 {#if home.gallery?.length}

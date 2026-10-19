@@ -33,7 +33,7 @@ We are independent of any political party, peaceful and non-violent. We are not 
 Everything is coordinated in a weekly online call and a group chat. Two working groups carry most of the work:
 
 - **MEPs and politicians**: writing to Belgian MEPs and members of parliament, and building a relationship with them over time. [How you can help](/en/meps/).
-- **Events**: demonstrations, stands, [flyering](/en/flyers/), and a monthly in-person meetup we are starting on weekends.
+- **Events**: demonstrations, stands, flyering, and a monthly in-person meetup we are starting on weekends.
 
 Each member does what fits their time and skills. Some come to one demonstration a year, others write emails every week, translate, take photos or keep our social media going.
 

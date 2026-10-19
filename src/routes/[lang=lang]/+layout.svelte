@@ -11,8 +11,7 @@
 		{ href: `/${lang}/problem/`, label: t(lang, 'nav_problem') },
 		{ href: `/${lang}/proposal/`, label: t(lang, 'nav_proposal') },
 		{ href: `/${lang}/meps/`, label: t(lang, 'nav_meps') },
-		{ href: `/${lang}/about/`, label: t(lang, 'nav_about') },
-		{ href: `/${lang}/why-i-joined/`, label: t(lang, 'nav_thoughts') }
+		{ href: `/${lang}/about/`, label: t(lang, 'nav_about') }
 	]);
 
 	// Same page in another language: swap the first path segment.

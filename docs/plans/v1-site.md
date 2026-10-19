@@ -44,7 +44,7 @@
 
 - Home (hero, intro, pamphlet-derived sections, resources, gallery, essay teaser), essay page, join/contact.
 - Done-check: build passes; screenshots at 1280 and 390 px reviewed; keyboard focus visible; reduced motion respected.
-- Status: done 2026-10-19 in English (problem, proposal, why-i-joined, join). Photos go through `scripts/add-photo.sh` (strips metadata).
+- Status: done 2026-10-19 in English (problem, proposal, why-i-joined, join). Photos go through `scripts/add-photo.sh` (strips metadata). The why-i-joined and flyers pages were taken off on 2026-10-19; both are in git history.
 
 ### 5. DeepL action
 

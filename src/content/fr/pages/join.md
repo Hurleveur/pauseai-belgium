@@ -3,7 +3,7 @@ title: Rejoignez-nous
 lead: L'IA vous inquiète ? Vous pouvez faire bouger les choses. Aucune expérience n'est requise, il suffit d'un peu de temps et d'attention.
 description: Comment rejoindre PauseAI Belgium, un groupe de bénévoles présent à Bruxelles et dans toute la Belgique.
 machine_translated: true
-translated_from: 974a3877ee43
+translated_from: 73b910a03093
 ---
 
 PauseAI Belgium est une section couvrant l’ensemble du pays, qui travaille en néerlandais, en français et en anglais. Nous sommes pacifiques et non violents. Nous ne sommes pas contre l’IA : nous utilisons nous-mêmes des outils d’IA. Nous souhaitons uniquement une pause concernant les systèmes les plus puissants et les moins bien compris.
@@ -11,7 +11,7 @@ PauseAI Belgium est une section couvrant l’ensemble du pays, qui travaille en 
 ## Nos actions
 
 - **Manifestations.** Notre première manifestation a eu lieu le 21 septembre 2026 devant le Parlement européen. La prochaine manifestation mondiale de PauseAI aura lieu le [5 décembre 2026](https://lu.ma/pauseai-dec26).
-- **Distribution de tracts et actions de sensibilisation.** Lors de la Marche pour le climat de Bruxelles, le 11 octobre 2026, nous avons distribué 750 tracts. [Nos tracts et affiches](/fr/flyers/) sont à imprimer librement.
+- **Distribution de tracts et actions de sensibilisation.** Lors de la Marche pour le climat de Bruxelles, le 11 octobre 2026, nous avons distribué 750 tracts.
 - **Nous dialoguons avec les décideurs.** Nous écrivons aux ministres belges, aux députés belges et aux députés européens pour leur demander de soutenir un traité international.
 - **Des réunions hebdomadaires** en ligne pour tous les membres, ainsi qu’une rencontre mensuelle en présentiel que nous commençons à organiser le week-end.
 
