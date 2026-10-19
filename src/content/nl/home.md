@@ -129,7 +129,7 @@ gallery:
     alt: Een man met een pet en een PauseAI-T-shirt spreekt in een megafoon.
     caption: Toespraken via een megafoon voor het parlement.
 thoughts:
-  quote: Gaan we de wereld op het spel zetten omdat we lui zijn? Omdat we niet op tijd wakker werden?
+  quote: In tijden van nood vindt de mensheid elkaar. We moeten er alleen voor zorgen dat het niet te laat is.
   author: Alexandre De Groodt, vrijwilliger bij PauseAI Belgium
   link_label: Lees waarom ik me heb aangesloten
 join:
@@ -138,5 +138,5 @@ join:
   cta_label: Sluit u bij ons aan
   cta_href: /nl/join/
 machine_translated: true
-translated_from: 69090ec97cf3
+translated_from: e165e2ba6d93
 ---

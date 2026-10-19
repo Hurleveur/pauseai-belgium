@@ -129,7 +129,7 @@ gallery:
     alt: Un homme portant une casquette plate et un t-shirt PauseAI s'exprime dans un mégaphone.
     caption: Discours au mégaphone devant le Parlement.
 thoughts:
-  quote: Allons-nous mettre le monde en danger par paresse ? Parce que nous n'avons pas su nous réveiller à temps ?
+  quote: Dans l'adversité, l'humanité sait s'unir. Il faut seulement veiller à ce qu'il ne soit pas trop tard.
   author: Alexandre De Groodt, bénévole de PauseAI Belgium
   link_label: Lire pourquoi j'ai rejoint PauseAI
 join:
@@ -138,5 +138,5 @@ join:
   cta_label: Rejoignez-nous
   cta_href: /fr/join/
 machine_translated: true
-translated_from: 69090ec97cf3
+translated_from: e165e2ba6d93
 ---

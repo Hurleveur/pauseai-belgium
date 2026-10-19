@@ -129,7 +129,7 @@ gallery:
     alt: A man in a flat cap and PauseAI T-shirt speaks into a megaphone.
     caption: Megaphone speeches in front of the Parliament.
 thoughts:
-  quote: Are we going to risk the world because we are lazy? Because we couldn't wake up in time?
+  quote: In times of need, humanity comes together. We must only make sure it is not too late.
   author: Alexandre De Groodt, PauseAI Belgium volunteer
   link_label: Read why I joined
 join:
