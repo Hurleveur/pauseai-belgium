@@ -10,10 +10,12 @@ We are independent of any political party, peaceful and non-violent. We are not 
 
 ## Why we joined {#why-we-joined}
 
-Each of us came to this for our own reasons. In our own words:
+People come to PauseAI Belgium for different reasons. Here is one of them:
 
-> I used to work in an AI lab, where I came to see the risks that come with AI. The people building these systems now say openly that they cannot fully control them, yet most people around me had no idea. I joined PauseAI because it had already worked out what ordinary people can do with little time and few resources. Now is the time to tell others.
+> I used to work in a small AI lab, where I came to see the risks that come with AI. The people building these systems now say openly that they cannot fully control them, yet most people around me had no idea. I joined PauseAI because it had already worked out what ordinary people can do with little time and few resources. Now is the time to tell others.
 > A PauseAI Belgium volunteer
+
+Worried too? You do not need a background in AI to help: [see how you can join](/en/join/).
 
 ## How we work
 
