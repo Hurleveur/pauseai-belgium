@@ -11,9 +11,11 @@ export const localeNames: Record<Locale, string> = {
 // Interface strings only; page content lives in src/content/<locale>/.
 const ui = {
 	en: {
+		nav_about: 'About us',
 		nav_problem: 'The problem',
 		nav_proposal: 'Our proposal',
 		nav_thoughts: 'Why I joined',
+		nav_meps: 'Your MEPs',
 		nav_join: 'Join us',
 		skip: 'Skip to content',
 		resources: 'Watch and read',
@@ -30,9 +32,11 @@ const ui = {
 		event_details: 'Details and registration'
 	},
 	nl: {
+		nav_about: 'Over ons',
 		nav_problem: 'Het probleem',
 		nav_proposal: 'Ons voorstel',
 		nav_thoughts: 'Waarom ik meedoe',
+		nav_meps: 'Europarlement',
 		nav_join: 'Doe mee',
 		skip: 'Naar de inhoud',
 		resources: 'Kijken en lezen',
@@ -50,9 +54,11 @@ const ui = {
 		event_details: 'Details en inschrijving'
 	},
 	fr: {
+		nav_about: 'À propos',
 		nav_problem: 'Le problème',
 		nav_proposal: 'Notre proposition',
 		nav_thoughts: 'Pourquoi je m’engage',
+		nav_meps: 'Eurodéputés',
 		nav_join: 'Nous rejoindre',
 		skip: 'Aller au contenu',
 		resources: 'À voir et à lire',

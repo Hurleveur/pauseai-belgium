@@ -11,7 +11,7 @@ PauseAI Belgium is one chapter for the whole country, working in Dutch, French a
 - **Demonstrations.** Our first was on 21 September 2026 in front of the European Parliament. The next global PauseAI protest is on [5 December 2026](https://lu.ma/pauseai-dec26).
 - **Flyering and outreach.** At the Brussels Climate March on 11 October 2026 we handed out 750 flyers.
 - **Talking to decision makers.** We write to Belgian ministers, members of parliament and MEPs, and ask them to support an international treaty.
-- **Weekly meetings** online, and meetups in person.
+- **Weekly calls** online for all members, and a monthly meetup in person that we are starting on weekends.
 
 ## How to start
 
@@ -19,11 +19,11 @@ PauseAI Belgium is one chapter for the whole country, working in Dutch, French a
 2. **Come to an event.** Our events in Belgium are on [the PauseAI Belgium calendar](https://luma.com/PauseAI.be); protests and online events from all chapters are on [the PauseAI worldwide calendar](https://lu.ma/PauseAI).
 3. **Follow us** on [Instagram](https://www.instagram.com/pauseaibelgium/).
 
-Questions? Write to [alexandre@pauseai.info](mailto:alexandre@pauseai.info), who welcomes new members.
+The quickest way in is to write to [alexandre@pauseai.info](mailto:alexandre@pauseai.info). Tell us a bit about yourself and what you would like to do: we onboard every new member on a call and help you take a first step. Interested in politics? See [how to help with our MEP work](/en/meps/). More [about us](/en/about/).
 
 ## On your own, today
 
 - Sign the [Statement on Superintelligence](https://superintelligence-statement.org/).
 - Talk about it with friends and family. Many people still do not know what is happening.
-- Write to your representatives. In Belgium, your MEPs decide on EU AI rules.
+- Write to your representatives. Your MEPs vote on EU AI rules: [here is how](/en/meps/).
 - [Donate to PauseAI](https://pauseai.info/donate).

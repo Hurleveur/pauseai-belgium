@@ -10,6 +10,8 @@
 	const nav = $derived([
 		{ href: `/${lang}/problem/`, label: t(lang, 'nav_problem') },
 		{ href: `/${lang}/proposal/`, label: t(lang, 'nav_proposal') },
+		{ href: `/${lang}/meps/`, label: t(lang, 'nav_meps') },
+		{ href: `/${lang}/about/`, label: t(lang, 'nav_about') },
 		{ href: `/${lang}/why-i-joined/`, label: t(lang, 'nav_thoughts') }
 	]);
 
@@ -123,10 +125,14 @@
 		margin: 0;
 		padding: 0;
 	}
+	nav ul {
+		gap: 1.4rem;
+	}
 	nav a {
 		color: var(--text);
 		text-decoration: none;
 		font-size: 1rem;
+		white-space: nowrap;
 	}
 	nav a:hover,
 	nav a[aria-current='page'] {
@@ -161,7 +167,7 @@
 		font-size: 0.95rem;
 	}
 
-	@media (max-width: 860px) {
+	@media (max-width: 1200px) {
 		.bar {
 			flex-wrap: wrap;
 			gap: 0.8rem 1rem;
