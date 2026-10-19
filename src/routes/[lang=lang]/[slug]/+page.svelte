@@ -29,10 +29,10 @@
 		padding-top: clamp(8rem, 14vw, 11rem);
 	}
 	header {
-		max-width: 22ch;
 		margin-bottom: 2.5rem;
 	}
 	header h1 {
+		max-width: 16ch;
 		font-size: clamp(2.4rem, 5vw, 4.2rem);
 	}
 	.lead {
