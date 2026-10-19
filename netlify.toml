@@ -6,19 +6,23 @@
   NODE_VERSION = "22"
 
 # Send / to the visitor's browser language; English otherwise.
+# force: build/index.html exists (a JS fallback for other hosts), and Netlify skips a rule that a file shadows.
 [[redirects]]
   from = "/"
   to = "/nl/"
   status = 302
+  force = true
   conditions = { Language = ["nl"] }
 
 [[redirects]]
   from = "/"
   to = "/fr/"
   status = 302
+  force = true
   conditions = { Language = ["fr"] }
 
 [[redirects]]
   from = "/"
   to = "/en/"
   status = 302
+  force = true

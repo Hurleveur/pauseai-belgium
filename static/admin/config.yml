@@ -4,7 +4,7 @@ backend:
   name: github
   repo: Hurleveur/pauseai-belgium
   branch: main
-  # base_url: set to the OAuth client once the site is on Netlify (see docs/plans/v1-site.md, chunk 6)
+  # No base_url: Sveltia signs in through Netlify, using the GitHub OAuth app linked in the Netlify site settings.
 
 media_folder: static/images
 public_folder: /images
