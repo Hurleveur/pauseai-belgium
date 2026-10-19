@@ -14,6 +14,8 @@
 <article class="wrap page">
 	{#if data.fallback}
 		<p class="notice" lang="en">{t(data.lang, 'untranslated')}</p>
+	{:else if data.meta.machine_translated}
+		<p class="notice">{t(data.lang, 'machine_translated')}</p>
 	{/if}
 	<header>
 		<h1>{data.meta.title}</h1>

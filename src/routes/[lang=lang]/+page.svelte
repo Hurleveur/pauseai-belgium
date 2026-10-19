@@ -38,6 +38,8 @@
 
 {#if data.fallback}
 	<p class="wrap notice" lang="en">{t(lang, 'untranslated')}</p>
+{:else if home.machine_translated}
+	<p class="wrap notice">{t(lang, 'machine_translated')}</p>
 {/if}
 
 <section class="wrap points" aria-label="Why a pause">

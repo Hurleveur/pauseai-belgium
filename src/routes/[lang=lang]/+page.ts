@@ -24,6 +24,7 @@ export type Home = {
 	gallery: Photo[];
 	thoughts: { quote: string; author: string; link_label: string };
 	join: { heading: string; body: string; cta_label: string; cta_href: string };
+	machine_translated?: boolean;
 };
 
 export const load: PageLoad = ({ params, data }) => {

@@ -1,0 +1,34 @@
+# Drafts NL and FR pages with DeepL whenever the English content changes, and commits them to main.
+# Needs the repo secret DEEPL (a DeepL API key). Reviewed translations are never overwritten:
+# see scripts/translate.ts.
+name: Translate
+on:
+  push:
+    branches: [main]
+    paths: ['src/content/en/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: translate
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Translate
+        env:
+          DEEPL_API_KEY: ${{ secrets.DEEPL }}
+        run: node scripts/translate.ts
+      - name: Commit drafts
+        run: |
+          git add src/content/nl src/content/fr
+          if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Draft NL and FR translations with DeepL'
+          git push

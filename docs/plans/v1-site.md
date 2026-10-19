@@ -46,9 +46,10 @@
 - Done-check: build passes; screenshots at 1280 and 390 px reviewed; keyboard focus visible; reduced motion respected.
 - Status: done 2026-10-19 in English (problem, proposal, why-i-joined, join). Photos go through `scripts/add-photo.sh` (strips metadata).
 
-### 5. DeepL action (later)
+### 5. DeepL action
 
-- `.github/workflows/translate.yml` + `scripts/translate.mjs`. Needs a DeepL API key as a repo secret, set by Alexandre.
+- `.github/workflows/translate.yml` + `scripts/translate.ts`, repo secret `DEEPL`.
+- Status: built 2026-10-19; markdown/URL round trip tested on all English content with a stand-in translator. First real DeepL run: see the Actions tab.
 
 ### 6. Deploy (later, ask first)
 
@@ -60,5 +61,5 @@
 - The proposal page's "Why Belgium has a role" section is a Claude draft; needs group approval.
 - The AI Impacts "10%" figure is left off the site until its source and date are checked.
 - PauseCon Brussels photos: ask the organisers or the PauseAI Instagram.
-- DeepL API key; Netlify account.
+- Netlify account.
 - Netlify build hook URL as repo secret `NETLIFY_BUILD_HOOK`, so `.github/workflows/rebuild.yml` refreshes the events list daily (events are fetched from Luma at build time: its feeds send no CORS headers, so the browser cannot read them).
