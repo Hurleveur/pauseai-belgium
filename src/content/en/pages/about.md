@@ -8,6 +8,13 @@ PauseAI Belgium is the Belgian chapter of [PauseAI](https://pauseai.info/about),
 
 We are independent of any political party, peaceful and non-violent. We are not against AI: we use AI tools ourselves. We oppose one race, the race to build systems more powerful than us before anyone knows how to control them.
 
+## Why we joined {#why-we-joined}
+
+Each of us came to this for our own reasons. In our own words:
+
+> I used to work on making AI more capable myself. When I realised how dangerous that was, I took my research offline. The people building these systems now say openly that they cannot fully control them, yet most people around me had no idea. I joined PauseAI because it had already worked out what ordinary people can do with little time and few resources. Now is the time to tell others.
+> A PauseAI Belgium volunteer
+
 ## How we work
 
 **We start from facts.** One exaggerated claim costs a movement more than ten correct ones earn it. We check every figure we use against its source, and we link to it.

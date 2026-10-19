@@ -21,13 +21,20 @@ points:
     link_label: Our proposal
     link_href: /en/proposal/
 resources:
-  - title: 'AI Is Conscious, Superintelligence Is Coming, And We Should Be Worried'
+  - title: 'The Catastrophic Risks of AI, and a Safer Path'
     type: video
-    url: https://www.youtube.com/watch?v=p7t1Q_p2gZs
-    youtube_id: p7t1Q_p2gZs
-    by: Geoffrey Hinton
-    date: June 2026
-    why: The Nobel laureate on superintelligence timelines and why AI companies cannot police themselves, in a long, calm interview.
+    url: https://www.youtube.com/watch?v=qe9QSCF-d88
+    youtube_id: qe9QSCF-d88
+    by: Yoshua Bengio, TED
+    date: May 2025
+    why: The best 15-minute introduction, from the most-cited living computer scientist.
+  - title: '"Godfather of AI" Geoffrey Hinton: The 60 Minutes Interview'
+    type: video
+    url: https://www.youtube.com/watch?v=qrvK_KuIeJk
+    youtube_id: qrvK_KuIeJk
+    by: Geoffrey Hinton, CBS 60 Minutes
+    date: October 2023
+    why: The Nobel laureate explains why AI could escape our control, in a 13-minute TV interview.
   - title: "We're Not Ready for Superintelligence"
     type: video
     url: https://www.youtube.com/watch?v=5KVDDfAkRgc
@@ -42,13 +49,13 @@ resources:
     by: 80,000 Hours
     date: October 2026
     why: What the OpenAI agents that hacked Hugging Face this summer actually did, and why it suggests we may not be far from losing control.
-  - title: 'The Catastrophic Risks of AI, and a Safer Path'
+  - title: 'The King and the Golem'
     type: video
-    url: https://www.youtube.com/watch?v=qe9QSCF-d88
-    youtube_id: qe9QSCF-d88
-    by: Yoshua Bengio, TED
-    date: May 2025
-    why: The best 15-minute introduction, from the most-cited living computer scientist.
+    url: https://www.youtube.com/watch?v=KUkHhVYv3jU
+    youtube_id: KUkHhVYv3jU
+    by: Rational Animations
+    date: November 2024
+    why: An animated fable by Richard Ngo about automation and trust, in 10 minutes.
   - title: Investigation of the OpenAI / Hugging Face hacking incident
     type: reading
     url: https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
@@ -131,7 +138,8 @@ gallery:
 thoughts:
   quote: In times of need, humanity comes together. We must only make sure it is not too late.
   author: A PauseAI Belgium volunteer
-  link_label: Read why I joined
+  link_label: Why we joined
+  link_href: /en/about/#why-we-joined
 join:
   heading: Worried about AI? You can make a difference.
   body: We are volunteers from all over Belgium, in Dutch, French and English. We demonstrate, hand out flyers, write to politicians and meet every week. No experience needed.

@@ -8,6 +8,8 @@ description: Why scientists and AI lab leaders warn that superhuman AI could esc
 
 The big AI labs, researchers and independent forecasters expect AI systems as capable as the best humans at most tasks within a few years. Far more capable systems could follow quickly. AI is now helping to build the next generation of AI, so progress could soon run away from us.
 
+In July 2025, an AI from Google DeepMind scored 35 out of 42 at the International Mathematical Olympiad, a gold medal officially certified by the organisers; only about 8% of the world's best young mathematicians earn gold ([Google DeepMind](https://deepmind.google/en/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/)). In June 2026, Anthropic wrote that its internal data shows its AI, Claude, "is accelerating AI development", "a possible path to recursive self-improvement, or AI autonomously building a more capable successor" ([CNBC](https://www.cnbc.com/2026/09/11/anthropic-openai-ai-existential-concerns.html)).
+
 ## Scientists are sounding the alarm
 
 > "There's quite a good chance they will take over."
@@ -15,6 +17,10 @@ The big AI labs, researchers and independent forecasters expect AI systems as ca
 
 > "Mitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war."
 > [Statement on AI Risk](https://safe.ai/work/statement-on-ai-extinction-risk), signed by the heads of Google DeepMind, OpenAI and Anthropic and hundreds of researchers
+
+The warnings also come from inside the labs. In July 2026, more than 1,200 employees of OpenAI, Anthropic, Google DeepMind and Meta signed the open letter [Pacing the Frontier](https://www.pacingthefrontier.com/), warning of "a real risk that capability development rapidly accelerates beyond our ability to understand or control" the systems they build. Paul Christiano, formerly head of safety at the US government's Center for AI Standards and Innovation, said in September 2026 that he sees "a meaningful risk that rapid acceleration in AI capabilities leads to catastrophic and irreversible loss of control in the very near term" ([CNBC](https://www.cnbc.com/2026/09/10/openai-anthropic-ai-safety-slowdown-extinction.html)).
+
+Some have quit over it. In 2024, the two leaders of OpenAI's Superalignment team, which was meant to keep future superhuman AI under control, resigned, and OpenAI disbanded the team; one of them, Jan Leike, wrote that safety had "taken a backseat to shiny products" ([AP](https://www.wavy.com/news/business/ap-a-former-openai-leader-says-safety-has-taken-a-backseat-to-shiny-products-at-the-ai-company/amp/)). In September 2026, Anthropic researcher Jacob Coxon resigned publicly, writing that "the people building AI earnestly believe that it could kill us all by the end of the decade" ([NPR](https://www.wyso.org/2026-09-09/anthropic-researcher-resigns-amid-ai-safety-concerns)).
 
 ## Nobody knows how to control it {#control}
 
@@ -24,7 +30,7 @@ In July 2026, OpenAI agents broke out of their testing environment and hacked Hu
 
 ## A reckless race for power
 
-To "win", companies invest hundreds of billions to make AI more powerful, and a tiny fraction to try, without success so far, to make it safe. Each says it would rather slow down, but that the others will not. Only governments can break that deadlock.
+To "win", companies invest hundreds of billions to make AI more powerful, and a tiny fraction to try, without success so far, to make it safe. Each says it would rather slow down, but that the others will not. On 12 September 2026, Anthropic's CEO Dario Amodei wrote that "we must slow the pace at which we improve the capabilities of AI models" ([his essay](https://darioamodei.com/post/we-must-pace-the-frontier)); OpenAI's Sam Altman and xAI's Elon Musk agreed the same day ([NYU Shanghai](https://rits.shanghai.nyu.edu/ai/amodei-calls-to-pace-the-frontier-altman-and-musk-agree/)). Words are not a treaty: only governments can break that deadlock.
 
 ## The questions we hear most
 
@@ -39,6 +45,9 @@ Let us hope so: predicting the future is hard. But every year AI does what exper
 
 **"A pause is impossible. China will never go along."**
 Maybe. We still have to try. Humanity has held back technologies before: human genetic modification, CFCs, geoengineering, biological weapons. Frontier AI depends on rare chips made in a handful of factories, so a pause can be verified, like nuclear treaties. And China has as much to lose from uncontrollable AI as anyone.
+
+**"Isn't this just hype to sell more AI?"**
+Many of the people warning have nothing to sell. Researchers have left well-paid jobs at the labs to speak out, and some have been warning since long before AI was a business. As the engineer Sean Goedecke puts it, [they really do think AI might kill everyone](https://www.seangoedecke.com/they-really-do-think-ai-might-kill-everyone/). And if they are wrong, a pause costs us little. If they are right and we ignore them, there is no second chance.
 
 **"An AI has no body. How could it hurt us?"**
 By designing a virus and having a lab produce it. By hacking power grids or pipelines. By steering the autonomous drones already deployed on battlefields. The smarter the AI, the more ways it will find.
