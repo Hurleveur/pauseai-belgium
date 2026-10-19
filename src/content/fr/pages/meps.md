@@ -14,8 +14,8 @@ Notre message reste le même d’un e-mail à l’autre et tient en quatre phras
 
 1. Des lauréats du prix Nobel, des scientifiques de premier plan spécialisés dans l’IA et les dirigeants des principales entreprises du secteur ont déclaré que la réduction du risque d’extinction lié à l’IA devait constituer une priorité mondiale.
 2. Une IA spécialisée dans les domaines de la science, de l'énergie et de la santé peut renforcer l'Europe. Une IA superintelligente échappant au contrôle humain menacerait la sécurité de l'Union.
-3. L'UE peut préserver les avantages tout en réduisant les risques en appliquant pleinement la loi sur l'IA aux systèmes les plus puissants et en dotant l'Office de l'IA de pouvoirs réels pour contrôler les activités des entreprises.
-4. L'Union européenne devrait prendre l'initiative d'une action internationale visant à interdire le développement de l'intelligence superhumaine jusqu'à ce qu'un consensus scientifique s'établisse quant à la possibilité de la mettre en œuvre de manière sûre et contrôlée.
+3. L'UE peut préserver les avantages tout en réduisant les risques en appliquant pleinement le règlement sur l'IA aux systèmes les plus puissants et en dotant le Bureau de l'IA de pouvoirs réels pour contrôler les activités des entreprises.
+4. L'Union européenne devrait prendre l'initiative d'une action internationale visant à interdire le développement de la superintelligence jusqu'à ce qu'un consensus scientifique s'établisse quant à la possibilité de la mettre en œuvre de manière sûre et contrôlée.
 
 La mesure concrète la plus simple que nous demandons à un député européen est de signer la « [Déclaration sur la superintelligence](https://superintelligence-statement.org/) », que quelques députés européens en exercice ont déjà signée.
 
@@ -30,7 +30,7 @@ La mesure concrète la plus simple que nous demandons à un député européen e
 
 ## Rejoignez le groupe de travail des députés européens
 
-Nous sommes quelques-uns à coordonner ce travail : nous recensons les députés européens qui ont été contactés, préparons de brèves notes d’information, suivons l’évolution de la loi sur l’IA et des activités du Bureau de l’IA, et organisons des réunions. Nous nous inspirons des campagnes menées précédemment auprès des parlements britannique et canadien.
+Nous sommes quelques-uns à coordonner ce travail : nous recensons les députés européens qui ont été contactés, préparons de brèves notes d’information, suivons l’évolution du règlement sur l’IA et du Bureau de l’IA, et organisons des réunions. Nous nous inspirons des campagnes menées précédemment auprès des parlements britannique et canadien.
 
 Aucune expérience en politique n'est requise. Si vous êtes capable de rédiger un e-mail clair, de lire un document politique ou de connaître quelqu'un qui travaille au Parlement, vous pouvez nous aider.
 

@@ -14,7 +14,7 @@ Onze boodschap blijft in elke e-mail hetzelfde en kan in vier zinnen worden same
 
 1. Nobelprijswinnaars, vooraanstaande AI-wetenschappers en de leidinggevenden van de belangrijkste AI-bedrijven hebben verklaard dat het verminderen van het risico op uitsterven als gevolg van AI een wereldwijde prioriteit moet zijn.
 2. Gespecialiseerde AI op het gebied van wetenschap, energie en gezondheidszorg kan Europa versterken. Superintelligente AI die aan menselijke controle ontsnapt, zou de veiligheid van de Unie in gevaar brengen.
-3. De EU kan de voordelen behouden en de risico’s beperken door de AI-wet volledig te handhaven voor de krachtigste systemen en door het AI-bureau daadwerkelijke bevoegdheden te verlenen om te controleren wat de bedrijven doen.
+3. De EU kan de voordelen behouden en de risico’s beperken door de AI-verordening volledig te handhaven voor de krachtigste systemen en door het AI-bureau daadwerkelijke bevoegdheden te verlenen om te controleren wat de bedrijven doen.
 4. De EU zou het voortouw moeten nemen bij een internationaal initiatief om de ontwikkeling van superintelligentie te verbieden totdat er wetenschappelijke consensus bestaat dat dit op een veilige en beheersbare manier kan worden gerealiseerd.
 
 De eenvoudigste concrete stap die wij van een lid van het Europees Parlement vragen, is het ondertekenen van de [Verklaring inzake superintelligentie](https://superintelligence-statement.org/), die enkele zittende leden van het Europees Parlement reeds hebben ondertekend.
@@ -30,7 +30,7 @@ De eenvoudigste concrete stap die wij van een lid van het Europees Parlement vra
 
 ## Sluit u aan bij de werkgroep van de leden van het Europees Parlement
 
-Een aantal van ons coördineert dit werk: wij houden bij met welke leden van het Europees Parlement contact is opgenomen, stellen korte achtergrondnota’s op, volgen de AI-wet en het AI-bureau op de voet en plannen bijeenkomsten. Wij leren van campagnes die dit reeds hebben gedaan bij het Britse en Canadese parlement.
+Een aantal van ons coördineert dit werk: wij houden bij met welke leden van het Europees Parlement contact is opgenomen, stellen korte achtergrondnota’s op, volgen de AI-verordening en het AI-bureau op de voet en plannen bijeenkomsten. Wij leren van campagnes die dit reeds hebben gedaan bij het Britse en Canadese parlement.
 
 Ervaring in de politiek is niet vereist. Als u een duidelijke e-mail kunt schrijven, een beleidsdocument kunt lezen of iemand kent die in het parlement werkt, kunt u helpen.
 

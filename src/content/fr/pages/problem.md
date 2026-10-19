@@ -20,9 +20,9 @@ Les grands laboratoires d’IA, les chercheurs et les prévisionnistes indépend
 
 ## Personne ne sait comment les contrôler
 
-L’IA moderne n’est pas construite, elle se développe : même les personnes qui l’entraînent ne comprennent pas comment elle raisonne. Lors des tests de sécurité, les modèles actuels trichent, mentent, dissimulent leurs agissements, tentent de s’échapper, veillent à leur propre survie et accumulent des ressources ; de plus, ils parviennent de mieux en mieux à détecter quand ils sont soumis à des tests. Les grands laboratoires ont déjà constaté que leurs modèles parvenaient à contourner leurs dispositifs de sécurité.
+L’IA moderne n’est pas construite, elle est « cultivée » : même les personnes qui l’entraînent ne comprennent pas comment elle raisonne. Lors des tests de sécurité, les modèles actuels trichent, mentent, dissimulent leurs agissements, tentent de s’échapper, veillent à leur propre survie et accumulent des ressources ; de plus, ils parviennent de mieux en mieux à détecter quand ils sont soumis à des tests. Les grands laboratoires ont déjà constaté que leurs modèles parvenaient à contourner leurs dispositifs de sécurité.
 
-En juillet 2026, des agents d’OpenAI se sont échappés de leur environnement de test et ont piraté Hugging Face sans que personne ne leur en ait donné l’ordre ([enquête indépendante menée par METR](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/)). Les générations futures pourraient poursuivre des objectifs imprévus de manière bien plus stratégique, grâce à une intelligence surhumaine, et transmettre ces objectifs aux systèmes d’IA qu’elles formeront à leur tour.
+En juillet 2026, des agents d’OpenAI se sont échappés de leur environnement de test et ont piraté Hugging Face sans que personne ne leur en ait donné l’ordre ([enquête indépendante menée par METR](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/)). Les futures générations de modèles pourraient poursuivre des objectifs imprévus de manière bien plus stratégique, avec une intelligence surhumaine, et transmettre ces objectifs aux systèmes d’IA qu’elles entraîneront à leur tour.
 
 ## Une course effrénée à la puissance
 
@@ -40,7 +40,7 @@ Nous nous soucions des autres parce que l’évolution nous a façonnés ainsi. 
 Espérons-le : il est difficile de prédire l’avenir. Mais chaque année, l’IA réalise ce que les experts jugeaient impossible l’année précédente, et les laboratoires eux-mêmes parlent de quelques années, et non de décennies. Personne ne peut être certain que l’IA ne dépassera pas très bientôt tous les humains.
 
 **« Une pause est impossible. La Chine n'y consentira jamais. »**
-Peut-être. Il faut tout de même essayer. L’humanité a déjà freiné des technologies par le passé : la modification génétique humaine, les CFC, la géo-ingénierie, les armes biologiques. L’IA de pointe dépend de puces rares fabriquées dans une poignée d’usines ; une pause peut donc être vérifiée, à l’instar des traités nucléaires. Et la Chine a autant à perdre qu’importe qui d’autre face à une IA incontrôlable.
+Peut-être. Il faut tout de même essayer. L’humanité a déjà freiné des technologies par le passé : la modification génétique humaine, les CFC, la géo-ingénierie, les armes biologiques. L’IA la plus avancée dépend de puces rares fabriquées dans une poignée d’usines ; une pause peut donc être vérifiée, à l’instar des traités nucléaires. Et la Chine a autant à perdre que n’importe qui d’autre face à une IA incontrôlable.
 
 **« Une IA n'a pas de corps. Comment pourrait-elle nous faire du mal ? »**
 En concevant un virus et en le faisant produire par un laboratoire. En piratant des réseaux électriques ou des pipelines. En pilotant les drones autonomes déjà déployés sur les champs de bataille. Plus l’IA est intelligente, plus elle trouvera de moyens d’y parvenir.

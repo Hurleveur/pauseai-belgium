@@ -25,7 +25,7 @@ De pauze is gericht op de grootste _algemene_ AI-modellen, namelijk die welke ta
 
 ## Waarom België hierin een rol speelt
 
-Brussel is de plaats waar de EU haar AI-regels opstelt. De EU-AI-wet beschouwt de meest geavanceerde modellen nu al als een bron van systeemrisico’s, en [de bijbehorende gedragscode](https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai) vraagt de makers ervan om die risico’s te beoordelen en te beperken. België kan er bij de EU op aandringen om verder te gaan: om tijdens de volgende AI-top een internationale pauze ter discussie te stellen en om de verificatie-instrumenten te ondersteunen die dit afdwingbaar zouden maken.
+Brussel is de plaats waar de EU haar AI-regels opstelt. De EU-AI-verordening beschouwt de meest geavanceerde modellen nu al als een bron van systeemrisico’s, en [de bijbehorende gedragscode](https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai) vraagt de makers ervan om die risico’s te beoordelen en te beperken. België kan er bij de EU op aandringen om verder te gaan: om tijdens de volgende AI-top een internationale pauze ter discussie te stellen en om de verificatie-instrumenten te ondersteunen die dit afdwingbaar zouden maken.
 
 ## Wat als het goed zou verlopen?
 
