@@ -13,6 +13,9 @@ PauseAI Belgium is one chapter for the whole country, working in Dutch, French a
 - **Talking to decision makers.** We write to Belgian ministers, members of parliament and MEPs, and ask them to support an international treaty.
 - **Weekly calls** online for all members, and a monthly meetup in person that we are starting on weekends.
 
+![A grey-haired man in an orange PauseAI T-shirt speaks into a megaphone.](/images/demo-2026-09-21-megaphone.jpg)
+_Taking the megaphone on Place du Luxembourg._
+
 ## How to start
 
 1. **Sign up** with the [PauseAI volunteer form](https://pauseai.info/join) and choose Belgium. We will contact you.

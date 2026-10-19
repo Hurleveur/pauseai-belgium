@@ -17,6 +17,9 @@ Our message stays the same from one email to the next, and fits in four sentence
 
 The simplest concrete step we ask of an MEP is to sign the [Statement on Superintelligence](https://superintelligence-statement.org/), which a few sitting MEPs have already signed.
 
+![A volunteer holds a purple sign reading “60,000 Europeans say AI should serve us, not tech billionaires”.](/images/demo-2026-09-21-wemove-sign.jpg)
+_With WeMove Europe, 60,000 Europeans say AI should serve us, not tech billionaires._
+
 ## How to write to your MEP
 
 1. **Find your MEPs** on the [European Parliament website](https://www.europarl.europa.eu/meps/en/search/advanced?countryCode=BE). Choose one or two whose committees or past positions make them likely to listen.

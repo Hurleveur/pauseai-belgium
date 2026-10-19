@@ -38,6 +38,9 @@ Worried too? You do not need a background in AI to help: [see how you can join](
 - **21 September 2026:** a [demonstration](https://luma.com/s8bbku99) of over 30 people in front of the European Parliament, as part of a PauseAI week of action across the world. Two journalists came.
 - **11 October 2026:** we handed out 750 flyers at the Brussels Climate March.
 
+![Three volunteers wearing PauseAI sandwich boards in French at the climate march.](/images/climate-march-2026-10-11-boards.jpg)
+_Sandwich boards at the Climate March, Brussels, 11 October 2026. We handed out 750 flyers._
+
 ## How we are organised
 
 Everything is coordinated in a weekly online call and a group chat. Two working groups carry most of the work:

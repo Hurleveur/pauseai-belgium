@@ -25,6 +25,9 @@ The pause targets the largest _general_ AI models, the ones that can understand 
 
 Brussels is where the EU writes its AI rules. The EU AI Act already treats the most capable models as a source of systemic risk, and its [Code of Practice](https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai) asks their makers to assess and reduce those risks. Belgium can push the EU to go further: to put an international pause on the table at the next AI summit, and to back the verification tools that would make it enforceable.
 
+![A group of about twenty people with posters on the square, the European Parliament behind them.](/images/demo-2026-09-21-crowd.jpg)
+_Volunteers and supporters in front of the European Parliament._
+
 ## What if it went well?
 
 A good future, concretely: what it would look like, and how we get there.

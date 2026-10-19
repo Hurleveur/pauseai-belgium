@@ -10,6 +10,9 @@ The big AI labs, researchers and independent forecasters expect AI systems as ca
 
 In July 2025, an AI from Google DeepMind scored 35 out of 42 at the International Mathematical Olympiad, a gold medal officially certified by the organisers; only about 8% of the world's best young mathematicians earn gold ([Google DeepMind](https://deepmind.google/en/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/)). In June 2026, Anthropic wrote that its internal data shows its AI, Claude, "is accelerating AI development", "a possible path to recursive self-improvement, or AI autonomously building a more capable successor" ([CNBC](https://www.cnbc.com/2026/09/11/anthropic-openai-ai-existential-concerns.html)).
 
+![Three volunteers hold the 2020, 2021 and 2022 posters of the AI timeline.](/images/demo-2026-09-21-timeline-2021.jpg)
+_The timeline: AI cracks protein folding in 2020, writes code in 2021, ChatGPT launches in 2022._
+
 ## Scientists are sounding the alarm
 
 > "There's quite a good chance they will take over."

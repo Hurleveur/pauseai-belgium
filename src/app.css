@@ -170,6 +170,22 @@ img {
 .prose li {
 	margin-bottom: 0.4em;
 }
+/* A photo in Markdown: `![alt](src)`, with an `_italic_` caption on the next line. */
+.prose p:has(> img) {
+	margin: 2em 0;
+	color: var(--muted);
+	font-size: 0.875rem;
+}
+.prose p > img {
+	display: block;
+	width: 100%;
+	height: auto;
+	margin-bottom: 0.5rem;
+	border-radius: var(--radius-photo);
+}
+.prose p:has(> img) em {
+	font-style: normal;
+}
 
 .visually-hidden {
 	position: absolute;
