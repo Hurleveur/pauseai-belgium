@@ -2,6 +2,7 @@ import { mdsvex } from 'mdsvex';
 import adapter from '@sveltejs/adapter-static';
 import { sveltekit } from '@sveltejs/kit/vite';
 import { defineConfig } from 'vite';
+import { escapeAttributes } from './src/lib/escape-attributes.ts';
 import { headingIds } from './src/lib/heading-ids.ts';
 
 export default defineConfig({
@@ -13,7 +14,9 @@ export default defineConfig({
 					filename.split(/[/\\]/).includes('node_modules') ? undefined : true
 			},
 			adapter: adapter(),
-			preprocess: [mdsvex({ extensions: ['.svx', '.md'], rehypePlugins: [headingIds] })],
+			preprocess: [
+				mdsvex({ extensions: ['.svx', '.md'], rehypePlugins: [headingIds, escapeAttributes] })
+			],
 			extensions: ['.svelte', '.svx', '.md']
 		})
 	]
