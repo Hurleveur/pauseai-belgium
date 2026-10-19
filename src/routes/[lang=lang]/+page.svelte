@@ -8,6 +8,15 @@
 	const [featured, ...more] = $derived(home.resources);
 
 	const thumb = (id: string) => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+	// Date-only starts (all-day events) have no time to show.
+	const when = (iso: string) =>
+		new Intl.DateTimeFormat(`${lang}-BE`, {
+			weekday: 'long',
+			day: 'numeric',
+			month: 'long',
+			...(iso.includes('T') && { hour: '2-digit', minute: '2-digit' }),
+			timeZone: 'Europe/Brussels'
+		}).format(new Date(iso));
 </script>
 
 <svelte:head>
@@ -39,6 +48,28 @@
 			{#if point.link_href}<a href={point.link_href}>{point.link_label}</a>{/if}
 		</div>
 	{/each}
+</section>
+
+<section class="wrap events" aria-labelledby="events-title">
+	<h2 id="events-title">{t(lang, 'events')}</h2>
+	{#if data.events.length}
+		<ul>
+			{#each data.events as e (e.title + e.start)}
+				<li>
+					<time datetime={e.start}>{when(e.start)}</time>
+					<span class="e-title">{e.title}</span>
+					<span class="e-where">{e.location}</span>
+					{#if e.url}<a href={e.url} rel="noopener">{t(lang, 'event_details')}</a>{/if}
+				</li>
+			{/each}
+		</ul>
+	{:else}
+		<p class="e-empty">{t(lang, 'events_empty')}</p>
+	{/if}
+	<p class="cals">
+		<a class="button" href={data.calendars.chapter} rel="noopener">{t(lang, 'cal_chapter')}</a>
+		<a class="button ghost" href={data.calendars.global} rel="noopener">{t(lang, 'cal_global')}</a>
+	</p>
 </section>
 
 {#if featured}
@@ -148,6 +179,49 @@
 
 	section + section {
 		margin-top: clamp(5rem, 9vw, 8rem);
+	}
+
+	.events ul {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		border-top: 1px solid var(--line);
+	}
+	.events li {
+		display: grid;
+		grid-template-columns: 16rem 1fr auto;
+		gap: 0.2rem 2rem;
+		align-items: baseline;
+		padding-block: 1.1rem;
+		border-bottom: 1px solid var(--line);
+	}
+	.events time {
+		color: var(--orange);
+		font-weight: 600;
+	}
+	.e-title {
+		font-family: var(--font-display);
+		font-weight: 700;
+		font-size: 1.2rem;
+	}
+	.e-where {
+		grid-column: 2;
+		color: var(--muted);
+		font-size: 0.95rem;
+	}
+	.events li a {
+		grid-column: 3;
+		grid-row: 1 / span 2;
+	}
+	.e-empty {
+		max-width: 50ch;
+		color: var(--muted);
+	}
+	.cals {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.8rem;
+		margin-top: 1.5rem;
 	}
 
 	.resource-grid {
@@ -298,6 +372,14 @@
 	}
 
 	@media (max-width: 860px) {
+		.events li {
+			grid-template-columns: 1fr;
+		}
+		.e-where,
+		.events li a {
+			grid-column: auto;
+			grid-row: auto;
+		}
 		.resource-grid {
 			grid-template-columns: 1fr;
 		}

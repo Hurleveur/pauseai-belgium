@@ -26,8 +26,8 @@ export type Home = {
 	join: { heading: string; body: string; cta_label: string; cta_href: string };
 };
 
-export const load: PageLoad = ({ params }) => {
+export const load: PageLoad = ({ params, data }) => {
 	const doc = getDoc(params.lang as Locale, 'home');
 	if (!doc) error(500, 'src/content/en/home.md is missing');
-	return { home: doc.meta as Home, fallback: doc.fallback };
+	return { ...data, home: doc.meta as Home, fallback: doc.fallback };
 };

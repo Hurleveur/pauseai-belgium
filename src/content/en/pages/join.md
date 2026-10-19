@@ -16,7 +16,7 @@ PauseAI Belgium is one chapter for the whole country, working in Dutch, French a
 ## How to start
 
 1. **Sign up** with the [PauseAI volunteer form](https://pauseai.info/join) and choose Belgium. We will contact you.
-2. **Come to an event.** Our in-person events are on [our Luma calendar](https://luma.com/PauseAI.be).
+2. **Come to an event.** Our events in Belgium are on [the PauseAI Belgium calendar](https://luma.com/PauseAI.be); protests and online events from all chapters are on [the PauseAI worldwide calendar](https://lu.ma/PauseAI).
 3. **Follow us** on [Instagram](https://www.instagram.com/pauseaibelgium/).
 
 Questions? Write to [alexandre@pauseai.info](mailto:alexandre@pauseai.info), who welcomes new members.

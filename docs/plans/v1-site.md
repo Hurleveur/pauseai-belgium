@@ -61,3 +61,4 @@
 - The AI Impacts "10%" figure is left off the site until its source and date are checked.
 - PauseCon Brussels photos: ask the organisers or the PauseAI Instagram.
 - DeepL API key; Netlify account.
+- Netlify build hook URL as repo secret `NETLIFY_BUILD_HOOK`, so `.github/workflows/rebuild.yml` refreshes the events list daily (events are fetched from Luma at build time: its feeds send no CORS headers, so the browser cannot read them).

@@ -22,7 +22,12 @@ const ui = {
 		read: 'Read',
 		untranslated: 'This page is not translated yet. You are reading the English version.',
 		footer:
-			'PauseAI Belgium is the Belgian chapter of PauseAI, an international grassroots movement.'
+			'PauseAI Belgium is the Belgian chapter of PauseAI, an international grassroots movement.',
+		events: 'Upcoming events',
+		events_empty: 'No event is scheduled yet. Follow our calendar to hear about the next one.',
+		cal_chapter: 'PauseAI Belgium calendar',
+		cal_global: 'PauseAI worldwide calendar',
+		event_details: 'Details and registration'
 	},
 	nl: {
 		nav_problem: 'Het probleem',
@@ -36,7 +41,13 @@ const ui = {
 		read: 'Lezen',
 		untranslated: 'Deze pagina is nog niet vertaald. U leest de Engelse versie.',
 		footer:
-			'PauseAI België is de Belgische afdeling van PauseAI, een internationale burgerbeweging.'
+			'PauseAI België is de Belgische afdeling van PauseAI, een internationale burgerbeweging.',
+		events: 'Komende activiteiten',
+		events_empty:
+			'Er staat nog niets gepland. Volg onze kalender om de volgende activiteit niet te missen.',
+		cal_chapter: 'Kalender van PauseAI België',
+		cal_global: 'Wereldwijde kalender van PauseAI',
+		event_details: 'Details en inschrijving'
 	},
 	fr: {
 		nav_problem: 'Le problème',
@@ -49,7 +60,13 @@ const ui = {
 		watch: 'Voir sur YouTube',
 		read: 'Lire',
 		untranslated: 'Cette page n’est pas encore traduite. Vous lisez la version anglaise.',
-		footer: 'PauseAI Belgique est la branche belge de PauseAI, un mouvement citoyen international.'
+		footer: 'PauseAI Belgique est la branche belge de PauseAI, un mouvement citoyen international.',
+		events: 'Prochains événements',
+		events_empty:
+			'Aucun événement n’est encore prévu. Suivez notre calendrier pour être prévenu du prochain.',
+		cal_chapter: 'Calendrier de PauseAI Belgique',
+		cal_global: 'Calendrier mondial de PauseAI',
+		event_details: 'Détails et inscription'
 	}
 } satisfies Record<Locale, Record<string, string>>;
 
