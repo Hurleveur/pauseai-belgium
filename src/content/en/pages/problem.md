@@ -4,7 +4,7 @@ lead: An AI smarter than us could cause the extinction of humanity. The people b
 description: Why scientists and AI lab leaders warn that superhuman AI could escape our control, and why a race makes it worse.
 ---
 
-## It is coming fast
+## It is coming fast {#coming-fast}
 
 The big AI labs, researchers and independent forecasters expect AI systems as capable as the best humans at most tasks within a few years. Far more capable systems could follow quickly. AI is now helping to build the next generation of AI, so progress could soon run away from us.
 
@@ -16,7 +16,7 @@ The big AI labs, researchers and independent forecasters expect AI systems as ca
 > "Mitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war."
 > [Statement on AI Risk](https://safe.ai/work/statement-on-ai-extinction-risk), signed by the heads of Google DeepMind, OpenAI and Anthropic and hundreds of researchers
 
-## Nobody knows how to control it
+## Nobody knows how to control it {#control}
 
 Modern AI is not built, it is grown: even the people who train it do not understand how it thinks. In safety tests, current models cheat, lie, hide what they are doing, try to escape, preserve themselves and gather resources, and they are getting better at noticing when they are being tested. The big labs have already seen their models get around their safeguards.
 

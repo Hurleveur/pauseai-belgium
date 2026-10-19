@@ -11,11 +11,11 @@ points:
   - title: It is coming fast
     body: The big labs, researchers and independent forecasters expect AI as capable as the best humans at most tasks within a few years. Far more capable systems could follow quickly.
     link_label: The problem
-    link_href: /en/problem/
+    link_href: /en/problem/#coming-fast
   - title: Nobody knows how to control it
     body: Modern AI is grown, not built. In safety tests, current models cheat, lie, hide what they are doing and try to escape. Their makers cannot fully explain how they think.
-    link_label: Why scientists are worried
-    link_href: /en/problem/
+    link_label: Read the evidence
+    link_href: /en/problem/#control
   - title: You can stop this. We know how.
     body: An international pause on training the most powerful AI, verified the way nuclear treaties are. Humanity has held back technologies before, from CFCs to human cloning.
     link_label: Our proposal

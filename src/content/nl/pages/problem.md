@@ -3,10 +3,10 @@ title: Het probleem
 lead: Een AI die slimmer is dan wij zou het uitsterven van de mensheid kunnen veroorzaken. Dat zeggen de mensen die deze AI ontwikkelen zelf.
 description: Waarom wetenschappers en leiders van AI-laboratoria waarschuwen dat bovenmenselijke AI aan onze controle zou kunnen ontsnappen, en waarom een wedloop de situatie alleen maar verergert.
 machine_translated: true
-translated_from: 6285cf19908d
+translated_from: 9d8512076961
 ---
 
-## Het komt met rasse schreden aan
+## Het komt met rasse schreden aan {#coming-fast}
 
 De grote AI-laboratoria, onderzoekers en onafhankelijke voorspellers verwachten dat AI-systemen binnen enkele jaren bij de meeste taken even bekwaam zullen zijn als de beste mensen. Nog veel bekwamere systemen zouden snel kunnen volgen. AI helpt nu al bij het ontwikkelen van de volgende generatie AI, waardoor de vooruitgang ons binnenkort wel eens te snel zou kunnen gaan.
 
@@ -18,7 +18,7 @@ De grote AI-laboratoria, onderzoekers en onafhankelijke voorspellers verwachten 
 > "Het beperken van het risico op uitsterven als gevolg van AI zou een wereldwijde prioriteit moeten zijn, net als andere risico’s op maatschappelijk niveau, zoals pandemieën en een nucleaire oorlog."
 > [Verklaring over AI-risico’s](https://safe.ai/work/statement-on-ai-extinction-risk), ondertekend door de leidinggevenden van Google DeepMind, OpenAI en Anthropic en honderden onderzoekers
 
-## Niemand weet hoe men dit moet beheersen
+## Niemand weet hoe men dit moet beheersen {#control}
 
 Moderne AI wordt niet gebouwd, maar groeit: zelfs de mensen die het systeem trainen, begrijpen niet hoe het denkt. Bij veiligheidstests bedriegen de huidige modellen, liegen ze, verbergen ze wat ze doen, proberen ze te ontsnappen, zorgen ze voor hun eigen voortbestaan en verzamelen ze middelen, en ze worden steeds beter in het herkennen wanneer ze worden getest. De grote onderzoeksinstituten hebben al gezien dat hun modellen hun eigen beveiligingsmaatregelen weten te omzeilen.
 

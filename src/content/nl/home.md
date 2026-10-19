@@ -11,11 +11,11 @@ points:
   - title: Het komt snel dichterbij
     body: De grote AI-bedrijven, onderzoekers en onafhankelijke voorspellers verwachten binnen enkele jaren AI die de meeste taken even goed beheerst als de beste mensen. Veel krachtigere systemen kunnen snel volgen.
     link_label: Het probleem
-    link_href: /nl/problem/
+    link_href: /nl/problem/#coming-fast
   - title: Niemand weet hoe we het onder controle houden
     body: Moderne AI wordt ‘gekweekt’, niet ‘gebouwd’. Bij veiligheidstests spelen de huidige modellen vals, liegen ze, verbergen ze wat ze doen en proberen ze te ontsnappen. Hun makers kunnen niet volledig uitleggen hoe ze denken.
-    link_label: Waarom wetenschappers zich zorgen maken
-    link_href: /nl/problem/
+    link_label: Bekijk het bewijs
+    link_href: /nl/problem/#control
   - title: U kunt dit tegenhouden. Wij weten hoe.
     body: Een internationale pauze op het trainen van de krachtigste AI, gecontroleerd zoals bij nucleaire verdragen. De mensheid heeft technologieën al eerder aan banden gelegd, van CFK’s tot het klonen van mensen.
     link_label: Ons voorstel
@@ -138,5 +138,5 @@ join:
   cta_label: Sluit u bij ons aan
   cta_href: /nl/join/
 machine_translated: true
-translated_from: e165e2ba6d93
+translated_from: 94d2c4974f7c
 ---

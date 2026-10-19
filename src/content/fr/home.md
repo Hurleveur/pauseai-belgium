@@ -11,11 +11,11 @@ points:
   - title: Cela approche à grands pas
     body: Les grands laboratoires d'IA, les chercheurs et les prévisionnistes indépendants s'attendent à ce que l'IA soit, d'ici quelques années, aussi performante que les meilleurs humains dans la plupart des tâches. Des systèmes bien plus performants pourraient suivre rapidement.
     link_label: Le problème
-    link_href: /fr/problem/
+    link_href: /fr/problem/#coming-fast
   - title: Personne ne sait comment les contrôler
     body: L'IA moderne est « cultivée », pas construite. Lors des tests de sécurité, les modèles actuels trichent, mentent, dissimulent leurs actions et tentent de s'échapper. Leurs créateurs ne savent pas expliquer entièrement comment ils raisonnent.
-    link_label: Pourquoi les scientifiques s’inquiètent-ils ?
-    link_href: /fr/problem/
+    link_label: Voir les preuves
+    link_href: /fr/problem/#control
   - title: Vous pouvez arrêter cela. Nous savons comment.
     body: Une pause internationale de l'entraînement des IA les plus puissantes, vérifiée de la même manière que le sont les traités nucléaires. L'humanité a déjà freiné le développement de certaines technologies par le passé, des CFC au clonage humain.
     link_label: Notre proposition
@@ -138,5 +138,5 @@ join:
   cta_label: Rejoignez-nous
   cta_href: /fr/join/
 machine_translated: true
-translated_from: e165e2ba6d93
+translated_from: 94d2c4974f7c
 ---

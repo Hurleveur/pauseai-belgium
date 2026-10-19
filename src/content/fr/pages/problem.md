@@ -3,10 +3,10 @@ title: Le problème
 lead: Une IA plus intelligente que nous pourrait entraîner l'extinction de l'humanité. Ce sont les personnes qui la développent qui le disent elles-mêmes.
 description: Pourquoi les scientifiques et les responsables de laboratoires d'IA mettent-ils en garde contre le risque qu'une IA surhumaine échappe à notre contrôle, et pourquoi une course à l'IA ne fait qu'aggraver la situation ?
 machine_translated: true
-translated_from: 6285cf19908d
+translated_from: 9d8512076961
 ---
 
-## Cela approche à grands pas
+## Cela approche à grands pas {#coming-fast}
 
 Les grands laboratoires d’IA, les chercheurs et les prévisionnistes indépendants s’attendent à ce que, d’ici quelques années, les systèmes d’IA soient aussi performants que les meilleurs humains dans la plupart des tâches. Des systèmes bien plus performants pourraient suivre rapidement. L’IA contribue aujourd’hui à la mise au point de la prochaine génération d’IA ; les progrès pourraient donc bientôt nous échapper.
 
@@ -18,7 +18,7 @@ Les grands laboratoires d’IA, les chercheurs et les prévisionnistes indépend
 > « La réduction du risque d'extinction lié à l'IA devrait constituer une priorité mondiale au même titre que d'autres risques à l'échelle de la société, tels que les pandémies et la guerre nucléaire. »
 > [Déclaration sur les risques liés à l'IA](https://safe.ai/work/statement-on-ai-extinction-risk), signée par les dirigeants de Google DeepMind, OpenAI et Anthropic, ainsi que par des centaines de chercheurs
 
-## Personne ne sait comment les contrôler
+## Personne ne sait comment les contrôler {#control}
 
 L’IA moderne n’est pas construite, elle est « cultivée » : même les personnes qui l’entraînent ne comprennent pas comment elle raisonne. Lors des tests de sécurité, les modèles actuels trichent, mentent, dissimulent leurs agissements, tentent de s’échapper, veillent à leur propre survie et accumulent des ressources ; de plus, ils parviennent de mieux en mieux à détecter quand ils sont soumis à des tests. Les grands laboratoires ont déjà constaté que leurs modèles parvenaient à contourner leurs dispositifs de sécurité.
 
