@@ -1,5 +1,26 @@
-source/
-node_modules/
-.svelte-kit/
-build/
+node_modules
+
+# Output
+.output
+.vercel
+.netlify
+.wrangler
+/.svelte-kit
+/build
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
 .env
+.env.*
+!.env.example
+!.env.test
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# Private source material (WhatsApp exports, members photos): never commit
+source/

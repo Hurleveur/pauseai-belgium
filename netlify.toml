@@ -1,0 +1,24 @@
+[build]
+  command = "npm run build"
+  publish = "build"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Send / to the visitor's browser language; English otherwise.
+[[redirects]]
+  from = "/"
+  to = "/nl/"
+  status = 302
+  conditions = { Language = ["nl"] }
+
+[[redirects]]
+  from = "/"
+  to = "/fr/"
+  status = 302
+  conditions = { Language = ["fr"] }
+
+[[redirects]]
+  from = "/"
+  to = "/en/"
+  status = 302

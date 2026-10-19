@@ -1,0 +1,97 @@
+# Sveltia CMS: https://sveltiacms.app/en/docs
+# Files land where src/lib/content.ts reads them: src/content/<locale>/...
+backend:
+  name: github
+  repo: Hurleveur/pauseai-belgium
+  branch: main
+  # base_url: set to the OAuth client once the site is on Netlify (see docs/plans/v1-site.md, chunk 6)
+
+media_folder: static/images
+public_folder: /images
+
+i18n:
+  structure: multiple_folders
+  locales: [en, nl, fr]
+  default_locale: en
+
+collections:
+  - name: home
+    label: Home page
+    i18n: true
+    files:
+      - name: home
+        label: Home page
+        i18n: true
+        file: src/content/{{locale}}/home.md
+        fields:
+          - { name: title, label: Browser tab title, widget: string, i18n: true }
+          - { name: description, label: Search engine description, widget: text, i18n: true }
+          - name: hero
+            label: Top of the page
+            widget: object
+            i18n: true
+            fields:
+              - { name: heading, label: Headline, widget: string, i18n: true }
+              - { name: lead, label: Text under the headline, widget: text, i18n: true }
+              - { name: image, label: Background photo, widget: image, i18n: duplicate }
+              - { name: cta_label, label: Button text, widget: string, i18n: true }
+              - { name: cta_href, label: Button link, widget: string, i18n: true }
+          - name: points
+            label: Key points
+            widget: list
+            i18n: true
+            fields:
+              - { name: title, label: Title, widget: string, i18n: true }
+              - { name: body, label: Text, widget: text, i18n: true }
+              - { name: link_label, label: Link text, widget: string, required: false, i18n: true }
+              - { name: link_href, label: Link, widget: string, required: false, i18n: true }
+          - name: resources
+            label: Watch and read
+            widget: list
+            i18n: true
+            summary: '{{fields.title}}'
+            fields:
+              - { name: title, label: Title, widget: string, i18n: true }
+              - { name: type, label: Type, widget: select, options: [video, reading], i18n: duplicate }
+              - { name: url, label: Link, widget: string, i18n: true }
+              - { name: youtube_id, label: YouTube video ID (videos only), widget: string, required: false, i18n: duplicate }
+              - { name: by, label: By, widget: string, i18n: true }
+              - { name: date, label: Date, widget: string, i18n: true }
+              - { name: why, label: Why watch or read it, widget: text, i18n: true }
+          - name: gallery
+            label: Photo gallery
+            widget: list
+            i18n: true
+            summary: '{{fields.caption}}'
+            fields:
+              - { name: image, label: Photo, widget: image, i18n: duplicate }
+              - { name: alt, label: Description for screen readers, widget: string, i18n: true }
+              - { name: caption, label: Caption, widget: string, i18n: true }
+          - name: thoughts
+            label: Quote from the essay
+            widget: object
+            i18n: true
+            fields:
+              - { name: quote, label: Quote, widget: text, i18n: true }
+              - { name: author, label: Author, widget: string, i18n: true }
+              - { name: link_label, label: Link text, widget: string, i18n: true }
+          - name: join
+            label: Join block
+            widget: object
+            i18n: true
+            fields:
+              - { name: heading, label: Heading, widget: string, i18n: true }
+              - { name: body, label: Text, widget: text, i18n: true }
+              - { name: cta_label, label: Button text, widget: string, i18n: true }
+              - { name: cta_href, label: Button link, widget: string, i18n: true }
+
+  - name: pages
+    label: Pages
+    folder: src/content/{{locale}}/pages
+    i18n: true
+    create: true
+    fields:
+      - { name: title, label: Title, widget: string, i18n: true }
+      - { name: lead, label: Introduction, widget: text, required: false, i18n: true }
+      - { name: description, label: Search engine description, widget: text, required: false, i18n: true }
+      - { name: body, label: Text, widget: markdown, i18n: true }

@@ -1,0 +1,309 @@
+<script lang="ts">
+	import { t } from '#lib/i18n.js';
+	import type { PageProps } from './$types';
+
+	let { data }: PageProps = $props();
+	const home = $derived(data.home);
+	const lang = $derived(data.lang);
+	const [featured, ...more] = $derived(home.resources);
+
+	const thumb = (id: string) => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+</script>
+
+<svelte:head>
+	<title>{home.title}</title>
+	<meta name="description" content={home.description} />
+	<meta property="og:image" content={home.hero.image} />
+</svelte:head>
+
+<section class="hero" style:--hero="url({home.hero.image})">
+	<div class="wrap hero-inner">
+		<h1>{home.hero.heading}</h1>
+		<p class="lead">{home.hero.lead}</p>
+		<div class="actions">
+			<a class="button" href={home.hero.cta_href}>{home.hero.cta_label}</a>
+			<a class="button ghost" href="/{lang}/why-i-joined/">{t(lang, 'nav_thoughts')}</a>
+		</div>
+	</div>
+</section>
+
+{#if data.fallback}
+	<p class="wrap notice" lang="en">{t(lang, 'untranslated')}</p>
+{/if}
+
+<section class="wrap points" aria-label="Why a pause">
+	{#each home.points as point (point.title)}
+		<div class="point">
+			<h2>{point.title}</h2>
+			<p>{point.body}</p>
+			{#if point.link_href}<a href={point.link_href}>{point.link_label}</a>{/if}
+		</div>
+	{/each}
+</section>
+
+{#if featured}
+	<section class="wrap resources" aria-labelledby="resources-title">
+		<h2 id="resources-title">{t(lang, 'resources')}</h2>
+		<div class="resource-grid">
+			{#each [featured, ...more] as r, i (r.url)}
+				<a class="resource" class:featured={i === 0} href={r.url} rel="noopener">
+					{#if r.youtube_id}
+						<span class="thumb">
+							<img src={thumb(r.youtube_id)} alt="" loading="lazy" width="480" height="360" />
+							<span class="play" aria-hidden="true"></span>
+						</span>
+					{/if}
+					<span class="meta">{r.by}, {r.date}</span>
+					<span class="r-title">{r.title}</span>
+					<span class="why">{r.why}</span>
+					<span class="go">{r.youtube_id ? t(lang, 'watch') : t(lang, 'read')}</span>
+				</a>
+			{/each}
+		</div>
+	</section>
+{/if}
+
+<section class="wrap thoughts">
+	<blockquote>
+		<p>{home.thoughts.quote}</p>
+		<footer>{home.thoughts.author}</footer>
+	</blockquote>
+	<a class="button ghost" href="/{lang}/why-i-joined/">{home.thoughts.link_label}</a>
+</section>
+
+{#if home.gallery?.length}
+	<section class="wrap gallery" aria-labelledby="gallery-title">
+		<h2 id="gallery-title">{t(lang, 'gallery')}</h2>
+		<ul>
+			{#each home.gallery as photo (photo.image)}
+				<li>
+					<figure>
+						<img src={photo.image} alt={photo.alt} loading="lazy" />
+						<figcaption>{photo.caption}</figcaption>
+					</figure>
+				</li>
+			{/each}
+		</ul>
+	</section>
+{/if}
+
+<section class="wrap join">
+	<h2>{home.join.heading}</h2>
+	<p>{home.join.body}</p>
+	<a class="button" href={home.join.cta_href}>{home.join.cta_label}</a>
+</section>
+
+<style>
+	.hero {
+		position: relative;
+		min-height: min(92vh, 860px);
+		display: flex;
+		align-items: flex-end;
+		background:
+			linear-gradient(
+				90deg,
+				rgb(39 35 47 / 0.92) 0%,
+				rgb(39 35 47 / 0.7) 45%,
+				rgb(39 35 47 / 0.35) 100%
+			),
+			linear-gradient(0deg, var(--bg) 0%, transparent 35%),
+			var(--hero) center / cover no-repeat;
+	}
+	.hero-inner {
+		padding-block: 9rem 5rem;
+	}
+	.hero h1 {
+		max-width: 13ch;
+	}
+	.lead {
+		max-width: 46ch;
+		font-size: clamp(1.15rem, 1.4vw, 1.4rem);
+		color: var(--text);
+		opacity: 0.88;
+	}
+	.actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.8rem;
+		margin-top: 2rem;
+	}
+
+	.notice {
+		color: var(--muted);
+		font-size: 0.9rem;
+	}
+
+	.points {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+		gap: 2.5rem clamp(2rem, 4vw, 4rem);
+		margin-top: 3rem;
+	}
+	.point h2 {
+		font-size: clamp(1.4rem, 2vw, 1.75rem);
+	}
+	.point p {
+		color: var(--muted);
+	}
+
+	section + section {
+		margin-top: clamp(5rem, 9vw, 8rem);
+	}
+
+	.resource-grid {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: 1.5rem;
+	}
+	.resource {
+		display: flex;
+		flex-direction: column;
+		gap: 0.4rem;
+		padding: 1.2rem;
+		border-radius: var(--radius-photo);
+		background: var(--bg-raised);
+		color: var(--text);
+		text-decoration: none;
+	}
+	.resource:hover {
+		background: #3c3647;
+	}
+	.resource.featured {
+		grid-column: span 2;
+		grid-row: span 2;
+	}
+	.thumb {
+		position: relative;
+		display: block;
+		margin: -1.2rem -1.2rem 0.6rem;
+		border-radius: var(--radius-photo) var(--radius-photo) 0 0;
+		overflow: hidden;
+		aspect-ratio: 16 / 9;
+	}
+	.thumb img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+	}
+	.play {
+		position: absolute;
+		left: 1rem;
+		bottom: 1rem;
+		width: 3rem;
+		height: 3rem;
+		border-radius: 50%;
+		background: var(--orange);
+	}
+	.play::after {
+		content: '';
+		position: absolute;
+		left: 1.15rem;
+		top: 0.9rem;
+		border-style: solid;
+		border-width: 0.6rem 0 0.6rem 0.95rem;
+		border-color: transparent transparent transparent var(--on-orange);
+	}
+	.meta {
+		color: var(--muted);
+		font-size: 0.85rem;
+	}
+	.r-title {
+		font-family: var(--font-display);
+		font-weight: 700;
+		font-size: 1.15rem;
+		line-height: 1.2;
+	}
+	.featured .r-title {
+		font-size: clamp(1.4rem, 2.2vw, 1.9rem);
+	}
+	.why {
+		color: var(--muted);
+		font-size: 0.95rem;
+	}
+	.go {
+		margin-top: auto;
+		padding-top: 0.6rem;
+		color: var(--orange);
+		font-weight: 600;
+		font-size: 0.95rem;
+	}
+
+	.thoughts {
+		display: grid;
+		justify-items: start;
+		gap: 1.5rem;
+	}
+	.thoughts blockquote {
+		margin: 0;
+		max-width: 30ch;
+		font-family: var(--font-display);
+		font-weight: 700;
+		font-size: clamp(1.6rem, 3.2vw, 2.6rem);
+		line-height: 1.15;
+		letter-spacing: -0.02em;
+	}
+	.thoughts blockquote p::before {
+		content: '“';
+		color: var(--orange);
+	}
+	.thoughts blockquote p::after {
+		content: '”';
+		color: var(--orange);
+	}
+	.thoughts footer {
+		font-family: var(--font-body);
+		font-weight: 400;
+		font-size: 1rem;
+		letter-spacing: 0;
+		color: var(--muted);
+	}
+
+	.gallery ul {
+		columns: 3 18rem;
+		column-gap: 1rem;
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+	.gallery li {
+		break-inside: avoid;
+		margin-bottom: 1rem;
+	}
+	.gallery figure {
+		margin: 0;
+	}
+	.gallery img {
+		width: 100%;
+		border-radius: var(--radius-photo);
+	}
+	.gallery figcaption {
+		padding: 0.5rem 0.2rem 0;
+		color: var(--muted);
+		font-size: 0.875rem;
+	}
+
+	.join {
+		padding: clamp(2rem, 5vw, 4rem);
+		border-radius: calc(var(--radius-photo) * 2);
+		background: var(--orange);
+		color: var(--on-orange);
+	}
+	.join p {
+		max-width: 50ch;
+		font-size: 1.15em;
+	}
+	.join .button {
+		background: var(--on-orange);
+		color: var(--text);
+	}
+
+	@media (max-width: 860px) {
+		.resource-grid {
+			grid-template-columns: 1fr;
+		}
+		.resource.featured {
+			grid-column: auto;
+			grid-row: auto;
+		}
+	}
+</style>

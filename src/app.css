@@ -1,0 +1,154 @@
+@import '@fontsource-variable/archivo/index.css';
+@import '@fontsource-variable/dm-sans/index.css';
+
+:root {
+	/* Close to the planned pauseai.info refresh: plum night, PauseAI orange. */
+	--bg: #27232f;
+	--bg-raised: #332e3c;
+	--line: #4a4356;
+	--text: #f5efe4;
+	--muted: #bdb4c7;
+	--orange: #ff9416;
+	--on-orange: #1f1a12;
+
+	--font-display: 'Archivo Variable', system-ui, sans-serif;
+	--font-body: 'DM Sans Variable', system-ui, sans-serif;
+
+	--gutter: clamp(1rem, 4vw, 3rem);
+	--measure: 68ch;
+	--radius-photo: 14px;
+
+	color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	-webkit-text-size-adjust: 100%;
+}
+
+body {
+	margin: 0;
+	background: var(--bg);
+	color: var(--text);
+	font-family: var(--font-body);
+	font-size: clamp(1.0625rem, 0.3vw + 1rem, 1.1875rem);
+	line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+	font-family: var(--font-display);
+	font-weight: 800;
+	line-height: 1.05;
+	letter-spacing: -0.025em;
+	margin: 0 0 0.5em;
+	text-wrap: balance;
+}
+
+h1 {
+	font-size: clamp(2.6rem, 6.5vw, 5.5rem);
+}
+h2 {
+	font-size: clamp(1.9rem, 3.6vw, 3rem);
+}
+h3 {
+	font-size: clamp(1.25rem, 1.6vw, 1.5rem);
+	letter-spacing: -0.015em;
+}
+
+p {
+	margin: 0 0 1em;
+	text-wrap: pretty;
+}
+
+a {
+	color: var(--orange);
+	text-underline-offset: 0.18em;
+	text-decoration-thickness: 1px;
+}
+a:hover {
+	text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+	outline: 3px solid var(--orange);
+	outline-offset: 3px;
+	border-radius: 4px;
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+	display: block;
+}
+
+.wrap {
+	width: 100%;
+	max-width: 1240px;
+	margin-inline: auto;
+	padding-inline: var(--gutter);
+}
+
+.button {
+	display: inline-block;
+	padding: 0.8em 1.4em;
+	border-radius: 999px;
+	background: var(--orange);
+	color: var(--on-orange);
+	font-weight: 700;
+	text-decoration: none;
+}
+.button:hover {
+	background: #ffa940;
+}
+.button.ghost {
+	background: transparent;
+	color: var(--text);
+	box-shadow: inset 0 0 0 2px var(--line);
+}
+.button.ghost:hover {
+	box-shadow: inset 0 0 0 2px var(--text);
+}
+
+/* Long-form pages rendered from Markdown */
+.prose {
+	max-width: var(--measure);
+}
+.prose h2 {
+	margin-top: 2em;
+	font-size: clamp(1.6rem, 2.6vw, 2.2rem);
+}
+.prose blockquote {
+	margin: 1.5em 0;
+	padding-left: 1.2em;
+	border-left: 3px solid var(--orange);
+	color: var(--muted);
+}
+.prose li {
+	margin-bottom: 0.4em;
+}
+
+.visually-hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation: none !important;
+		transition: none !important;
+		scroll-behavior: auto !important;
+	}
+}
