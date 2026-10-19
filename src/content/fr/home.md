@@ -9,39 +9,18 @@ hero:
   cta_href: /fr/join/
 points:
   - title: Cela approche à grands pas
-    body: Les grands laboratoires d'IA, les chercheurs et les prévisionnistes indépendants s'attendent à ce que l'IA soit, d'ici quelques années, aussi performante que les meilleurs humains dans la plupart des tâches. Des systèmes bien plus performants pourraient suivre rapidement.
+    body: Les grands laboratoires, les chercheurs et les prévisionnistes indépendants s'attendent à ce que l'IA soit, d'ici quelques années, aussi performante que les meilleurs humains dans la plupart des tâches. Des systèmes bien plus performants pourraient suivre rapidement.
     link_label: Le problème
     link_href: /fr/problem/#coming-fast
   - title: Personne ne sait comment les contrôler
-    body: L'IA moderne est « cultivée », pas construite. Lors des tests de sécurité, les modèles actuels trichent, mentent, dissimulent leurs actions et tentent de s'échapper. Leurs créateurs ne savent pas expliquer entièrement comment ils raisonnent.
-    link_label: Voir les preuves
+    body: L'IA moderne se développe, elle n'est pas construite. Lors des tests de sécurité, les modèles actuels trichent, mentent, dissimulent leurs actions et tentent de s'échapper. Leurs créateurs ne peuvent pas expliquer entièrement comment ils fonctionnent.
+    link_label: Consultez les éléments de preuve
     link_href: /fr/problem/#control
-  - title: Vous pouvez arrêter cela. Nous savons comment.
-    body: Une pause internationale de l'entraînement des IA les plus puissantes, vérifiée de la même manière que le sont les traités nucléaires. L'humanité a déjà freiné le développement de certaines technologies par le passé, des CFC au clonage humain.
+  - title: Vous pouvez mettre un terme à cela. Nous savons comment faire.
+    body: Une pause internationale concernant l'entraînement des IA les plus puissantes, vérifiée de la même manière que le sont les traités nucléaires. L'humanité a déjà freiné le développement de certaines technologies par le passé, des CFC au clonage humain.
     link_label: Notre proposition
     link_href: /fr/proposal/
 resources:
-  - title: "L'IA est consciente, la superintelligence arrive, et nous devrions nous en inquiéter"
-    type: video
-    url: https://www.youtube.com/watch?v=p7t1Q_p2gZs
-    youtube_id: p7t1Q_p2gZs
-    by: Geoffrey Hinton
-    date: juin 2026
-    why: Le lauréat du prix Nobel s'exprime, dans une longue interview menée sur un ton posé, sur les délais de développement de la superintelligence et explique pourquoi les entreprises d'IA ne peuvent pas se contrôler elles-mêmes.
-  - title: 'Nous ne sommes pas prêts pour la superintelligence'
-    type: video
-    url: https://www.youtube.com/watch?v=5KVDDfAkRgc
-    youtube_id: 5KVDDfAkRgc
-    by: AI In Context
-    date: juillet 2025
-    why: Un scénario concret illustrant à la fois une concentration extrême du pouvoir et une perte de contrôle, en 34 minutes.
-  - title: '11 détails sur « Hugging Face » qui révèlent la suite'
-    type: video
-    url: https://www.youtube.com/watch?v=3zNRoQmzaME
-    youtube_id: 3zNRoQmzaME
-    by: 80,000 Hours
-    date: octobre 2026
-    why: Ce qu’ont réellement fait les agents d’OpenAI qui ont piraté Hugging Face cet été, et pourquoi cela laisse penser que nous ne sommes peut-être pas loin de perdre le contrôle.
   - title: 'Les risques catastrophiques de l’IA et une voie plus sûre'
     type: video
     url: https://www.youtube.com/watch?v=qe9QSCF-d88
@@ -49,58 +28,86 @@ resources:
     by: Yoshua Bengio, TED
     date: mai 2025
     why: La meilleure introduction en 15 minutes, par l'informaticien vivant le plus cité.
+  - title: "Geoffrey Hinton, le « parrain de l'IA » : l'interview dans l'émission « 60 Minutes »"
+    type: video
+    url: https://www.youtube.com/watch?v=qrvK_KuIeJk
+    youtube_id: qrvK_KuIeJk
+    by: Geoffrey Hinton, CBS 60 Minutes
+    date: octobre 2023
+    why: Le lauréat du prix Nobel explique pourquoi l'IA pourrait échapper à notre contrôle, dans une interview télévisée de 13 minutes.
+  - title: 'Nous ne sommes pas prêts pour la superintelligence'
+    type: video
+    url: https://www.youtube.com/watch?v=5KVDDfAkRgc
+    youtube_id: 5KVDDfAkRgc
+    by: L'IA en contexte
+    date: juillet 2025
+    why: Un scénario concret illustrant à la fois une concentration extrême du pouvoir et une perte de contrôle, en 34 minutes.
+  - title: '11 informations sur « Hugging Face » qui révèlent ce qui nous attend'
+    type: video
+    url: https://www.youtube.com/watch?v=3zNRoQmzaME
+    youtube_id: 3zNRoQmzaME
+    by: 80 000 heures
+    date: octobre 2026
+    why: Ce qu’ont réellement fait les agents d’OpenAI qui ont piraté Hugging Face cet été, et pourquoi cela laisse penser que nous ne sommes peut-être pas loin de perdre le contrôle.
+  - title: 'Le roi et le Golem'
+    type: video
+    url: https://www.youtube.com/watch?v=KUkHhVYv3jU
+    youtube_id: KUkHhVYv3jU
+    by: Rational Animations
+    date: novembre 2024
+    why: Une fable animée de Richard Ngo sur l'automatisation et la confiance, d'une durée de 10 minutes.
   - title: Enquête sur l'incident de piratage d'OpenAI / Hugging Face
     type: reading
     url: https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
     by: METR
     date: août 2026
-    why: Un regard indépendant sur la manière dont les agents ont raisonné et collaboré lors de la première intrusion de ce type commise par des IA.
-  - title: Rapport international sur la sécurité de l’IA 2026
+    why: Un regard indépendant sur la manière dont les agents ont raisonné et collaboré lors de la première faille d'IA connue de ce type.
+  - title: Rapport international sur la sécurité de l'IA 2026
     type: reading
     url: https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026
-    by: Yoshua Bengio et plus de 100 experts, avec le soutien de plus de 30 pays
+    by: Yoshua Bengio et plus de 100 experts, soutenus par plus de 30 pays
     date: février 2026
-    why: Ce qui se rapproche le plus d’un consensus scientifique sur ce que l'IA la plus avancée sait faire et où elle échoue.
+    why: Ce qui se rapproche le plus d’un consensus scientifique sur les capacités de l’IA de pointe et ses limites.
   - title: Déclaration sur la superintelligence
     type: reading
     url: https://superintelligence-statement.org/
-    by: Future of Life Institute, signé par Hinton, Bengio, Russell et plus de 77 000 autres
+    by: Future of Life Institute, signé par Hinton, Bengio, Russell et plus de 77 000 autres personnes
     date: octobre 2025
-    why: Elle appelle à l'interdiction de la superintelligence jusqu'à ce que sa sécurité et sa contrôlabilité soient prouvées et qu'elle bénéficie du soutien du public. Vous pouvez la signer.
-  - title: AI 2027
+    why: Il appelle à l'interdiction de la superintelligence jusqu'à ce que sa sécurité et sa contrôlabilité soient prouvées et qu'elle bénéficie du soutien du public. Vous pouvez signer cette pétition.
+  - title: IA 2027
     type: reading
     url: https://ai-2027.com/
-    by: Daniel Kokotajlo, Scott Alexander et d'autres
+    by: Daniel Kokotajlo, Scott Alexander et d’autres
     date: avril 2025
     why: Le scénario le plus détaillé pour les prochaines années, rédigé par d'anciens chercheurs d'OpenAI.
-  - title: 'AI 2040 : Plan A'
+  - title: 'IA 2040 : Plan A'
     type: reading
     url: https://ai-2040.com/
-    by: L'équipe d'AI 2027
+    by: L'équipe AI 2027
     date: 2026
     why: À quoi ressemblerait un résultat positif, et que devraient faire les États-Unis, la Chine et le reste du monde pour y parvenir ?
   - title: Sept Belges sur dix souhaitent des règles strictes en matière d'IA
     type: reading
     url: https://cdn.uc.assets.prezly.com/f12de076-18e3-4f55-8654-1dfa7c8976e1/-/inline/no/Focus_AI_2025_NL%20-%20Zeven%20op%20tien%20Belgen%20willen%20strenge%20AI-wetgeving.pdf
-    by: enquête d'ING Belgium
+    by: Enquête d'ING Belgium
     date: septembre 2025
     why: 71 % des Belges sont favorables à une réglementation stricte de l’IA, même au prix de certains avantages, ce qui représente le pourcentage le plus élevé parmi les pays voisins.
-  - title: If Anyone Builds It, Everyone Dies
+  - title: Si quelqu’un le construit, tout le monde mourra
     type: reading
     url: https://www.hachettebookgroup.com/titles/eliezer-yudkowsky/if-anyone-builds-it-everyone-dies/9780316595643/
     by: Eliezer Yudkowsky et Nate Soares
     date: septembre 2025
-    why: Le best-seller qui soutient que le plus convaincant selon lequel construire une IA surhumaine avec les méthodes actuelles finit mal.
-  - title: Le code de bonnes pratiques de l'UE pour l'IA à usage général
+    why: L'argument le plus convaincant selon lequel la création d'une IA surhumaine avec les méthodes actuelles aboutira à une issue désastreuse.
+  - title: Le code de bonnes pratiques de l’UE en matière d’IA à usage général
     type: reading
     url: https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai
     by: Commission européenne
     date: juillet 2025
-    why: Les règles de sécurité de l'UE pour les modèles les plus avancés, rédigées à quelques rues de l’endroit où nous manifestons.
+    why: Les règles de sécurité de l'UE applicables aux modèles les plus avancés, rédigées à quelques rues de l'endroit où nous manifestons.
 gallery:
   - image: /images/demo-2026-09-21-overview.jpg
     alt: Des bénévoles vêtus de t-shirts orange PauseAI tiennent des affiches représentant une frise chronologique sur la place du Luxembourg, sous l'œil d'une caméra de télévision.
-    caption: Notre première manifestation, place du Luxembourg, à Bruxelles, le 21 septembre 2026.
+    caption: Notre première manifestation, Place du Luxembourg, à Bruxelles, le 21 septembre 2026.
   - image: /images/demo-2026-09-21-crowd.jpg
     alt: Un groupe d’une vingtaine de personnes brandissant des pancartes sur la place, avec le Parlement européen en arrière-plan.
     caption: Des bénévoles et des sympathisants devant le Parlement européen.
@@ -111,32 +118,33 @@ gallery:
     alt: Une femme vêtue d'une veste en jean s'exprime dans un mégaphone sous un ciel bleu limpide.
     caption: Discours sur la place du Luxembourg.
   - image: /images/demo-2026-09-21-wemove-sign.jpg
-    alt: 'Un bénévole tient une pancarte violette sur laquelle on peut lire : « 60 000 Européens affirment que l’IA doit être à notre service, et non à celui des milliardaires de la tech ».'
-    caption: "Avec WeMove Europe : 60 000 Européens affirment que l'IA doit être à notre service, et non à celui des milliardaires de la tech."
+    alt: 'Un bénévole tient une pancarte violette sur laquelle on peut lire : « 60 000 Européens affirment que l’IA doit être au service de la population, et non des milliardaires du secteur technologique ».'
+    caption: Avec WeMove Europe, 60 000 Européens affirment que l'IA doit être au service de la population, et non des milliardaires du secteur technologique.
   - image: /images/demo-2026-09-21-megaphone.jpg
     alt: Un homme aux cheveux gris, vêtu d'un t-shirt orange PauseAI, s'exprime dans un mégaphone.
     caption: Prendre le mégaphone sur la place du Luxembourg.
   - image: /images/climate-march-2026-10-11-boards.jpg
-    alt: Trois bénévoles portant des panneaux sandwich PauseAI en français lors de la marche pour le climat.
-    caption: Panneaux sandwich lors de la Marche pour le climat, à Bruxelles, le 11 octobre 2026. Nous avons distribué 750 tracts.
+    alt: Trois bénévoles portant des pancartes PauseAI en français lors de la marche pour le climat.
+    caption: Panneaux publicitaires lors de la Marche pour le climat, à Bruxelles, le 11 octobre 2026. Nous avons distribué 750 tracts.
   - image: /images/demo-2026-09-21-timeline-2021.jpg
     alt: Trois bénévoles tiennent les affiches 2020, 2021 et 2022 de la chronologie de l'IA.
     caption: 'Chronologie : l’IA résout le problème du repliement des protéines en 2020, écrit du code en 2021, et ChatGPT est lancé en 2022.'
   - image: /images/poster-2027.jpg
-    alt: 'Une affiche imprimée en noir et blanc sur laquelle on peut lire : « 2027. Voulez-vous avoir votre mot à dire sur la suite des événements ? »'
+    alt: 'Une affiche imprimée en noir et blanc sur laquelle on peut lire : « 2027. Souhaitez-vous avoir votre mot à dire sur ce qui va se passer ensuite ? »'
     caption: La dernière affiche de la chronologie.
   - image: /images/demo-2026-09-21-flat-cap.jpg
     alt: Un homme portant une casquette plate et un t-shirt PauseAI s'exprime dans un mégaphone.
     caption: Discours au mégaphone devant le Parlement.
 thoughts:
-  quote: Dans l'adversité, l'humanité sait s'unir. Il faut seulement veiller à ce qu'il ne soit pas trop tard.
+  quote: En cas de besoin, l'humanité se mobilise. Il faut simplement veiller à ce qu'il ne soit pas trop tard.
   author: Un bénévole de PauseAI Belgium
-  link_label: Lire pourquoi j'ai rejoint PauseAI
+  link_label: Pourquoi nous avons rejoint ce mouvement
+  link_href: /fr/about/#why-we-joined
 join:
   heading: L'IA vous inquiète ? Vous pouvez faire bouger les choses.
   body: Nous sommes des bénévoles venus de toute la Belgique, et nous communiquons en néerlandais, en français et en anglais. Nous organisons des manifestations, distribuons des tracts, écrivons aux responsables politiques et nous réunissons chaque semaine. Aucune expérience n'est requise.
   cta_label: Rejoignez-nous
   cta_href: /fr/join/
 machine_translated: true
-translated_from: 8525d38db500
+translated_from: f9b9d2f6c4e5
 ---
