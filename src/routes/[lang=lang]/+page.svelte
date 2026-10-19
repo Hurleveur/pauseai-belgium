@@ -143,9 +143,9 @@
 		background:
 			linear-gradient(
 				90deg,
-				rgb(39 35 47 / 0.92) 0%,
-				rgb(39 35 47 / 0.7) 45%,
-				rgb(39 35 47 / 0.35) 100%
+				rgb(var(--bg-rgb) / 0.92) 0%,
+				rgb(var(--bg-rgb) / var(--hero-mid)) 45%,
+				rgb(var(--bg-rgb) / var(--hero-end)) 100%
 			),
 			linear-gradient(0deg, var(--bg) 0%, transparent 35%),
 			var(--hero) center / cover no-repeat;
@@ -206,7 +206,7 @@
 		border-bottom: 1px solid var(--line);
 	}
 	.events time {
-		color: var(--orange);
+		color: var(--link);
 		font-weight: 600;
 	}
 	.e-title {
@@ -253,7 +253,7 @@
 		text-decoration: none;
 	}
 	.resource:hover {
-		background: #3c3647;
+		background: var(--bg-hover);
 	}
 	/* Thumbnail left, text right, so the card is as tall as its picture. */
 	.resource.featured {
@@ -324,7 +324,7 @@
 	.go {
 		margin-top: auto;
 		padding-top: 0.6rem;
-		color: var(--orange);
+		color: var(--link);
 		font-weight: 600;
 		font-size: 0.95rem;
 	}
@@ -345,11 +345,11 @@
 	}
 	.thoughts blockquote p::before {
 		content: '“';
-		color: var(--orange);
+		color: var(--link);
 	}
 	.thoughts blockquote p::after {
 		content: '”';
-		color: var(--orange);
+		color: var(--link);
 	}
 	.thoughts footer {
 		font-family: var(--font-body);
@@ -395,7 +395,7 @@
 	}
 	.join .button {
 		background: var(--on-orange);
-		color: var(--text);
+		color: var(--orange);
 	}
 
 	@media (max-width: 860px) {

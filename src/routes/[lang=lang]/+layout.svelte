@@ -16,6 +16,16 @@
 
 	// Same page in another language: swap the first path segment.
 	const switchTo = (l: string) => page.url.pathname.replace(/^\/[a-z]{2}\//, `/${l}/`);
+
+	// The other theme from the one showing now; remembered in app.html's pre-paint script.
+	function toggleTheme() {
+		const root = document.documentElement;
+		const next = getComputedStyle(root).colorScheme === 'dark' ? 'light' : 'dark';
+		root.dataset.theme = next;
+		try {
+			localStorage.setItem('theme', next);
+		} catch {}
+	}
 </script>
 
 <a class="skip visually-hidden" href="#main">{t(lang, 'skip')}</a>
@@ -40,19 +50,28 @@
 				<li><a class="join" href="/{lang}/join/">{t(lang, 'nav_join')}</a></li>
 			</ul>
 		</nav>
-		<ul class="langs" aria-label="Language">
-			{#each locales as l (l)}
-				<li>
-					<a
-						href={switchTo(l)}
-						hreflang={l}
-						lang={l}
-						aria-current={l === lang ? 'true' : undefined}
-						title={localeNames[l]}>{l.toUpperCase()}</a
-					>
-				</li>
-			{/each}
-		</ul>
+		<div class="tools">
+			<ul class="langs" aria-label="Language">
+				{#each locales as l (l)}
+					<li>
+						<a
+							href={switchTo(l)}
+							hreflang={l}
+							lang={l}
+							aria-current={l === lang ? 'true' : undefined}
+							title={localeNames[l]}>{l.toUpperCase()}</a
+						>
+					</li>
+				{/each}
+			</ul>
+			<button class="theme" type="button" onclick={toggleTheme} title={t(lang, 'theme')}>
+				<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+					<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2" />
+					<path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" />
+				</svg>
+				<span class="visually-hidden">{t(lang, 'theme')}</span>
+			</button>
+		</div>
 	</div>
 </header>
 
@@ -135,10 +154,10 @@
 	}
 	nav a:hover,
 	nav a[aria-current='page'] {
-		color: var(--orange);
+		color: var(--link);
 	}
 	nav .join {
-		color: var(--orange);
+		color: var(--link);
 		font-weight: 700;
 	}
 	.langs {
@@ -152,6 +171,25 @@
 		font-size: 0.85rem;
 		font-weight: 600;
 		text-decoration: none;
+	}
+	.tools {
+		display: flex;
+		align-items: center;
+		gap: 0.4rem;
+	}
+	.theme {
+		display: grid;
+		place-items: center;
+		padding: 0.35rem;
+		border: 0;
+		border-radius: 6px;
+		background: none;
+		color: var(--muted);
+		cursor: pointer;
+	}
+	.theme:hover {
+		color: var(--text);
+		background: var(--bg-raised);
 	}
 	.langs a[aria-current='true'] {
 		color: var(--text);
