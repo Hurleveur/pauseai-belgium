@@ -22,7 +22,7 @@ export type Home = {
 	points: Point[];
 	resources: Resource[];
 	gallery: Photo[];
-	thoughts: { quote: string; author: string; link_label: string };
+	thoughts: { quote: string; author: string; link_label: string; link_href?: string };
 	join: { heading: string; body: string; cta_label: string; cta_href: string };
 	machine_translated?: boolean;
 };

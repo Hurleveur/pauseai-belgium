@@ -110,6 +110,9 @@
 		<p>{home.thoughts.quote}</p>
 		<footer>{home.thoughts.author}</footer>
 	</blockquote>
+	{#if home.thoughts.link_href}
+		<a class="button ghost" href={home.thoughts.link_href}>{home.thoughts.link_label}</a>
+	{/if}
 </section>
 
 {#if home.gallery?.length}

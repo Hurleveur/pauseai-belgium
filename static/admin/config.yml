@@ -68,13 +68,14 @@ collections:
               - { name: alt, label: Description for screen readers, widget: string, i18n: true }
               - { name: caption, label: Caption, widget: string, i18n: true }
           - name: thoughts
-            label: Quote from the essay
+            label: Quote
             widget: object
             i18n: true
             fields:
               - { name: quote, label: Quote, widget: text, i18n: true }
               - { name: author, label: Author, widget: string, i18n: true }
               - { name: link_label, label: Link text, widget: string, i18n: true }
+              - { name: link_href, label: Link, widget: string, required: false, i18n: true }
           - name: join
             label: Join block
             widget: object
