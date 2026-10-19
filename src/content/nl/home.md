@@ -49,13 +49,6 @@ resources:
     by: 80.000 Hours
     date: oktober 2026
     why: Wat de OpenAI-agenten die deze zomer Hugging Face hebben gehackt, daadwerkelijk hebben gedaan, en waarom dit erop wijst dat wij wellicht niet ver verwijderd zijn van het moment waarop wij de controle verliezen.
-  - title: 'De koning en de golem'
-    type: video
-    url: https://www.youtube.com/watch?v=KUkHhVYv3jU
-    youtube_id: KUkHhVYv3jU
-    by: Rational Animations
-    date: november 2024
-    why: Een geanimeerde fabel van Richard Ngo over automatisering en vertrouwen, van 10 minuten.
   - title: Onderzoek naar het hackincident bij OpenAI / Hugging Face
     type: reading
     url: https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
@@ -146,5 +139,5 @@ join:
   cta_label: Sluit u bij ons aan
   cta_href: /nl/join/
 machine_translated: true
-translated_from: f9b9d2f6c4e5
+translated_from: 1db5fdaa919e
 ---

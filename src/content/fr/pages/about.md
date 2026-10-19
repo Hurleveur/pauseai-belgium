@@ -3,7 +3,7 @@ title: À propos de nous
 lead: Un groupe de bénévoles à Bruxelles et dans toute la Belgique qui souhaitent que l'humanité garde le contrôle de son avenir.
 description: Qui est PauseAI Belgium, comment nous fonctionnons et ce que nous avons accompli jusqu’à présent.
 machine_translated: true
-translated_from: d0b80d90c10c
+translated_from: 19219e95b8c2
 ---
 
 PauseAI Belgium est la section belge de [PauseAI](https://pauseai.info/about), un mouvement citoyen international qui demande une pause dans le développement des systèmes d’IA les plus puissants jusqu’à ce que l’on sache comment les rendre sûrs. Certains d’entre nous travaillent dans le domaine de l’IA, de la cybersécurité ou de la politique européenne ; beaucoup d’entre nous n’y travaillent pas. Personne n’est rémunéré.
@@ -14,7 +14,7 @@ Nous sommes indépendants de tout parti politique, pacifiques et non violents. N
 
 Chacun d’entre nous s’est engagé dans cette cause pour des raisons qui lui sont propres. Voici ce que nous en disons :
 
-> J’ai moi-même travaillé à améliorer les capacités de l’IA. Lorsque j’ai pris conscience du danger que cela représentait, j’ai mis fin à mes recherches. Les personnes qui développent ces systèmes affirment désormais ouvertement qu’elles ne peuvent pas les contrôler entièrement, mais la plupart des gens autour de moi n’en avaient aucune idée. J’ai rejoint PauseAI car cette association avait déjà déterminé ce que des citoyens lambda pouvaient faire avec peu de temps et de ressources. Le moment est venu d’en faire part aux autres.
+> Je travaillais auparavant dans un laboratoire d’IA, où j’ai pris conscience des risques liés à cette technologie. Les personnes qui développent ces systèmes admettent désormais ouvertement qu’elles ne peuvent pas les contrôler entièrement, alors que la plupart des gens autour de moi n’en avaient aucune idée. J’ai rejoint PauseAI car cette association avait déjà déterminé ce que les citoyens lambda pouvaient faire avec peu de temps et de ressources. Il est temps désormais d’en parler autour de soi.
 > Un bénévole de PauseAI Belgium
 
 ## Notre fonctionnement
@@ -31,6 +31,7 @@ Chacun d’entre nous s’est engagé dans cette cause pour des raisons qui lui 
 
 ## Ce que nous avons réalisé
 
+- **Du 21 au 23 février 2026 :** PauseCon s'est tenu à Bruxelles : deux jours de formation destinés aux organisateurs de PauseAI venus de nombreux pays, suivis d'une conférence publique au Parlement européen en présence de Stuart Russell et de Brando Benifei, député européen, qui a piloté l'adoption de la loi sur l'IA au Parlement en tant que corapporteur.
 - **Depuis juillet 2026**, une réunion téléphonique hebdomadaire, ouverte à tous les membres.
 - **Été 2026 :** nous avons contribué à la rédaction d’une lettre adressée aux députés européens au sujet de l’incident impliquant OpenAI et Hugging Face, leur demandant d’interroger la Commission sur la question de savoir si la loi sur l’IA (AI Act) s’applique à ce cas et de signer la [Déclaration sur la superintelligence](https://superintelligence-statement.org/).
 - **Septembre 2026 :** certains d’entre nous se sont rendus à la PauseCon à Londres, où des sections de nombreux pays se sont formées ensemble et ont rencontré des députés britanniques.

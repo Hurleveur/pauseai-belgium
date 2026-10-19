@@ -3,7 +3,7 @@ title: Over ons
 lead: Een groep vrijwilligers in Brussel en in heel België die ervoor wil zorgen dat de mensheid de regie over haar toekomst behoudt.
 description: Wie PauseAI Belgium is, hoe wij te werk gaan en wat wij tot nu toe hebben gedaan.
 machine_translated: true
-translated_from: d0b80d90c10c
+translated_from: 19219e95b8c2
 ---
 
 PauseAI Belgium is de Belgische afdeling van [PauseAI](https://pauseai.info/about), een internationale grassrootsbeweging die oproept tot een pauze in de ontwikkeling van de krachtigste AI-systemen totdat wij weten hoe wij deze veilig kunnen maken. Sommigen van ons zijn werkzaam in de AI-sector, op het gebied van cyberbeveiliging of binnen het EU-beleid; velen van ons zijn dat niet. Niemand wordt hiervoor betaald.
@@ -14,7 +14,7 @@ Wij zijn onafhankelijk van welke politieke partij dan ook, vreedzaam en geweldlo
 
 Ieder van ons is hier om zijn of haar eigen redenen terechtgekomen. In onze eigen woorden:
 
-> Vroeger werkte ik zelf aan het verbeteren van de mogelijkheden van AI. Toen ik me realiseerde hoe gevaarlijk dat was, heb ik mijn onderzoek stopgezet. De mensen die deze systemen nu bouwen, zeggen openlijk dat ze er geen volledige controle over hebben, maar de meeste mensen om mij heen hadden daar geen idee van. Ik ben lid geworden van PauseAI omdat deze organisatie al had uitgewerkt wat gewone mensen kunnen doen met weinig tijd en beperkte middelen. Nu is het moment gekomen om anderen hierover te informeren.
+> Ik werkte vroeger in een AI-laboratorium, waar ik de risico’s van AI heb leren inzien. De mensen die deze systemen bouwen, zeggen nu openlijk dat zij er geen volledige controle over hebben, maar de meeste mensen om mij heen hadden daar geen idee van. Ik ben lid geworden van PauseAI omdat deze organisatie al had uitgewerkt wat gewone mensen kunnen doen met weinig tijd en beperkte middelen. Nu is het moment aangebroken om anderen hierover te informeren.
 > Een vrijwilliger van PauseAI Belgium
 
 ## Hoe wij te werk gaan
@@ -31,6 +31,7 @@ Ieder van ons is hier om zijn of haar eigen redenen terechtgekomen. In onze eige
 
 ## Wat wij hebben gedaan
 
+- **21–23 februari 2026:** PauseCon vond plaats in Brussel: twee dagen training voor PauseAI-organisatoren uit tal van landen, gevolgd door een openbare conferentie in het Europees Parlement met Stuart Russell en Europarlementariër Brando Benifei, die als mederapporteur de AI-wet door het Parlement heeft geloodst.
 - **Sinds juli 2026 vindt er** wekelijks een telefonische vergadering plaats, die openstaat voor alle leden.
 - **Zomer 2026:** wij hebben meegeholpen bij het opstellen van een brief aan de leden van het Europees Parlement over het incident met OpenAI en Hugging Face, waarin wij hen verzochten de Commissie te vragen of de AI-wet hierop van toepassing is en de [Verklaring over superintelligentie](https://superintelligence-statement.org/) te ondertekenen.
 - **September 2026:** een aantal van ons bezocht de PauseCon in Londen, waar afdelingen uit tal van landen gezamenlijk een training volgden en Britse parlementsleden ontmoetten.

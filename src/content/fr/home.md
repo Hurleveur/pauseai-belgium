@@ -49,13 +49,6 @@ resources:
     by: 80 000 heures
     date: octobre 2026
     why: Ce qu’ont réellement fait les agents d’OpenAI qui ont piraté Hugging Face cet été, et pourquoi cela laisse penser que nous ne sommes peut-être pas loin de perdre le contrôle.
-  - title: 'Le roi et le Golem'
-    type: video
-    url: https://www.youtube.com/watch?v=KUkHhVYv3jU
-    youtube_id: KUkHhVYv3jU
-    by: Rational Animations
-    date: novembre 2024
-    why: Une fable animée de Richard Ngo sur l'automatisation et la confiance, d'une durée de 10 minutes.
   - title: Enquête sur l'incident de piratage d'OpenAI / Hugging Face
     type: reading
     url: https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
@@ -146,5 +139,5 @@ join:
   cta_label: Rejoignez-nous
   cta_href: /fr/join/
 machine_translated: true
-translated_from: f9b9d2f6c4e5
+translated_from: 1db5fdaa919e
 ---
