@@ -130,7 +130,7 @@ gallery:
     caption: Megaphone speeches in front of the Parliament.
 thoughts:
   quote: In times of need, humanity comes together. We must only make sure it is not too late.
-  author: Alexandre De Groodt, PauseAI Belgium volunteer
+  author: A PauseAI Belgium volunteer
   link_label: Read why I joined
 join:
   heading: Worried about AI? You can make a difference.

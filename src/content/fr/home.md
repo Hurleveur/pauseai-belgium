@@ -130,7 +130,7 @@ gallery:
     caption: Discours au mégaphone devant le Parlement.
 thoughts:
   quote: Dans l'adversité, l'humanité sait s'unir. Il faut seulement veiller à ce qu'il ne soit pas trop tard.
-  author: Alexandre De Groodt, bénévole de PauseAI Belgium
+  author: Un bénévole de PauseAI Belgium
   link_label: Lire pourquoi j'ai rejoint PauseAI
 join:
   heading: L'IA vous inquiète ? Vous pouvez faire bouger les choses.
@@ -138,5 +138,5 @@ join:
   cta_label: Rejoignez-nous
   cta_href: /fr/join/
 machine_translated: true
-translated_from: 94d2c4974f7c
+translated_from: 8525d38db500
 ---
