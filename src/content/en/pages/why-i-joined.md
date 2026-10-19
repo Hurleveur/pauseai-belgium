@@ -46,7 +46,7 @@ We are at a stage where the media is finally touching the subject of AI properly
 
 If you want to know what to do, I won’t pretend to have the perfect solution, but I joined an organisation that spent time figuring out answers to this problem and this question of what to do when we have little time or resources but still care. I invite you to do the same: [https://pauseai.info/](https://pauseai.info/) . More on PauseAI and why it exists: [pauseai.info/about](https://pauseai.info/about).
 
-You can simply sign this treaty, for starters: [https://superintelligence-statement.org/](https://superintelligence-statement.org/) — it calls on governments to sign an international treaty pausing training of the most powerful general AI systems until we know how to build them safely and keep them under democratic control.
+For starters, you can simply sign the [Statement on Superintelligence](https://superintelligence-statement.org/). It calls for a prohibition on developing superintelligence until there is broad scientific consensus that it can be done safely and controllably, and strong public support for it. Then, as PauseAI asks, governments can sign an international treaty pausing the training of the most powerful general AI systems until we know how to build them safely and keep them under democratic control.
 
 If you’re comfortable with money, I believe it makes sense to donate to this cause, I have seen how well they use the resources given. If not, just talk about this matter to friends. Learn about it. If you live in a democratic country, make use of that, contact your representatives.
 
