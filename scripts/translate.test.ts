@@ -76,6 +76,15 @@ test('mends what DeepL does to links', () => {
 	);
 });
 
+test('mends a link split around a word', () => {
+	const { kept } = protect('You can also [sign up](https://pauseai.info/join) and choose Belgium.');
+	const out = 'U kunt <a i="0">zich</a> ook <a i="0">aanmelden</a> en België kiezen.';
+	assert.equal(
+		restore(out, kept, 'nl'),
+		'U kunt [zich ook aanmelden](https://pauseai.info/join) en België kiezen.'
+	);
+});
+
 test('reports a line whose link DeepL dropped', async () => {
 	const src = '---\ntitle: T\n---\nWrite to [us](mailto:a@b.be) today.\n';
 	const { lost } = await translateDoc(src, 'fr', async (t) =>

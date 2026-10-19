@@ -60,11 +60,11 @@ export function protect(md: string): { xml: string; kept: string[] } {
 
 /** The reverse of protect, on DeepL's output. Spaces DeepL moved inside a tag are moved back out. */
 export function restore(xml: string, kept: string[], lang: string): string {
-	// DeepL can split one link in two when it reorders words: <a i="0">de</a> <a i="0">code</a>.
+	// DeepL can split one link around reordered words: <a i="0">zich</a> ook <a i="0">aanmelden</a>.
 	let joined = xml;
 	for (let prev = ''; prev !== joined;) {
 		prev = joined;
-		joined = joined.replace(/<a i="(\d+)">([^<]*)<\/a>(\s*)<a i="\1">/g, '<a i="$1">$2$3');
+		joined = joined.replace(/<a i="(\d+)">([^<]*)<\/a>([^<]{0,30})<a i="\1">/g, '<a i="$1">$2$3');
 	}
 	const marked = joined
 		.replace(/<x i="(\d+)"\s*\/>|<x i="(\d+)"><\/x>/g, (_, a, b) => `${O}X${a ?? b}${C}`)
