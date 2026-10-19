@@ -178,7 +178,7 @@ export async function translateDoc(
 }
 
 /** The English file as it was when `target` was drafted, found in git history by its hash. */
-function sourceOf(rel: string, target: string | undefined): string | undefined {
+export function sourceOf(rel: string, target: string | undefined): string | undefined {
 	const hash = parseDocument(target?.match(/^---\n([\s\S]*?)\n---/)?.[1] ?? '').toJS()
 		?.translated_from;
 	if (!hash) return undefined;

@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
-import { decide, hashOf, memory, protect, restore, translateDoc } from './translate.ts';
+import { decide, hashOf, memory, protect, restore, sourceOf, translateDoc } from './translate.ts';
 
 const sample = `---
 title: Join us
@@ -136,16 +136,17 @@ test('reuses nothing when an old draft does not line up with its English', () =>
 	assert.equal(memory(src, '---\ntitle: B\n---\n- Een.\n\nTwee.\n').size, 0);
 });
 
-test('every current draft lines up with its English, so a redraft can reuse it', async () => {
+test('every machine draft lines up with the English it was made from, so a redraft can reuse it', async () => {
 	const rels = ['home.md', ...(await readdir('src/content/en/pages')).map((f) => `pages/${f}`)];
 	let checked = 0;
 	for (const lang of ['nl', 'fr'])
 		for (const rel of rels) {
-			const src = await readFile(`src/content/en/${rel}`, 'utf8');
 			const target = await readFile(`src/content/${lang}/${rel}`, 'utf8').catch(() => undefined);
-			if (decide(src, target) !== 'current') continue;
-			assert.ok(memory(src, target!).size > 0, `${lang}/${rel} does not line up`);
+			if (!target?.includes('machine_translated: true')) continue;
+			const old = sourceOf(rel, target);
+			assert.ok(old, `${lang}/${rel}: its English is not in git history`);
+			assert.ok(memory(old, target).size > 0, `${lang}/${rel} does not line up`);
 			checked++;
 		}
-	assert.ok(checked >= 6, `only ${checked} current drafts found`);
+	assert.ok(checked >= 6, `only ${checked} machine drafts found`);
 });
