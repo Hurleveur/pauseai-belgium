@@ -1,6 +1,9 @@
 // Drafts NL and FR pages from the English source with DeepL. Run by .github/workflows/translate.yml.
 // A translated file carries `machine_translated: true` and `translated_from: <hash of the English file>`.
 // It is redone when the English changes, unless a person has reviewed it (flag set to false or removed).
+// A redraft reuses the existing translation of every string whose English is unchanged, so only new or
+// edited strings go to DeepL.
+import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, readdir, writeFile, appendFile } from 'node:fs/promises';
 import { dirname } from 'node:path';
@@ -86,16 +89,15 @@ export function restore(xml: string, kept: string[], lang: string): string {
 export const hashOf = (text: string) =>
 	createHash('sha256').update(text).digest('hex').slice(0, 12);
 
-/** A translated markdown file (frontmatter and body) from the English one, and the lines that lost a link. */
-export async function translateDoc(source: string, lang: string, translate: Translate) {
-	const m = source.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+type Segment = { kind: string; text: string; put: (s: string) => void };
+
+/** The parsed file and its translatable strings in order: frontmatter text fields, then body lines. */
+function segments(file: string, lang: string) {
+	const m = file.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
 	if (!m) throw new Error('no frontmatter');
 	const doc = parseDocument(m[1]);
 	const lines = m[2].split('\n');
-
-	// Collect every string to translate, then send them in one go.
-	const jobs: { xml: string; kept: string[]; put: (s: string) => void }[] = [];
-	const add = (text: string, put: (s: string) => void) => jobs.push({ ...protect(text), put });
+	const list: Segment[] = [];
 
 	visit(doc, {
 		Pair(_, pair) {
@@ -103,7 +105,12 @@ export async function translateDoc(source: string, lang: string, translate: Tran
 			const v = pair.value;
 			if (!isScalar(v) || typeof v.value !== 'string') return;
 			// Dutch and French months are lowercase; DeepL capitalises a date that starts with one.
-			if (textKeys.has(k)) add(v.value, (s) => (v.value = k === 'date' ? s.toLowerCase() : s));
+			if (textKeys.has(k))
+				list.push({
+					kind: k,
+					text: v.value,
+					put: (s) => (v.value = k === 'date' ? s.toLowerCase() : s)
+				});
 			if (hrefKeys.has(k)) v.value = localizeHref(v.value, lang);
 		}
 	});
@@ -116,10 +123,43 @@ export async function translateDoc(source: string, lang: string, translate: Tran
 		const [, pre, text, post] = line.match(
 			/^(\s*(?:#{1,6}\s+|[-*+]\s+|\d+\.\s+|>\s*)*)(.*?)(\s*(?:\{#[\w-]+\}\s*)?)$/
 		)!;
-		if (text) add(text, (s) => (lines[n] = pre + s + post));
+		if (text) list.push({ kind: pre.trim(), text, put: (s) => (lines[n] = pre + s + post) });
 	});
+	return { doc, lines, list };
+}
 
-	const out = await translate(jobs.map((j) => j.xml));
+/**
+ * English string to its existing translation, read off an earlier draft and the English it was
+ * made from. Empty when the two do not line up string for string (e.g. someone edited the draft's
+ * structure), so nothing is reused that could be the wrong line.
+ */
+export function memory(oldSource: string, oldTarget: string): Map<string, string> {
+	const a = segments(oldSource, 'en').list;
+	const b = segments(oldTarget, 'en').list;
+	if (a.length !== b.length || a.some((s, i) => s.kind !== b[i].kind)) return new Map();
+	return new Map(a.map((s, i) => [s.text, b[i].text]));
+}
+
+/**
+ * A translated markdown file (frontmatter and body) from the English one, and the lines that lost a
+ * link. Strings found in `known` (see memory) are reused; only the rest go to DeepL.
+ */
+export async function translateDoc(
+	source: string,
+	lang: string,
+	translate: Translate,
+	known = new Map<string, string>()
+) {
+	const { doc, lines, list } = segments(source, lang);
+	const jobs: (Segment & { xml: string; kept: string[] })[] = [];
+	for (const s of list) {
+		const old = known.get(s.text);
+		if (old === undefined) jobs.push({ ...s, ...protect(s.text) });
+		else s.put(old);
+	}
+
+	// Send every new string in one go.
+	const out = jobs.length ? await translate(jobs.map((j) => j.xml)) : [];
 	const lost: string[] = [];
 	jobs.forEach((j, i) => {
 		const text = restore(out[i], j.kept, lang).trim();
@@ -129,7 +169,25 @@ export async function translateDoc(source: string, lang: string, translate: Tran
 
 	doc.set('machine_translated', true);
 	doc.set('translated_from', hashOf(source));
-	return { text: `---\n${doc.toString({ lineWidth: 0 })}---\n${lines.join('\n')}`, lost };
+	return {
+		text: `---\n${doc.toString({ lineWidth: 0 })}---\n${lines.join('\n')}`,
+		lost,
+		sent: jobs.length,
+		reused: list.length - jobs.length
+	};
+}
+
+/** The English file as it was when `target` was drafted, found in git history by its hash. */
+function sourceOf(rel: string, target: string | undefined): string | undefined {
+	const hash = parseDocument(target?.match(/^---\n([\s\S]*?)\n---/)?.[1] ?? '').toJS()
+		?.translated_from;
+	if (!hash) return undefined;
+	const path = `src/content/en/${rel}`;
+	const git = (...args: string[]) => execFileSync('git', args, { encoding: 'utf8' });
+	for (const commit of git('log', '--format=%H', '--', path).split('\n').filter(Boolean)) {
+		const old = git('show', `${commit}:${path}`);
+		if (hashOf(old) === String(hash)) return old;
+	}
 }
 
 export type Decision = 'translate' | 'current' | 'reviewed-stale' | 'reviewed';
@@ -186,8 +244,16 @@ async function main() {
 			const d = decide(source, target);
 			if (d === 'translate') {
 				await mkdir(dirname(path), { recursive: true });
-				const { text, lost } = await translateDoc(source, lang, deepl(key, lang));
+				const old = sourceOf(rel, target);
+				const known = old && target ? memory(old, target) : undefined;
+				const { text, lost, sent, reused } = await translateDoc(
+					source,
+					lang,
+					deepl(key, lang),
+					known
+				);
 				await writeFile(path, text);
+				report.push(`- ${path}: ${sent} strings sent to DeepL, ${reused} reused`);
 				for (const line of lost) report.push(`- ${path}: a link was lost, fix by hand: ${line}`);
 			}
 			if (d !== 'current' && d !== 'reviewed') report.push(`- ${path}: ${d}`);

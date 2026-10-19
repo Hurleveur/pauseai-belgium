@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
-import { decide, hashOf, protect, restore, translateDoc } from './translate.ts';
+import { decide, hashOf, memory, protect, restore, translateDoc } from './translate.ts';
 
 const sample = `---
 title: Join us
@@ -110,4 +110,42 @@ test('decides when to redraft', () => {
 		'reviewed-stale'
 	);
 	assert.equal(decide(src, fm('title: hand written')), 'reviewed-stale');
+});
+
+test('a redraft sends only the strings whose English changed', async () => {
+	const oldSrc = '---\ntitle: Join us\nwhy: Short.\n---\n## What we do {#what}\n\nWe march.\n';
+	const oldNl =
+		'---\ntitle: Doe mee\nwhy: Kort.\nmachine_translated: true\n---\n## Wat we doen {#what}\n\nWe marcheren.\n';
+	const newSrc = '---\ntitle: Join us\n---\n## What we do {#what}\n\nWe march.\n\nWe write.\n';
+	const sent: string[] = [];
+	const { text, reused } = await translateDoc(
+		newSrc,
+		'nl',
+		async (t) => (sent.push(...t), t.map((s) => s.toUpperCase())),
+		memory(oldSrc, oldNl)
+	);
+	assert.deepEqual(sent, ['We write.']);
+	assert.equal(reused, 3);
+	assert.match(text, /title: Doe mee\n/);
+	assert.match(text, /## Wat we doen \{#what\}\n\nWe marcheren\.\n\nWE WRITE\.\n$/);
+});
+
+test('reuses nothing when an old draft does not line up with its English', () => {
+	const src = '---\ntitle: A\n---\nOne.\n\nTwo.\n';
+	assert.equal(memory(src, '---\ntitle: B\n---\nEen.\n').size, 0);
+	assert.equal(memory(src, '---\ntitle: B\n---\n- Een.\n\nTwee.\n').size, 0);
+});
+
+test('every current draft lines up with its English, so a redraft can reuse it', async () => {
+	const rels = ['home.md', ...(await readdir('src/content/en/pages')).map((f) => `pages/${f}`)];
+	let checked = 0;
+	for (const lang of ['nl', 'fr'])
+		for (const rel of rels) {
+			const src = await readFile(`src/content/en/${rel}`, 'utf8');
+			const target = await readFile(`src/content/${lang}/${rel}`, 'utf8').catch(() => undefined);
+			if (decide(src, target) !== 'current') continue;
+			assert.ok(memory(src, target!).size > 0, `${lang}/${rel} does not line up`);
+			checked++;
+		}
+	assert.ok(checked >= 6, `only ${checked} current drafts found`);
 });
