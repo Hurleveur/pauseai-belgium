@@ -1,6 +1,11 @@
 [build]
   command = "npm run build"
   publish = "build"
+  # A push that changes English content is skipped (exit 0): the Translate Action then deploys it, by
+  # committing NL/FR drafts or, with nothing to commit, through the build hook (never ignored).
+  # One deploy per edit instead of two; each costs 15 of the free plan's 300 monthly credits.
+  # A git error (e.g. no parent in a shallow clone) exits 128 and builds.
+  ignore = "git diff --quiet $COMMIT_REF^ $COMMIT_REF -- src/content/en/; [ $? -eq 1 ]"
 
 [build.environment]
   NODE_VERSION = "22"

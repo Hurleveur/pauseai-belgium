@@ -28,6 +28,7 @@ jobs:
           DEEPL_API_KEY: ${{ secrets.DEEPL }}
         run: node scripts/translate.ts && npx prettier --write src/content/nl src/content/fr
       - name: Commit drafts
+        id: commit
         run: |
           git add src/content/nl src/content/fr
           if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
@@ -35,3 +36,10 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Draft NL and FR translations with DeepL'
           git push
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+      # netlify.toml skips the English push, so deploy here when no draft commit did it, even if DeepL failed.
+      - name: Deploy
+        if: always() && steps.commit.outputs.pushed != 'true'
+        env:
+          HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+        run: curl -fsS -X POST -d '{}' "$HOOK"
