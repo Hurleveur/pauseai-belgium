@@ -2,3 +2,11 @@
 RewriteEngine On
 RewriteCond %{SERVER_PORT} 80
 RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+
+# Send / to the browser's first language, English otherwise (as netlify.toml does);
+# index.html's JavaScript redirect stays as the fallback.
+RewriteCond %{HTTP:Accept-Language} ^nl [NC]
+RewriteRule ^$ https://%{HTTP_HOST}/nl/ [R=302,L]
+RewriteCond %{HTTP:Accept-Language} ^fr [NC]
+RewriteRule ^$ https://%{HTTP_HOST}/fr/ [R=302,L]
+RewriteRule ^$ https://%{HTTP_HOST}/en/ [R=302,L]

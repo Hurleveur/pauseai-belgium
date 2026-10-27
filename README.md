@@ -36,7 +36,7 @@ To deploy automatically, add the same values as repo secrets (`FTP_HOST`, `FTP_U
 
 `scripts/check-https.sh` checks that pauseai.be and www.pauseai.be serve a valid certificate; with `--wait` it retries every 5 minutes and sends a desktop notification once both pass.
 
-On a plain web server, `/` sends visitors to their language with a JavaScript fallback in `build/index.html` instead of Netlify's redirect rules. The CMS login still goes through Netlify's OAuth provider, so keep the Netlify site, with builds stopped.
+On OVH, `static/.htaccess` replaces Netlify's redirect rules: it sends HTTP to HTTPS and `/` to the browser's first language (English otherwise). On a server that ignores `.htaccess`, a JavaScript fallback in `build/index.html` does the language redirect. The CMS login still goes through Netlify's OAuth provider, so keep the Netlify site, with builds stopped.
 
 ## Development
 
