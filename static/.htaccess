@@ -1,0 +1,4 @@
+# Apache on OVH web hosting: send plain-HTTP visits to HTTPS (OVH's documented test is the port).
+RewriteEngine On
+RewriteCond %{SERVER_PORT} 80
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
