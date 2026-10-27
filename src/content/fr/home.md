@@ -21,7 +21,7 @@ points:
     link_label: Notre proposition
     link_href: /fr/proposal/
 resources:
-  - title: 'Les risques catastrophiques de l’IA et une voie plus sûre'
+  - title: Les risques catastrophiques de l’IA et une voie plus sûre
     type: video
     url: https://www.youtube.com/watch?v=qe9QSCF-d88
     youtube_id: qe9QSCF-d88
@@ -35,14 +35,14 @@ resources:
     by: Geoffrey Hinton, CBS 60 Minutes
     date: octobre 2023
     why: Le lauréat du prix Nobel explique pourquoi l'IA pourrait échapper à notre contrôle, dans une interview télévisée de 13 minutes.
-  - title: 'Nous ne sommes pas prêts pour la superintelligence'
+  - title: Nous ne sommes pas prêts pour la superintelligence
     type: video
     url: https://www.youtube.com/watch?v=5KVDDfAkRgc
     youtube_id: 5KVDDfAkRgc
     by: L'IA en contexte
     date: juillet 2025
     why: Un scénario concret illustrant à la fois une concentration extrême du pouvoir et une perte de contrôle, en 34 minutes.
-  - title: '11 informations sur « Hugging Face » qui révèlent ce qui nous attend'
+  - title: 11 informations sur « Hugging Face » qui révèlent ce qui nous attend
     type: video
     url: https://www.youtube.com/watch?v=3zNRoQmzaME
     youtube_id: 3zNRoQmzaME
@@ -52,48 +52,56 @@ resources:
   - title: Enquête sur l'incident de piratage d'OpenAI / Hugging Face
     type: reading
     url: https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+    youtube_id: ''
     by: METR
     date: août 2026
     why: Un regard indépendant sur la manière dont les agents ont raisonné et collaboré lors de la première faille d'IA connue de ce type.
   - title: Rapport international sur la sécurité de l'IA 2026
     type: reading
     url: https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026
+    youtube_id: ''
     by: Yoshua Bengio et plus de 100 experts, soutenus par plus de 30 pays
     date: février 2026
     why: Ce qui se rapproche le plus d’un consensus scientifique sur les capacités de l’IA de pointe et ses limites.
   - title: Déclaration sur la superintelligence
     type: reading
     url: https://superintelligence-statement.org/
+    youtube_id: ''
     by: Future of Life Institute, signé par Hinton, Bengio, Russell et plus de 77 000 autres personnes
     date: octobre 2025
     why: Il appelle à l'interdiction de la superintelligence jusqu'à ce que sa sécurité et sa contrôlabilité soient prouvées et qu'elle bénéficie du soutien du public. Vous pouvez signer cette pétition.
   - title: IA 2027
     type: reading
     url: https://ai-2027.com/
+    youtube_id: ''
     by: Daniel Kokotajlo, Scott Alexander et d’autres
     date: avril 2025
     why: Le scénario le plus détaillé pour les prochaines années, rédigé par d'anciens chercheurs d'OpenAI.
   - title: 'IA 2040 : Plan A'
     type: reading
     url: https://ai-2040.com/
+    youtube_id: ''
     by: L'équipe AI 2027
-    date: 2026
+    date: '2026'
     why: À quoi ressemblerait un résultat positif, et que devraient faire les États-Unis, la Chine et le reste du monde pour y parvenir ?
   - title: Sept Belges sur dix souhaitent des règles strictes en matière d'IA
     type: reading
     url: https://cdn.uc.assets.prezly.com/f12de076-18e3-4f55-8654-1dfa7c8976e1/-/inline/no/Focus_AI_2025_NL%20-%20Zeven%20op%20tien%20Belgen%20willen%20strenge%20AI-wetgeving.pdf
+    youtube_id: ''
     by: Enquête d'ING Belgium
     date: septembre 2025
     why: 71 % des Belges sont favorables à une réglementation stricte de l’IA, même au prix de certains avantages, ce qui représente le pourcentage le plus élevé parmi les pays voisins.
   - title: Si quelqu’un le construit, tout le monde mourra
     type: reading
     url: https://www.hachettebookgroup.com/titles/eliezer-yudkowsky/if-anyone-builds-it-everyone-dies/9780316595643/
+    youtube_id: ''
     by: Eliezer Yudkowsky et Nate Soares
     date: septembre 2025
     why: L'argument le plus convaincant selon lequel la création d'une IA surhumaine avec les méthodes actuelles aboutira à une issue désastreuse.
   - title: Le code de bonnes pratiques de l’UE en matière d’IA à usage général
     type: reading
     url: https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai
+    youtube_id: ''
     by: Commission européenne
     date: juillet 2025
     why: Les règles de sécurité de l'UE applicables aux modèles les plus avancés, rédigées à quelques rues de l'endroit où nous manifestons.

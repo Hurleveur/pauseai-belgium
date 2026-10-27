@@ -1,6 +1,6 @@
 ---
 title: PauseAI Belgium
-description: PauseAI Belgium is a volunteer group asking for an international treaty to pause the training of the most powerful AI systems, until we know how to build them safely and keep them under democratic control.
+description: PauseAI Belgium is a volunteer group asking for an international treaty to pause the training of the most powerful AI systems until we know how to build them safely and keep them under democratic control.
 hero:
   heading: Do you want a say in what happens next?
   lead: PauseAI Belgium is a volunteer group asking for an international treaty to pause the training of the most powerful AI systems, until we know how to build them safely and keep them under democratic control.
@@ -21,7 +21,7 @@ points:
     link_label: Our proposal
     link_href: /en/proposal/
 resources:
-  - title: 'The Catastrophic Risks of AI, and a Safer Path'
+  - title: The Catastrophic Risks of AI, and a Safer Path
     type: video
     url: https://www.youtube.com/watch?v=qe9QSCF-d88
     youtube_id: qe9QSCF-d88
@@ -35,14 +35,14 @@ resources:
     by: Geoffrey Hinton, CBS 60 Minutes
     date: October 2023
     why: The Nobel laureate explains why AI could escape our control, in a 13-minute TV interview.
-  - title: "We're Not Ready for Superintelligence"
+  - title: We're Not Ready for Superintelligence
     type: video
     url: https://www.youtube.com/watch?v=5KVDDfAkRgc
     youtube_id: 5KVDDfAkRgc
     by: AI In Context
     date: July 2025
     why: A concrete scenario showing both an extreme concentration of power and a loss of control, in 34 minutes.
-  - title: "11 'Hugging Face' details that reveal what's coming next"
+  - title: 11 'Hugging Face' details that reveal what's coming next
     type: video
     url: https://www.youtube.com/watch?v=3zNRoQmzaME
     youtube_id: 3zNRoQmzaME
@@ -52,48 +52,56 @@ resources:
   - title: Investigation of the OpenAI / Hugging Face hacking incident
     type: reading
     url: https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+    youtube_id: ''
     by: METR
     date: August 2026
     why: An independent look at how the agents reasoned and worked together during the first known AI breach of this kind.
   - title: International AI Safety Report 2026
     type: reading
     url: https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026
+    youtube_id: ''
     by: Yoshua Bengio and 100+ experts, backed by 30+ countries
     date: February 2026
     why: The closest thing to a scientific consensus on what frontier AI can do and where it fails.
   - title: Statement on Superintelligence
     type: reading
     url: https://superintelligence-statement.org/
+    youtube_id: ''
     by: Future of Life Institute, signed by Hinton, Bengio, Russell and 77,000+ others
     date: October 2025
     why: Calls for a prohibition on superintelligence until it is proven safe and controllable and has public support. You can sign it.
   - title: AI 2027
     type: reading
     url: https://ai-2027.com/
+    youtube_id: ''
     by: Daniel Kokotajlo, Scott Alexander and others
     date: April 2025
     why: The most detailed scenario of the next few years, written by former OpenAI researchers.
   - title: 'AI 2040: Plan A'
     type: reading
     url: https://ai-2040.com/
+    youtube_id: ''
     by: The AI 2027 team
-    date: 2026
+    date: '2026'
     why: What a good outcome would look like, and what the US, China and the rest of the world would have to do to get there.
   - title: Seven in ten Belgians want strict AI rules
     type: reading
     url: https://cdn.uc.assets.prezly.com/f12de076-18e3-4f55-8654-1dfa7c8976e1/-/inline/no/Focus_AI_2025_NL%20-%20Zeven%20op%20tien%20Belgen%20willen%20strenge%20AI-wetgeving.pdf
+    youtube_id: ''
     by: ING Belgium survey
     date: September 2025
     why: 71% of Belgians favour strict AI rules even at the cost of some benefits, the highest among neighbouring countries.
   - title: If Anyone Builds It, Everyone Dies
     type: reading
     url: https://www.hachettebookgroup.com/titles/eliezer-yudkowsky/if-anyone-builds-it-everyone-dies/9780316595643/
+    youtube_id: ''
     by: Eliezer Yudkowsky and Nate Soares
     date: September 2025
     why: The bestselling case that building superhuman AI with today's methods ends badly.
   - title: The EU General-Purpose AI Code of Practice
     type: reading
     url: https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai
+    youtube_id: ''
     by: European Commission
     date: July 2025
     why: The EU's own safety rules for the most advanced models, written a few streets from where we demonstrate.

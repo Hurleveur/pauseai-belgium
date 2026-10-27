@@ -21,7 +21,7 @@ points:
     link_label: Ons voorstel
     link_href: /nl/proposal/
 resources:
-  - title: 'De catastrofale risico’s van AI en een veiliger weg'
+  - title: De catastrofale risico’s van AI en een veiliger weg
     type: video
     url: https://www.youtube.com/watch?v=qe9QSCF-d88
     youtube_id: qe9QSCF-d88
@@ -35,14 +35,14 @@ resources:
     by: Geoffrey Hinton, CBS 60 Minutes
     date: oktober 2023
     why: De Nobelprijswinnaar legt in een tv-interview van 13 minuten uit waarom AI aan onze controle zou kunnen ontsnappen.
-  - title: 'Wij zijn nog niet klaar voor superintelligentie'
+  - title: Wij zijn nog niet klaar voor superintelligentie
     type: video
     url: https://www.youtube.com/watch?v=5KVDDfAkRgc
     youtube_id: 5KVDDfAkRgc
     by: AI in context
     date: juli 2025
     why: Een concreet scenario dat in 34 minuten zowel een extreme machtsconcentratie als een verlies van controle laat zien.
-  - title: '11 details over ‘Hugging Face’ die onthullen wat er in de toekomst te verwachten valt'
+  - title: 11 details over ‘Hugging Face’ die onthullen wat er in de toekomst te verwachten valt
     type: video
     url: https://www.youtube.com/watch?v=3zNRoQmzaME
     youtube_id: 3zNRoQmzaME
@@ -52,48 +52,56 @@ resources:
   - title: Onderzoek naar het hackincident bij OpenAI / Hugging Face
     type: reading
     url: https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+    youtube_id: ''
     by: METR
     date: augustus 2026
     why: Een onafhankelijke analyse van de manier waarop de agenten redeneerden en samenwerkten tijdens het eerste bekende AI-beveiligingsincident van deze aard.
   - title: Internationaal AI-veiligheidsrapport 2026
     type: reading
     url: https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026
+    youtube_id: ''
     by: Yoshua Bengio en meer dan 100 deskundigen, gesteund door meer dan 30 landen
     date: februari 2026
     why: Dit komt het dichtst in de buurt van een wetenschappelijke consensus over wat geavanceerde AI kan en waar de beperkingen liggen.
   - title: Verklaring over superintelligentie
     type: reading
     url: https://superintelligence-statement.org/
+    youtube_id: ''
     by: Future of Life Institute, ondertekend door Hinton, Bengio, Russell en meer dan 77.000 anderen
     date: oktober 2025
     why: De groep pleit voor een verbod op superintelligentie totdat is aangetoond dat deze veilig en beheersbaar is en de steun van het publiek geniet. U kunt de petitie ondertekenen.
   - title: AI 2027
     type: reading
     url: https://ai-2027.com/
+    youtube_id: ''
     by: Daniel Kokotajlo, Scott Alexander en anderen
     date: april 2025
     why: Het meest gedetailleerde scenario voor de komende jaren, opgesteld door voormalige onderzoekers van OpenAI.
   - title: 'AI 2040: Plan A'
     type: reading
     url: https://ai-2040.com/
+    youtube_id: ''
     by: Het AI 2027-team
-    date: 2026
+    date: '2026'
     why: Hoe een goed resultaat eruit zou zien, en wat de VS, China en de rest van de wereld zouden moeten doen om dat te bereiken.
   - title: Zeven op de tien Belgen willen strenge regels voor AI
     type: reading
     url: https://cdn.uc.assets.prezly.com/f12de076-18e3-4f55-8654-1dfa7c8976e1/-/inline/no/Focus_AI_2025_NL%20-%20Zeven%20op%20tien%20Belgen%20willen%20strenge%20AI-wetgeving.pdf
+    youtube_id: ''
     by: Enquête van ING België
     date: september 2025
     why: 71 % van de Belgen is voorstander van strenge AI-regels, zelfs als dit ten koste gaat van bepaalde voordelen; dit percentage is het hoogste van alle buurlanden.
   - title: Als iemand het bouwt, gaat iedereen dood
     type: reading
     url: https://www.hachettebookgroup.com/titles/eliezer-yudkowsky/if-anyone-builds-it-everyone-dies/9780316595643/
+    youtube_id: ''
     by: Eliezer Yudkowsky en Nate Soares
     date: september 2025
     why: Het meest overtuigende argument dat het ontwikkelen van bovenmenselijke AI met de huidige methoden slecht afloopt.
   - title: De EU-gedragscode voor algemene AI
     type: reading
     url: https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai
+    youtube_id: ''
     by: Europese Commissie
     date: juli 2025
     why: De veiligheidsregels van de EU voor de meest geavanceerde modellen, opgesteld op slechts enkele straten afstand van de plek waar wij demonstreren.
