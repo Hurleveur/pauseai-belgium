@@ -1,6 +1,6 @@
 ---
 title: PauseAI Belgium
-description: PauseAI Belgium est un groupe de bénévoles qui réclame un traité international visant à suspendre l'entraînement des systèmes d'IA les plus puissants, jusqu'à ce que l'on sache comment les construire en toute sécurité et les maintenir sous contrôle démocratique.
+description: PauseAI Belgium est un groupe de bénévoles qui réclame un traité international visant à suspendre l'entraînement des systèmes d'IA les plus puissants jusqu'à ce que l'on sache comment les construire en toute sécurité et les maintenir sous contrôle démocratique.
 hero:
   heading: Souhaitez-vous avoir votre mot à dire sur la suite des événements ?
   lead: PauseAI Belgium est un groupe de bénévoles qui réclame un traité international visant à suspendre l'entraînement des systèmes d'IA les plus puissants, jusqu'à ce que l'on sache comment les construire en toute sécurité et les maintenir sous contrôle démocratique.
@@ -56,7 +56,7 @@ resources:
     by: METR
     date: août 2026
     why: Un regard indépendant sur la manière dont les agents ont raisonné et collaboré lors de la première faille d'IA connue de ce type.
-  - title: Rapport international sur la sécurité de l'IA 2026
+  - title: Rapport international sur la sécurité de l’IA 2026
     type: reading
     url: https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026
     youtube_id: ''
@@ -90,7 +90,7 @@ resources:
     youtube_id: ''
     by: Enquête d'ING Belgium
     date: septembre 2025
-    why: 71 % des Belges sont favorables à une réglementation stricte de l’IA, même au prix de certains avantages, ce qui représente le pourcentage le plus élevé parmi les pays voisins.
+    why: 71 % des Belges sont favorables à une réglementation stricte de l'IA, même au prix de certains avantages, ce qui représente le pourcentage le plus élevé parmi les pays voisins.
   - title: Si quelqu’un le construit, tout le monde mourra
     type: reading
     url: https://www.hachettebookgroup.com/titles/eliezer-yudkowsky/if-anyone-builds-it-everyone-dies/9780316595643/
@@ -104,7 +104,7 @@ resources:
     youtube_id: ''
     by: Commission européenne
     date: juillet 2025
-    why: Les règles de sécurité de l'UE applicables aux modèles les plus avancés, rédigées à quelques rues de l'endroit où nous manifestons.
+    why: Les règles de sécurité de l’UE applicables aux modèles les plus avancés, rédigées à quelques rues de l’endroit où nous manifestons.
 gallery:
   - image: /images/demo-2026-09-21-overview.jpg
     alt: Des bénévoles vêtus de t-shirts orange PauseAI tiennent des affiches représentant une frise chronologique sur la place du Luxembourg, sous l'œil d'une caméra de télévision.
@@ -120,7 +120,7 @@ gallery:
     caption: Discours sur la place du Luxembourg.
   - image: /images/demo-2026-09-21-wemove-sign.jpg
     alt: 'Un bénévole tient une pancarte violette sur laquelle on peut lire : « 60 000 Européens affirment que l’IA doit être au service de la population, et non des milliardaires du secteur technologique ».'
-    caption: Avec WeMove Europe, 60 000 Européens affirment que l'IA doit être au service de la population, et non des milliardaires du secteur technologique.
+    caption: Avec WeMove Europe, 60 000 Européens affirment que l’IA doit être au service de la population, et non des milliardaires du secteur technologique.
   - image: /images/demo-2026-09-21-megaphone.jpg
     alt: Un homme aux cheveux gris, vêtu d'un t-shirt orange PauseAI, s'exprime dans un mégaphone.
     caption: Prendre le mégaphone sur la place du Luxembourg.
@@ -147,5 +147,5 @@ join:
   cta_label: Rejoignez-nous
   cta_href: /fr/join/
 machine_translated: true
-translated_from: 1db5fdaa919e
+translated_from: 71352c21427f
 ---

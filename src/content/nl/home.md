@@ -1,6 +1,6 @@
 ---
 title: PauseAI België
-description: PauseAI Belgium is een vrijwilligersgroep die pleit voor een internationaal verdrag om de training van de krachtigste AI-systemen op te schorten, totdat wij weten hoe wij deze op een veilige manier kunnen bouwen en onder democratische controle kunnen houden.
+description: PauseAI Belgium is een vrijwilligersgroep die pleit voor een internationaal verdrag om de training van de krachtigste AI-systemen op te schorten totdat wij weten hoe wij deze op een veilige manier kunnen bouwen en onder democratische controle kunnen houden.
 hero:
   heading: Wilt u mee beslissen over wat er nu gaat gebeuren?
   lead: PauseAI Belgium is een vrijwilligersgroep die pleit voor een internationaal verdrag om de training van de krachtigste AI-systemen op te schorten, totdat wij weten hoe wij deze op een veilige manier kunnen bouwen en onder democratische controle kunnen houden.
@@ -9,7 +9,7 @@ hero:
   cta_href: /nl/join/
 points:
   - title: Het komt met rasse schreden aan
-    body: De grote onderzoeksinstituten, onderzoekers en onafhankelijke voorspellers verwachten dat AI binnen enkele jaren bij de meeste taken even bekwaam zal zijn als de beste mensen. Systemen met nog veel grotere capaciteiten zouden snel kunnen volgen.
+    body: De grote onderzoeksinstituten, onderzoekers en onafhankelijke voorspellers verwachten dat AI binnen enkele jaren bij de meeste taken even bekwaam zal zijn als de beste mensen. Nog veel bekwamere systemen zouden snel kunnen volgen.
     link_label: Het probleem
     link_href: /nl/problem/#coming-fast
   - title: Niemand weet hoe men dit moet beheersen
@@ -41,7 +41,7 @@ resources:
     youtube_id: 5KVDDfAkRgc
     by: AI in context
     date: juli 2025
-    why: Een concreet scenario dat in 34 minuten zowel een extreme machtsconcentratie als een verlies van controle laat zien.
+    why: Een concreet scenario dat zowel een extreme machtsconcentratie als een verlies van controle laat zien, in 34 minuten.
   - title: 11 details over ‘Hugging Face’ die onthullen wat er in de toekomst te verwachten valt
     type: video
     url: https://www.youtube.com/watch?v=3zNRoQmzaME
@@ -120,7 +120,7 @@ gallery:
     caption: Toespraken op de Place du Luxembourg.
   - image: /images/demo-2026-09-21-wemove-sign.jpg
     alt: 'Een vrijwilliger houdt een paars bord omhoog met de tekst: „60.000 Europeanen vinden dat AI ons moet dienen, niet de techmiljardairs”.'
-    caption: Via WeMove Europe stellen 60.000 Europeanen dat AI ons ten dienste moet staan, en niet de techmiljardairs.
+    caption: Via WeMove Europe laten 60.000 Europeanen weten dat AI ons moet dienen, en niet de techmiljardairs.
   - image: /images/demo-2026-09-21-megaphone.jpg
     alt: Een grijze man in een oranje PauseAI-T-shirt spreekt in een megafoon.
     caption: Met de megafoon op de Place du Luxembourg.
@@ -131,7 +131,7 @@ gallery:
     alt: Drie vrijwilligers houden de posters van 2020, 2021 en 2022 van de AI-tijdlijn vast.
     caption: 'De tijdlijn: AI ontrafelt het vouwproces van eiwitten in 2020, schrijft code in 2021 en ChatGPT wordt gelanceerd in 2022.'
   - image: /images/poster-2027.jpg
-    alt: 'Een gedrukte zwart-witte poster met de tekst: „2027. Wilt u inspraak hebben in wat er daarna gebeurt?”'
+    alt: Een gedrukte zwart-witte poster met de tekst „2027. Wilt u inspraak hebben in wat er daarna gebeurt?“
     caption: De laatste poster van de tijdlijn.
   - image: /images/demo-2026-09-21-flat-cap.jpg
     alt: Een man met een platte pet en een PauseAI-T-shirt spreekt in een megafoon.
@@ -147,5 +147,5 @@ join:
   cta_label: Sluit u bij ons aan
   cta_href: /nl/join/
 machine_translated: true
-translated_from: 1db5fdaa919e
+translated_from: 71352c21427f
 ---
