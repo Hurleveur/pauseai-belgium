@@ -1,0 +1,42 @@
+# Builds the site and uploads it over FTP with scripts/ftp-deploy.py.
+# Needs the repo secrets FTP_HOST, FTP_USER, FTP_PASSWORD, FTP_REMOTE_DIR, and optionally FTP_PORT, FTP_TLS
+# (same meaning as in .env.example). Skips while FTP_HOST is unset.
+# Translate's commits are pushed with the workflow token, which starts no push workflow, hence workflow_run.
+name: FTP deploy
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: [Translate]
+    types: [completed]
+  workflow_dispatch:
+concurrency: ftp-deploy
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      FTP_HOST: ${{ secrets.FTP_HOST }}
+      FTP_USER: ${{ secrets.FTP_USER }}
+      FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+      FTP_REMOTE_DIR: ${{ secrets.FTP_REMOTE_DIR }}
+      FTP_PORT: ${{ secrets.FTP_PORT }}
+      FTP_TLS: ${{ secrets.FTP_TLS }}
+    steps:
+      - name: Check secrets
+        id: secrets
+        run: |
+          if [ -z "$FTP_HOST" ]; then echo "FTP_HOST not set, skipping"; exit 0; fi
+          echo "ok=true" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v5
+        if: steps.secrets.outputs.ok
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        if: steps.secrets.outputs.ok
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+        if: steps.secrets.outputs.ok
+      - run: python3 scripts/ftp-deploy.py
+        if: steps.secrets.outputs.ok

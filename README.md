@@ -25,6 +25,17 @@ Before they start, tell them:
 
 **Sign In with GitHub** goes through Netlify's OAuth provider (a GitHub OAuth App set up under Netlify > Project configuration > Security > OAuth). It asks for the `repo` scope, which covers all of the editor's own repositories, because GitHub OAuth Apps cannot be limited to one repo. An editor who prefers narrower access can use **Sign In with Token** instead, with a fine-grained personal access token. That only works for the repo owner: GitHub does not let a fine-grained token write to a personal repo the user only collaborates on. Moving the repo to a GitHub organisation would lift that limit and allow finer roles.
 
+## FTP deploy
+
+The built site can also be uploaded to any FTP host, which costs no Netlify credits.
+
+1. Copy `.env.example` to `.env` (gitignored) and fill in the host, user, password and served folder from the hosting control panel.
+2. Run `scripts/ftp-deploy.py`. It runs `npm run build`, then uploads every file in `build/` over an encrypted connection (`--no-build` uploads the existing build). Files removed from the site stay on the server until deleted by hand.
+
+To deploy automatically, add the same values as repo secrets (`FTP_HOST`, `FTP_USER`, `FTP_PASSWORD`, `FTP_REMOTE_DIR`, optionally `FTP_PORT` and `FTP_TLS`). `.github/workflows/ftp-deploy.yml` then uploads on every push to `main` and after each Translate run; it skips while `FTP_HOST` is unset. GitHub Actions minutes are the only cost.
+
+On a plain web server, `/` sends visitors to their language with a JavaScript fallback in `build/index.html` instead of Netlify's redirect rules. The CMS login still goes through Netlify's OAuth provider, so keep the Netlify site even if the domain moves.
+
 ## Development
 
 ```sh
