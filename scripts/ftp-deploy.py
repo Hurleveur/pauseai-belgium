@@ -1,20 +1,21 @@
 #!/usr/bin/env python3
-"""Build the site and upload build/ to the FTP host named in .env (see .env.example).
+"""Build the site and upload build/ to the host named in .env (see .env.example), over SFTP, FTPS or FTP.
 
 Usage: scripts/ftp-deploy.py [--no-build]
 Settings come from the environment first, then .env, so CI can pass them as secrets.
 Uploads every file each run (the site is ~3 MB); remote files missing from build/ are left in place.
+curl does the transfer: Python has no SFTP in its standard library, and curl reuses one connection for all files.
 """
-import ftplib
 import os
-import ssl
 import subprocess
 import sys
 from pathlib import Path
+from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent.parent
 # FTP_REMOTE_DIR is required so files never land in the wrong folder by default; "/" is the login folder.
 REQUIRED = ("FTP_HOST", "FTP_USER", "FTP_PASSWORD", "FTP_REMOTE_DIR")
+PORTS = {"sftp": "22", "ftps": "21", "ftp": "21"}
 
 
 def read_env(path):
@@ -31,63 +32,50 @@ def read_env(path):
 def settings():
     env = read_env(ROOT / ".env")
     env.update({k: v for k, v in os.environ.items() if k.startswith("FTP_") and v})
-    missing = [k for k in REQUIRED if not env.get(k)]
+    env["FTP_PROTOCOL"] = env.get("FTP_PROTOCOL", "sftp").lower()
+    required = REQUIRED + (("FTP_HOST_KEY_SHA256",) if env["FTP_PROTOCOL"] == "sftp" else ())
+    missing = [k for k in required if not env.get(k)]
     if missing:
         sys.exit(f"Missing {', '.join(missing)}: fill .env (copy .env.example) or the environment.")
+    if env["FTP_PROTOCOL"] not in PORTS:
+        sys.exit(f"FTP_PROTOCOL must be one of {', '.join(PORTS)}, not {env['FTP_PROTOCOL']}.")
     return env
 
 
-def connect(env):
-    # Explicit TLS by default: plain FTP sends the password in clear text.
-    tls = env.get("FTP_TLS", "true").lower() != "false"
-    # ftplib skips certificate checks unless given a default context.
-    ftp = ftplib.FTP_TLS(context=ssl.create_default_context()) if tls else ftplib.FTP()
-    ftp.connect(env["FTP_HOST"], int(env.get("FTP_PORT", "21")), timeout=30)
-    ftp.login(env["FTP_USER"], env["FTP_PASSWORD"])
-    if isinstance(ftp, ftplib.FTP_TLS):
-        ftp.prot_p()  # encrypt file transfers too, not only the login
-    return ftp
+def curl_string(value):
+    return '"' + value.replace("\\", "\\\\").replace('"', '\\"') + '"'
 
 
-def ensure_dir(ftp, path, made):
-    parts = [p for p in path.split("/") if p]
-    for i in range(len(parts)):
-        sub = "/".join(parts[: i + 1])
-        if sub in made:
-            continue
-        try:
-            ftp.mkd(sub)
-        except ftplib.error_perm as e:
-            if not str(e).startswith("550"):  # 550: already exists
-                raise
-        made.add(sub)
-
-
-def upload(ftp, build, remote_dir):
+def curl_config(env, build):
+    """curl -K config uploading every file in build/; read from stdin so the password never shows in ps."""
     files = sorted(p for p in build.rglob("*") if p.is_file())
     assert files, f"{build} is empty"
-    if remote_dir:
-        ftp.cwd(remote_dir)
-    made = set()
+    protocol = env["FTP_PROTOCOL"]
+    port = env.get("FTP_PORT") or PORTS[protocol]
+    remote = env["FTP_REMOTE_DIR"].strip("/")
+    # SFTP paths are absolute, /~/ is the login folder; FTP paths are relative to it.
+    base = f"{'sftp' if protocol == 'sftp' else 'ftp'}://{env['FTP_HOST']}:{port}/{'~/' if protocol == 'sftp' else ''}"
+    if remote:
+        base += quote(remote) + "/"
+    lines = [f"user = {curl_string(env['FTP_USER'] + ':' + env['FTP_PASSWORD'])}", "ftp-create-dirs", "fail-early", "show-error", "silent"]
+    if protocol == "sftp":
+        lines.append(f"hostpubsha256 = {curl_string(env['FTP_HOST_KEY_SHA256'].removeprefix('SHA256:'))}")
+    if protocol == "ftps":
+        lines.append("ssl-reqd")
     for path in files:
         rel = path.relative_to(build).as_posix()
-        ensure_dir(ftp, rel.rpartition("/")[0], made)
-        with path.open("rb") as f:
-            ftp.storbinary(f"STOR {rel}", f)
-        print("  " + rel)
-    return len(files)
+        lines += [f"upload-file = {curl_string(str(path))}", f"url = {curl_string(base + quote(rel))}"]
+    return "\n".join(lines) + "\n", len(files)
 
 
 def main():
     env = settings()
     if "--no-build" not in sys.argv:
         subprocess.run(["npm", "run", "build"], cwd=ROOT, check=True)
-    ftp = connect(env)
-    try:
-        count = upload(ftp, ROOT / "build", env["FTP_REMOTE_DIR"].strip("/"))
-    finally:
-        ftp.quit()
-    print(f"Uploaded {count} files to {env['FTP_HOST']}:{env['FTP_REMOTE_DIR']}")
+    config, count = curl_config(env, ROOT / "build")
+    if subprocess.run(["curl", "-K", "-"], check=False, input=config, text=True).returncode:
+        sys.exit("Upload failed: see curl's error above.")
+    print(f"Uploaded {count} files to {env['FTP_HOST']}:{env['FTP_REMOTE_DIR']} over {env['FTP_PROTOCOL']}")
 
 
 if __name__ == "__main__":

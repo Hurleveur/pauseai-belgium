@@ -1,5 +1,5 @@
-# Builds the site and uploads it over FTP with scripts/ftp-deploy.py.
-# Needs the repo secrets FTP_HOST, FTP_USER, FTP_PASSWORD, FTP_REMOTE_DIR, and optionally FTP_PORT, FTP_TLS
+# Builds the site and uploads it over SFTP (or FTP) with scripts/ftp-deploy.py.
+# Needs the repo secrets FTP_HOST, FTP_USER, FTP_PASSWORD, FTP_REMOTE_DIR, FTP_HOST_KEY_SHA256, and optionally FTP_PROTOCOL, FTP_PORT
 # (same meaning as in .env.example). Skips while FTP_HOST is unset.
 # Translate's commits are pushed with the workflow token, which starts no push workflow, hence workflow_run.
 name: FTP deploy
@@ -20,7 +20,8 @@ jobs:
       FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
       FTP_REMOTE_DIR: ${{ secrets.FTP_REMOTE_DIR }}
       FTP_PORT: ${{ secrets.FTP_PORT }}
-      FTP_TLS: ${{ secrets.FTP_TLS }}
+      FTP_PROTOCOL: ${{ secrets.FTP_PROTOCOL }}
+      FTP_HOST_KEY_SHA256: ${{ secrets.FTP_HOST_KEY_SHA256 }}
     steps:
       - name: Check secrets
         id: secrets

@@ -27,14 +27,14 @@ Before they start, tell them:
 
 ## FTP deploy
 
-The built site can also be uploaded to any FTP host, which costs no Netlify credits.
+The built site can also be uploaded to any SFTP or FTP host, which costs no Netlify credits. The site's OVH web hosting is set up this way: `scripts/ftp-deploy.py` uploads to its `www` folder over SFTP.
 
-1. Copy `.env.example` to `.env` (gitignored) and fill in the host, user, password and served folder from the hosting control panel.
-2. Run `scripts/ftp-deploy.py`. It runs `npm run build`, then uploads every file in `build/` over an encrypted connection (`--no-build` uploads the existing build). Files removed from the site stay on the server until deleted by hand.
+1. Copy `.env.example` to `.env` (gitignored) and fill in the host, user, password, served folder and, for SFTP, the server's key fingerprint (`.env.example` says how to get it). OVH web hosting offers SFTP and plain FTP, not FTPS.
+2. Run `scripts/ftp-deploy.py`. It runs `npm run build`, then uploads every file in `build/` with `curl`, refusing a server whose key does not match (`--no-build` uploads the existing build). A full upload takes about 20 seconds. Files removed from the site stay on the server until deleted by hand.
 
-To deploy automatically, add the same values as repo secrets (`FTP_HOST`, `FTP_USER`, `FTP_PASSWORD`, `FTP_REMOTE_DIR`, optionally `FTP_PORT` and `FTP_TLS`). `.github/workflows/ftp-deploy.yml` then uploads on every push to `main` and after each Translate run; it skips while `FTP_HOST` is unset. GitHub Actions minutes are the only cost.
+To deploy automatically, add the same values as repo secrets (`FTP_HOST`, `FTP_USER`, `FTP_PASSWORD`, `FTP_REMOTE_DIR`, `FTP_HOST_KEY_SHA256`, optionally `FTP_PROTOCOL` and `FTP_PORT`). `.github/workflows/ftp-deploy.yml` then uploads on every push to `main` and after each Translate run; it skips while `FTP_HOST` is unset. GitHub Actions minutes are the only cost.
 
-On a plain web server, `/` sends visitors to their language with a JavaScript fallback in `build/index.html` instead of Netlify's redirect rules. The CMS login still goes through Netlify's OAuth provider, so keep the Netlify site even if the domain moves.
+On a plain web server, `/` sends visitors to their language with a JavaScript fallback in `build/index.html` instead of Netlify's redirect rules. The CMS login still goes through Netlify's OAuth provider, so keep the Netlify site even once the domain is served from OVH.
 
 ## Development
 
