@@ -9,6 +9,7 @@ curl does the transfer: Python has no SFTP in its standard library, and curl reu
 import os
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 from urllib.parse import quote
 
@@ -58,8 +59,6 @@ def curl_config(env, build):
     if remote:
         base += quote(remote) + "/"
     lines = [f"user = {curl_string(env['FTP_USER'] + ':' + env['FTP_PASSWORD'])}", "ftp-create-dirs", "fail-early", "show-error", "silent"]
-    if protocol == "sftp":
-        lines.append(f"hostpubsha256 = {curl_string(env['FTP_HOST_KEY_SHA256'].removeprefix('SHA256:'))}")
     if protocol == "ftps":
         lines.append("ssl-reqd")
     for path in files:
@@ -68,13 +67,36 @@ def curl_config(env, build):
     return "\n".join(lines) + "\n", len(files)
 
 
+def pinned_home(env, home):
+    """Write home/.ssh/known_hosts holding the server's ED25519 key, after checking it against FTP_HOST_KEY_SHA256.
+
+    curl checks SFTP hosts against ~/.ssh/known_hosts with every SSH backend; its --hostpubsha256 works only with
+    libssh2, which Ubuntu's own curl (as on GitHub's runners) does not use.
+    """
+    port = env.get("FTP_PORT") or PORTS["sftp"]
+    scan = subprocess.run(
+        ["ssh-keyscan", "-t", "ed25519", "-p", port, env["FTP_HOST"]], check=True, capture_output=True, text=True
+    ).stdout
+    found = subprocess.run(["ssh-keygen", "-lf", "-"], check=True, input=scan, capture_output=True, text=True).stdout
+    expected = "SHA256:" + env["FTP_HOST_KEY_SHA256"].removeprefix("SHA256:").rstrip("=")
+    if expected not in found.split():
+        sys.exit(f"Host key mismatch: {env['FTP_HOST']} offers {found.strip() or 'no ED25519 key'}, expected {expected}.")
+    (home / ".ssh").mkdir()
+    (home / ".ssh" / "known_hosts").write_text(scan)
+
+
 def main():
     env = settings()
     if "--no-build" not in sys.argv:
         subprocess.run(["npm", "run", "build"], cwd=ROOT, check=True)
     config, count = curl_config(env, ROOT / "build")
-    if subprocess.run(["curl", "-K", "-"], check=False, input=config, text=True).returncode:
-        sys.exit("Upload failed: see curl's error above.")
+    with tempfile.TemporaryDirectory() as home:
+        if env["FTP_PROTOCOL"] == "sftp":
+            pinned_home(env, Path(home))
+        # A throwaway HOME so curl reads only the pinned known_hosts (and no ~/.curlrc).
+        curl_env = {**os.environ, "HOME": home}
+        if subprocess.run(["curl", "-K", "-"], check=False, input=config, text=True, env=curl_env).returncode:
+            sys.exit("Upload failed: see curl's error above.")
     print(f"Uploaded {count} files to {env['FTP_HOST']}:{env['FTP_REMOTE_DIR']} over {env['FTP_PROTOCOL']}")
 
 
