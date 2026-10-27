@@ -62,4 +62,4 @@
 - The proposal page's "Why Belgium has a role" section is a Claude draft; needs group approval.
 - The AI Impacts "10%" figure is left off the site until its source and date are checked.
 - PauseCon Brussels photos: ask the organisers or the PauseAI Instagram.
-- Hosting: settled 2026-10-27 by the move to OVH (section 6); the deploy limit and the disabled daily rebuild are gone. Open: whether the Sveltia login (via Netlify's OAuth) works from pauseai.be; if not, editors use `pauseaibe.netlify.app/admin/` or Sveltia's own login service.
+- Hosting: settled 2026-10-27 by the move to OVH (section 6); the deploy limit and the disabled daily rebuild are gone. Editors sign in at pauseai.be/admin/ through Netlify's OAuth with `site_domain: pauseaibe.netlify.app`.

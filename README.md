@@ -15,7 +15,7 @@ Sveltia signs in with GitHub, so every editor needs a free GitHub account.
 
 1. They create an account at <https://github.com/signup>.
 2. The repo owner adds them under Settings > Collaborators > Add people, and they accept the emailed invitation.
-3. They open <https://pauseaibe.netlify.app/admin/> and click **Sign In with GitHub**.
+3. They open <https://pauseai.be/admin/> and click **Sign In with GitHub**.
 
 Before they start, tell them:
 
@@ -36,7 +36,7 @@ To deploy automatically, add the same values as repo secrets (`FTP_HOST`, `FTP_U
 
 `scripts/check-https.sh` checks that pauseai.be and www.pauseai.be serve a valid certificate; with `--wait` it retries every 5 minutes and sends a desktop notification once both pass.
 
-On OVH, `static/.htaccess` replaces Netlify's redirect rules: it sends HTTP to HTTPS and `/` to the browser's first language (English otherwise). On a server that ignores `.htaccess`, a JavaScript fallback in `build/index.html` does the language redirect. The CMS login still goes through Netlify's OAuth provider, so keep the Netlify site, with builds stopped.
+On OVH, `static/.htaccess` replaces Netlify's redirect rules: it sends HTTP and www.pauseai.be to <https://pauseai.be>, adds the trailing slash to page addresses, sends `/` to the browser's first language (English otherwise), tells browsers to use HTTPS only (HSTS, one year) and lets them cache the build's hashed files for a year. On a server that ignores `.htaccess`, a JavaScript fallback in `build/index.html` does the language redirect. The CMS login still goes through Netlify's OAuth provider (`site_domain` in `static/admin/config.yml` names the Netlify site), so keep the Netlify site, with builds stopped.
 
 ## Development
 
