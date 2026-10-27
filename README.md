@@ -1,12 +1,12 @@
 # PauseAI Belgium website
 
-SvelteKit + mdsvex static site, deployed on Netlify, edited through Sveltia CMS at `/admin/`.
+SvelteKit + mdsvex static site, served from OVH web hosting at <https://pauseai.be>, edited through Sveltia CMS at `/admin/`.
 
 - Content: `src/content/<locale>/home.md` and `src/content/<locale>/pages/*.md`. English is the source; a missing NL or FR page falls back to English with a notice. A heading written as `## Nobody knows how to control it {#control}` gets the id `control` in every language, so links such as `/en/problem/#control` keep working once the heading is translated. Keep the `{#…}` part identical in all three languages; translation leaves it untouched. A photo in a page is `![what the photo shows](/images/name.jpg)` with an `_italic_` caption on the next line.
 - Translations: a GitHub Action (`.github/workflows/translate.yml`, secret `DEEPL`) drafts NL and FR with DeepL whenever English content changes, and commits them to `main`. A redraft reuses the existing translation of every unchanged string, so only new or edited sentences go to DeepL (the run summary gives the counts). A draft shows a "translated automatically" notice while its frontmatter has `machine_translated: true`. To mark a page reviewed, set that to `false` (or remove it): the Action then never overwrites it, and lists it as `reviewed-stale` in the run summary when the English changes.
 - Photos: `scripts/add-photo.sh <image> <name>` strips metadata and resizes into `static/images/`.
-- Events: fetched from the two Luma calendars at build time (`src/lib/events.server.ts`); the list refreshes on each deploy. The daily rebuild Action (`rebuild.yml`) is disabled: 30 deploys a month exceed the free plan. The home page lists every upcoming event on the PauseAI Belgium calendar plus events on the worldwide calendar whose title or location names a Belgian city. Online events on the worldwide calendar are left out. With none of those, it shows "No event is scheduled yet": add the event on Luma, and it appears after the next deploy (or click Trigger deploy in Netlify).
-- Deploys: each production deploy costs 15 of the Netlify free plan's 300 monthly credits (20 deploys), and the site is paused when they run out. `scripts/netlify-ignore.sh` builds only commits that change the site: docs, CI, scripts and tests do not deploy, and an English edit deploys once, through the Translate Action (by its draft commit, or the build hook when there is nothing to translate). Batch changes into one push; `[skip netlify]` in a commit message skips its build.
+- Events: fetched from the two Luma calendars at build time (`src/lib/events.server.ts`); the list refreshes on each deploy, and the FTP deploy Action also runs daily. The home page lists every upcoming event on the PauseAI Belgium calendar plus events on the worldwide calendar whose title or location names a Belgian city. Online events on the worldwide calendar are left out. With none of those, it shows "No event is scheduled yet": add the event on Luma, and it appears after the next deploy (by the next morning, or at once with Actions > FTP deploy > Run workflow).
+- Deploys: every push to `main` builds and uploads the site to OVH (see FTP deploy below); there is no deploy limit. Netlify builds are stopped: its site only hosts the CMS login. `netlify.toml` and `scripts/netlify-ignore.sh` are kept in case Netlify builds are turned back on.
 - `source/` holds private chat exports and is gitignored. Never commit it.
 
 ## Giving someone edit access
@@ -27,14 +27,14 @@ Before they start, tell them:
 
 ## FTP deploy
 
-The built site can also be uploaded to any SFTP or FTP host, which costs no Netlify credits. The site's OVH web hosting is set up this way: `scripts/ftp-deploy.py` uploads to its `www` folder over SFTP.
+`scripts/ftp-deploy.py` builds the site and uploads it to the OVH web hosting's `www` folder over SFTP. It works with any SFTP or FTP host.
 
 1. Copy `.env.example` to `.env` (gitignored) and fill in the host, user, password, served folder and, for SFTP, the server's key fingerprint (`.env.example` says how to get it). OVH web hosting offers SFTP and plain FTP, not FTPS.
 2. Run `scripts/ftp-deploy.py`. It runs `npm run build`, then uploads every file in `build/` with `curl`, refusing a server whose key does not match (`--no-build` uploads the existing build). A full upload takes about 20 seconds. Files removed from the site stay on the server until deleted by hand.
 
 To deploy automatically, add the same values as repo secrets (`FTP_HOST`, `FTP_USER`, `FTP_PASSWORD`, `FTP_REMOTE_DIR`, `FTP_HOST_KEY_SHA256`, optionally `FTP_PROTOCOL` and `FTP_PORT`). `.github/workflows/ftp-deploy.yml` then uploads on every push to `main` and after each Translate run; it skips while `FTP_HOST` is unset. GitHub Actions minutes are the only cost.
 
-On a plain web server, `/` sends visitors to their language with a JavaScript fallback in `build/index.html` instead of Netlify's redirect rules. The CMS login still goes through Netlify's OAuth provider, so keep the Netlify site even once the domain is served from OVH.
+On a plain web server, `/` sends visitors to their language with a JavaScript fallback in `build/index.html` instead of Netlify's redirect rules. The CMS login still goes through Netlify's OAuth provider, so keep the Netlify site, with builds stopped.
 
 ## Development
 

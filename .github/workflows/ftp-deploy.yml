@@ -1,4 +1,5 @@
 # Builds the site and uploads it over SFTP (or FTP) with scripts/ftp-deploy.py.
+# Also daily, so the events list (fetched from Luma at build time) stays current.
 # Needs the repo secrets FTP_HOST, FTP_USER, FTP_PASSWORD, FTP_REMOTE_DIR, FTP_HOST_KEY_SHA256, and optionally FTP_PROTOCOL, FTP_PORT
 # (same meaning as in .env.example). Skips while FTP_HOST is unset.
 # Translate's commits are pushed with the workflow token, which starts no push workflow, hence workflow_run.
@@ -9,6 +10,8 @@ on:
   workflow_run:
     workflows: [Translate]
     types: [completed]
+  schedule:
+    - cron: '0 5 * * *'
   workflow_dispatch:
 concurrency: ftp-deploy
 jobs:

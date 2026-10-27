@@ -54,6 +54,7 @@
 ### 6. Deploy (later, ask first)
 
 - Netlify site, OVH DNS records for pauseai.be, Sveltia GitHub OAuth.
+- 2026-10-27: moved to the OVH web hosting (cluster129): `scripts/ftp-deploy.py` uploads over SFTP, `ftp-deploy.yml` on every push, after Translate and daily. pauseai.be A records point to the hosting; Netlify builds stopped, its site kept for the CMS login. OVH's FTP has no TLS, hence SFTP.
 
 ## Open with Alexandre
 
@@ -61,4 +62,4 @@
 - The proposal page's "Why Belgium has a role" section is a Claude draft; needs group approval.
 - The AI Impacts "10%" figure is left off the site until its source and date are checked.
 - PauseCon Brussels photos: ask the organisers or the PauseAI Instagram.
-- Hosting: Netlify's free plan allows 20 production deploys a month (15 of 300 credits each) and pauses the site at zero; 59 credits were left on 2026-10-19. The daily events rebuild is disabled for that reason, so new Luma events appear only on the next deploy. Moving to Cloudflare Pages (500 free builds a month) is deferred: it needs Sveltia's own login service and a small Pages Function for the language redirect on `/`, since Cloudflare's `_redirects` cannot match on language.
+- Hosting: settled 2026-10-27 by the move to OVH (section 6); the deploy limit and the disabled daily rebuild are gone. Open: whether the Sveltia login (via Netlify's OAuth) works from pauseai.be; if not, editors use `pauseaibe.netlify.app/admin/` or Sveltia's own login service.

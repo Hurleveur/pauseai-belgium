@@ -2,7 +2,7 @@
 	import { onMount } from 'svelte';
 	import { locales, sourceLocale } from '#lib/i18n.js';
 
-	// Netlify redirects / by browser language; this covers hosts without that rule.
+	// Sends / to the browser's language: plain hosts such as OVH have no language redirect rule.
 	onMount(() => {
 		const wanted = navigator.languages.map((l) => l.slice(0, 2));
 		const lang = wanted.find((l) => (locales as readonly string[]).includes(l)) ?? sourceLocale;

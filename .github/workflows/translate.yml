@@ -1,4 +1,5 @@
 # Drafts NL and FR pages with DeepL whenever the English content changes, and commits them to main.
+# ftp-deploy.yml deploys after each run, so the drafts go live with it.
 # Needs the repo secret DEEPL (a DeepL API key). Reviewed translations are never overwritten:
 # see scripts/translate.ts.
 name: Translate
@@ -37,9 +38,3 @@ jobs:
           git commit -m 'Draft NL and FR translations with DeepL'
           git push
           echo "pushed=true" >> "$GITHUB_OUTPUT"
-      # netlify.toml skips the English push, so deploy here when no draft commit did it, even if DeepL failed.
-      - name: Deploy
-        if: always() && steps.commit.outputs.pushed != 'true'
-        env:
-          HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
-        run: curl -fsS -X POST -d '{}' "$HOOK"
