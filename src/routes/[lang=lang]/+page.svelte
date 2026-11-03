@@ -30,11 +30,38 @@
 
 <section class="hero" style:--hero="url({home.hero.image})">
 	<div class="wrap hero-inner">
-		<h1>{home.hero.heading}</h1>
-		<p class="lead">{home.hero.lead}</p>
-		<div class="actions">
-			<a class="button" href={home.hero.cta_href}>{home.hero.cta_label}</a>
+		<div>
+			<h1>{home.hero.heading}</h1>
+			<p class="lead">{home.hero.lead}</p>
+			<div class="actions">
+				<a class="button" href={home.hero.cta_href}>{home.hero.cta_label}</a>
+			</div>
 		</div>
+		<!-- In the hero so the next events are on the first screen, without scrolling. -->
+		<aside class="hero-events" aria-labelledby="hero-events-title">
+			<h2 id="hero-events-title">{t(lang, 'events')}</h2>
+			{#if data.events.length}
+				<ul>
+					{#each data.events as e (e.title + e.start)}
+						<li>
+							<a href={e.url || data.calendars.chapter} rel="noopener">
+								<time datetime={e.start}>{when(e.start)}</time>
+								<span class="e-title">{e.title}</span>
+								<span class="e-where">{e.location}</span>
+							</a>
+						</li>
+					{/each}
+				</ul>
+			{:else}
+				<p class="e-empty">{t(lang, 'events_empty')}</p>
+			{/if}
+			<p class="cals">
+				<a class="button" href={data.calendars.chapter} rel="noopener">{t(lang, 'cal_chapter')}</a>
+				<a class="button ghost" href={data.calendars.global} rel="noopener"
+					>{t(lang, 'cal_global')}</a
+				>
+			</p>
+		</aside>
 	</div>
 </section>
 
@@ -52,28 +79,6 @@
 			{#if point.link_href}<a href={point.link_href}>{point.link_label}</a>{/if}
 		</div>
 	{/each}
-</section>
-
-<section class="wrap events" aria-labelledby="events-title">
-	<h2 id="events-title">{t(lang, 'events')}</h2>
-	{#if data.events.length}
-		<ul>
-			{#each data.events as e (e.title + e.start)}
-				<li>
-					<time datetime={e.start}>{when(e.start)}</time>
-					<span class="e-title">{e.title}</span>
-					<span class="e-where">{e.location}</span>
-					{#if e.url}<a href={e.url} rel="noopener">{t(lang, 'event_details')}</a>{/if}
-				</li>
-			{/each}
-		</ul>
-	{:else}
-		<p class="e-empty">{t(lang, 'events_empty')}</p>
-	{/if}
-	<p class="cals">
-		<a class="button" href={data.calendars.chapter} rel="noopener">{t(lang, 'cal_chapter')}</a>
-		<a class="button ghost" href={data.calendars.global} rel="noopener">{t(lang, 'cal_global')}</a>
-	</p>
 </section>
 
 {#if home.resources.length}
@@ -154,7 +159,50 @@
 			var(--hero) center / cover no-repeat;
 	}
 	.hero-inner {
+		display: grid;
+		grid-template-columns: 1fr minmax(18rem, 24rem);
+		align-items: end;
+		gap: 3rem;
 		padding-block: 9rem 5rem;
+	}
+	.hero-events h2 {
+		margin: 0 0 0.8rem;
+		font-size: 1rem;
+		text-transform: uppercase;
+		letter-spacing: 0.06em;
+	}
+	/* Room for two cards; a third scrolls. */
+	.hero-events ul {
+		display: grid;
+		gap: 0.8rem;
+		max-height: 19rem;
+		overflow-y: auto;
+		scroll-snap-type: y mandatory;
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+	.hero-events li {
+		scroll-snap-align: start;
+	}
+	.hero-events li a {
+		display: grid;
+		gap: 0.25rem;
+		padding: 1rem 1.2rem;
+		border-radius: var(--radius-photo);
+		border-left: 4px solid var(--orange);
+		background: rgb(var(--bg-rgb) / 0.8);
+		backdrop-filter: blur(8px);
+		color: var(--text);
+		text-decoration: none;
+	}
+	.hero-events li a:hover {
+		background: var(--bg-hover);
+	}
+	.hero-events time {
+		color: var(--link);
+		font-weight: 600;
+		font-size: 0.9rem;
 	}
 	.hero h1 {
 		max-width: 18ch;
@@ -194,37 +242,14 @@
 		margin-top: clamp(5rem, 9vw, 8rem);
 	}
 
-	.events ul {
-		list-style: none;
-		margin: 0;
-		padding: 0;
-		border-top: 1px solid var(--line);
-	}
-	.events li {
-		display: grid;
-		grid-template-columns: 16rem 1fr auto;
-		gap: 0.2rem 2rem;
-		align-items: baseline;
-		padding-block: 1.1rem;
-		border-bottom: 1px solid var(--line);
-	}
-	.events time {
-		color: var(--link);
-		font-weight: 600;
-	}
 	.e-title {
 		font-family: var(--font-display);
 		font-weight: 700;
 		font-size: 1.2rem;
 	}
 	.e-where {
-		grid-column: 2;
 		color: var(--muted);
 		font-size: 0.95rem;
-	}
-	.events li a {
-		grid-column: 3;
-		grid-row: 1 / span 2;
 	}
 	.e-empty {
 		max-width: 50ch;
@@ -402,13 +427,9 @@
 	}
 
 	@media (max-width: 860px) {
-		.events li {
+		.hero-inner {
 			grid-template-columns: 1fr;
-		}
-		.e-where,
-		.events li a {
-			grid-column: auto;
-			grid-row: auto;
+			padding-block: 9rem 3rem;
 		}
 		.resource-grid {
 			grid-template-columns: 1fr;

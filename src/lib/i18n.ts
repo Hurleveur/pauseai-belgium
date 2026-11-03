@@ -29,8 +29,7 @@ const ui = {
 		events: 'Upcoming events',
 		events_empty: 'No event is scheduled yet. Follow our calendar to hear about the next one.',
 		cal_chapter: 'PauseAI Belgium calendar',
-		cal_global: 'PauseAI worldwide calendar',
-		event_details: 'Details and registration'
+		cal_global: 'PauseAI worldwide calendar'
 	},
 	nl: {
 		nav_about: 'Over ons',
@@ -52,8 +51,7 @@ const ui = {
 		events_empty:
 			'Er staat nog niets gepland. Volg onze kalender om de volgende activiteit niet te missen.',
 		cal_chapter: 'Kalender van PauseAI België',
-		cal_global: 'Wereldwijde kalender van PauseAI',
-		event_details: 'Details en inschrijving'
+		cal_global: 'Wereldwijde kalender van PauseAI'
 	},
 	fr: {
 		nav_about: 'À propos',
@@ -74,8 +72,7 @@ const ui = {
 		events_empty:
 			'Aucun événement n’est encore prévu. Suivez notre calendrier pour être prévenu du prochain.',
 		cal_chapter: 'Calendrier de PauseAI Belgique',
-		cal_global: 'Calendrier mondial de PauseAI',
-		event_details: 'Détails et inscription'
+		cal_global: 'Calendrier mondial de PauseAI'
 	}
 } satisfies Record<Locale, Record<string, string>>;
 
