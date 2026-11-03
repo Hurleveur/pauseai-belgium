@@ -165,6 +165,10 @@
 		gap: 3rem;
 		padding-block: 9rem 5rem;
 	}
+	/* Top-aligned, so a long headline (French) cannot push the calendar buttons off the first screen. */
+	.hero-events {
+		align-self: start;
+	}
 	.hero-events h2 {
 		margin: 0 0 0.8rem;
 		font-size: 1rem;
@@ -198,6 +202,21 @@
 	}
 	.hero-events li a:hover {
 		background: var(--bg-hover);
+	}
+	/* Side by side, equal halves; longer labels wrap inside the button. */
+	.hero-events .cals {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		align-items: stretch;
+	}
+	.hero-events .button {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		padding: 0.7em 1em;
+		font-size: 0.95rem;
+		line-height: 1.25;
+		text-align: center;
 	}
 	.hero-events time {
 		color: var(--link);

@@ -29,7 +29,7 @@ const ui = {
 		events: 'Upcoming events',
 		events_empty: 'No event is scheduled yet. Follow our calendar to hear about the next one.',
 		cal_chapter: 'PauseAI Belgium calendar',
-		cal_global: 'PauseAI worldwide calendar'
+		cal_global: 'PauseAI global calendar'
 	},
 	nl: {
 		nav_about: 'Over ons',
