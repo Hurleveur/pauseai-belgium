@@ -2,8 +2,8 @@
 
 ## Decisions (2026-10-19, with Alexandre)
 
-- Stack: SvelteKit + mdsvex, like pauseai.info and pauseia.fr. Static build (`adapter-static`) on Netlify.
-- Languages: EN, NL, FR under `/en/`, `/nl/`, `/fr/`. English is the source; NL and FR are DeepL drafts that a translator reviews. Netlify `Language=` redirects send `/` to the visitor's language.
+- Stack: SvelteKit + mdsvex, like pauseai.info and pauseia.fr. Static build (`adapter-static`) on OVH web hosting.
+- Languages: EN, NL, FR under `/en/`, `/nl/`, `/fr/`. English is the source; NL and FR are DeepL drafts that a translator reviews. `static/.htaccess` sends `/` to the visitor's language.
 - CMS: Sveltia CMS at `/admin/`, GitHub backend, i18n structure `multiple_folders`. DeepL runs in a GitHub Action, not in the CMS (Sveltia disabled its DeepL integration).
 - Look: close to the planned global refresh (dark plum, PauseAI orange, bold geometric sans, full-bleed protest photo hero, rounded photo cards). Reference screenshot from Alexandre, not in the repo.
 - Repo: `Hurleveur/pauseai-belgium`, private for now.
@@ -51,10 +51,10 @@
 - `.github/workflows/translate.yml` + `scripts/translate.ts`, repo secret `DEEPL`.
 - Status: built 2026-10-19; markdown/URL round trip tested on all English content with a stand-in translator. First real DeepL run: see the Actions tab.
 
-### 6. Deploy (later, ask first)
+### 6. Deploy
 
-- Netlify site, OVH DNS records for pauseai.be, Sveltia GitHub OAuth.
-- 2026-10-27: moved to the OVH web hosting (cluster129): `scripts/ftp-deploy.py` uploads over SFTP, `ftp-deploy.yml` on every push, after Translate and daily. pauseai.be A records point to the hosting; Netlify builds stopped, its site kept for the CMS login. OVH's FTP has no TLS, hence SFTP.
+- OVH web hosting (cluster129): `scripts/ftp-deploy.py` uploads over SFTP (OVH's FTP has no TLS), `ftp-deploy.yml` on every push, after Translate and daily. pauseai.be A records point to the hosting.
+- Editors sign in at pauseai.be/admin/ through Netlify's GitHub OAuth (`site_domain: pauseaibe.netlify.app`); the Netlify site has its builds stopped and only serves that login.
 
 ## Open with Alexandre
 
@@ -62,4 +62,3 @@
 - The proposal page's "Why Belgium has a role" section is a Claude draft; needs group approval.
 - The AI Impacts "10%" figure is left off the site until its source and date are checked.
 - PauseCon Brussels photos: ask the organisers or the PauseAI Instagram.
-- Hosting: settled 2026-10-27 by the move to OVH (section 6); the deploy limit and the disabled daily rebuild are gone. Editors sign in at pauseai.be/admin/ through Netlify's OAuth with `site_domain: pauseaibe.netlify.app`.
