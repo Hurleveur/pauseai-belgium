@@ -165,9 +165,9 @@
 		gap: 3rem;
 		padding-block: 9rem 5rem;
 	}
-	/* Top-aligned, so a long headline (French) cannot push the calendar buttons off the first screen. */
+	/* Centred, not bottom-aligned: a long headline (French) would push the calendar buttons off the first screen. */
 	.hero-events {
-		align-self: start;
+		align-self: center;
 	}
 	.hero-events h2 {
 		margin: 0 0 0.8rem;
@@ -213,8 +213,7 @@
 		display: flex;
 		align-items: center;
 		justify-content: center;
-		padding: 0.7em 1em;
-		font-size: 0.95rem;
+		padding: 0.8em 1em;
 		line-height: 1.25;
 		text-align: center;
 	}

@@ -28,8 +28,8 @@ const ui = {
 			'PauseAI Belgium is the Belgian chapter of PauseAI, an international grassroots movement.',
 		events: 'Upcoming events',
 		events_empty: 'No event is scheduled yet. Follow our calendar to hear about the next one.',
-		cal_chapter: 'PauseAI Belgium calendar',
-		cal_global: 'PauseAI global calendar'
+		cal_chapter: 'Belgian events',
+		cal_global: 'Global events'
 	},
 	nl: {
 		nav_about: 'Over ons',
@@ -50,8 +50,8 @@ const ui = {
 		events: 'Komende activiteiten',
 		events_empty:
 			'Er staat nog niets gepland. Volg onze kalender om de volgende activiteit niet te missen.',
-		cal_chapter: 'Kalender van PauseAI België',
-		cal_global: 'Wereldwijde kalender van PauseAI'
+		cal_chapter: 'In België',
+		cal_global: 'Wereldwijd'
 	},
 	fr: {
 		nav_about: 'À propos',
@@ -71,8 +71,8 @@ const ui = {
 		events: 'Prochains événements',
 		events_empty:
 			'Aucun événement n’est encore prévu. Suivez notre calendrier pour être prévenu du prochain.',
-		cal_chapter: 'Calendrier de PauseAI Belgique',
-		cal_global: 'Calendrier mondial de PauseAI'
+		cal_chapter: 'En Belgique',
+		cal_global: 'Dans le monde'
 	}
 } satisfies Record<Locale, Record<string, string>>;
 
