@@ -143,11 +143,11 @@
 <style>
 	.hero {
 		position: relative;
-		min-height: min(92vh, 860px);
+		min-height: 100vh;
 		display: flex;
 		align-items: flex-end;
 		/* From the viewport alone: `cover` would zoom the photo with the text, which is longer in some languages. The photo is 16:9. */
-		--photo-width: max(100vw, min(92vh, 860px) * 16 / 9);
+		--photo-width: max(100vw, 100vh * 16 / 9);
 		--photo-size: var(--photo-width) calc(var(--photo-width) * 9 / 16);
 		background:
 			linear-gradient(
