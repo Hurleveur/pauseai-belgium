@@ -175,7 +175,7 @@
 	.hero-events ul {
 		display: grid;
 		gap: 0.8rem;
-		max-height: 19rem;
+		max-height: 22rem;
 		overflow-y: auto;
 		scroll-snap-type: y mandatory;
 		list-style: none;
