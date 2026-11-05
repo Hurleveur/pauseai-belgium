@@ -30,8 +30,8 @@
 
 <section class="hero" style:--hero="url({home.hero.image})">
 	<div class="wrap hero-inner">
-		<div>
-			<h1>{home.hero.heading}</h1>
+		<div class="hero-text">
+			<h1 style:--title-chars={home.hero.heading.length}>{home.hero.heading}</h1>
 			<p class="lead">{home.hero.lead}</p>
 			<div class="actions">
 				<a class="button" href={home.hero.cta_href}>{home.hero.cta_label}</a>
@@ -148,6 +148,9 @@
 		min-height: min(92vh, 860px);
 		display: flex;
 		align-items: flex-end;
+		/* From the viewport alone: `cover` would zoom the photo with the text, which is longer in some languages. The photo is 16:9. */
+		--photo-width: max(100vw, min(92vh, 860px) * 16 / 9);
+		--photo-size: var(--photo-width) calc(var(--photo-width) * 9 / 16);
 		background:
 			linear-gradient(
 				90deg,
@@ -155,8 +158,9 @@
 				rgb(var(--bg-rgb) / var(--hero-mid)) 45%,
 				rgb(var(--bg-rgb) / var(--hero-end)) 100%
 			),
-			linear-gradient(0deg, var(--bg) 0%, transparent 35%),
-			var(--hero) center / cover no-repeat;
+			linear-gradient(0deg, var(--bg) 0%, transparent 16rem),
+			linear-gradient(0deg, var(--bg) 0%, transparent 25%) center top / var(--photo-size) no-repeat,
+			var(--hero) center top / var(--photo-size) no-repeat;
 	}
 	.hero-inner {
 		display: grid;
@@ -443,6 +447,17 @@
 	.join .button {
 		background: var(--on-orange);
 		color: var(--orange);
+	}
+
+	/* Three lines whatever the language, so the buttons stay on the first screen. 0.62em is one character of this typeface, with room for word wrapping. */
+	@media (min-width: 861px) {
+		.hero-text {
+			container-type: inline-size;
+		}
+		.hero h1 {
+			max-width: none;
+			font-size: min(5.5rem, 6.5vw, 12vh, 100cqi * 3 / (var(--title-chars) * 0.62));
+		}
 	}
 
 	@media (max-width: 860px) {
