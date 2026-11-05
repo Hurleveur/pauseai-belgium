@@ -23,7 +23,6 @@ const ui = {
 		watch: 'Watch on YouTube',
 		read: 'Read',
 		untranslated: 'This page is not translated yet. You are reading the English version.',
-		machine_translated: 'This page was translated automatically and has not been reviewed yet.',
 		footer:
 			'PauseAI Belgium is the Belgian chapter of PauseAI, an international grassroots movement.',
 		events: 'Upcoming events',
@@ -44,7 +43,6 @@ const ui = {
 		watch: 'Bekijk op YouTube',
 		read: 'Lezen',
 		untranslated: 'Deze pagina is nog niet vertaald. U leest de Engelse versie.',
-		machine_translated: 'Deze pagina is automatisch vertaald en nog niet nagelezen.',
 		footer:
 			'PauseAI België is de Belgische afdeling van PauseAI, een internationale burgerbeweging.',
 		events: 'Komende activiteiten',
@@ -66,7 +64,6 @@ const ui = {
 		watch: 'Voir sur YouTube',
 		read: 'Lire',
 		untranslated: 'Cette page n’est pas encore traduite. Vous lisez la version anglaise.',
-		machine_translated: 'Cette page a été traduite automatiquement et n’a pas encore été relue.',
 		footer: 'PauseAI Belgique est la branche belge de PauseAI, un mouvement citoyen international.',
 		events: 'Prochains événements',
 		events_empty:
