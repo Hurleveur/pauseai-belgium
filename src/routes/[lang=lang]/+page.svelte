@@ -10,6 +10,9 @@
 	const reads = $derived(home.resources.filter((r) => !r.youtube_id));
 	const featured = $derived(videos[0]);
 
+	// Longer titles get more, smaller lines: 39 characters take 3, 66 take 4.
+	const titleLines = $derived(Math.round(Math.sqrt(home.hero.heading.length / 4)));
+
 	const thumb = (id: string) => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
 	// Date-only starts (all-day events) have no time to show.
 	const when = (iso: string) =>
@@ -30,8 +33,10 @@
 
 <section class="hero" style:--hero="url({home.hero.image})">
 	<div class="wrap hero-inner">
-		<div class="hero-text">
-			<h1 style:--title-chars={home.hero.heading.length}>{home.hero.heading}</h1>
+		<div>
+			<h1 style:--title-lines={titleLines} style:--title-chars={home.hero.heading.length}>
+				{home.hero.heading}
+			</h1>
 			<p class="lead">{home.hero.lead}</p>
 			<div class="actions">
 				<a class="button" href={home.hero.cta_href}>{home.hero.cta_label}</a>
@@ -447,14 +452,19 @@
 		color: var(--orange);
 	}
 
-	/* Three lines whatever the language, so the buttons stay on the first screen. 0.62em is one character of this typeface, with room for word wrapping. */
+	/* The title block is as tall as three full-size lines in every language, and the lead keeps room for its longest translation, so the title starts and ends at the same height. The width, in em, gives each title its line count at any window size. */
 	@media (min-width: 861px) {
-		.hero-text {
-			container-type: inline-size;
+		.hero-inner {
+			padding-top: 7.5rem;
 		}
 		.hero h1 {
-			max-width: none;
-			font-size: min(5.5rem, 6.5vw, 12vh, 100cqi * 3 / (var(--title-chars) * 0.62));
+			--title-size: min(5.5rem, 6.5vw, 12vh);
+			max-width: calc(var(--title-chars) / var(--title-lines) * 0.66em);
+			margin-bottom: calc(var(--title-size) / 2);
+			font-size: calc(var(--title-size) * 3 / var(--title-lines));
+		}
+		.lead {
+			min-height: 5lh;
 		}
 	}
 
