@@ -5,13 +5,24 @@
 	let { data }: PageProps = $props();
 	const home = $derived(data.home);
 	const lang = $derived(data.lang);
-	// Videos first, the first one featured; reading has no thumbnail, so it gets its own rows.
+	// Videos first; reading has no thumbnail, so it gets its own row.
 	const videos = $derived(home.resources.filter((r) => r.youtube_id));
 	const reads = $derived(home.resources.filter((r) => !r.youtube_id));
-	const featured = $derived(videos[0]);
 
 	// Longer titles get more, smaller lines: 39 characters take 3, 66 take 4.
 	const titleLines = $derived(Math.round(Math.sqrt(home.hero.heading.length / 4)));
+
+	const scrollRow = (e: MouseEvent & { currentTarget: HTMLElement }, direction: number) => {
+		const row = e.currentTarget.parentElement?.querySelector('.resource-grid');
+		row?.scrollBy({ left: direction * row.clientWidth });
+	};
+
+	const syncArrows = (e: UIEvent & { currentTarget: HTMLElement }) => {
+		const row = e.currentTarget;
+		const arrows = row.parentElement!.dataset;
+		arrows.start = String(row.scrollLeft < 1);
+		arrows.end = String(row.scrollLeft + row.clientWidth > row.scrollWidth - 2);
+	};
 
 	const thumb = (id: string) => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
 	// Date-only starts (all-day events) have no time to show.
@@ -88,7 +99,7 @@
 	<section class="wrap resources" aria-labelledby="resources-title">
 		<h2 id="resources-title">{t(lang, 'resources')}</h2>
 		{#snippet card(r: (typeof home.resources)[number])}
-			<a class="resource" class:featured={r === featured} href={r.url} rel="noopener">
+			<a class="resource" href={r.url} rel="noopener">
 				{#if r.youtube_id}
 					<span class="thumb">
 						<img src={thumb(r.youtube_id)} alt="" loading="lazy" width="480" height="360" />
@@ -103,10 +114,24 @@
 		{/snippet}
 		{#each [videos, reads] as group, g (g)}
 			{#if group.length}
-				<div class="resource-grid">
-					{#each group as r (r.url)}
-						{@render card(r)}
-					{/each}
+				<div class="resource-row" data-start="true">
+					<div class="resource-grid" onscroll={syncArrows}>
+						{#each group as r (r.url)}
+							{@render card(r)}
+						{/each}
+					</div>
+					{#if group.length > 3}
+						<button
+							class="row-arrow previous"
+							aria-label={t(lang, 'previous')}
+							onclick={(e) => scrollRow(e, -1)}>‹</button
+						>
+						<button
+							class="row-arrow next"
+							aria-label={t(lang, 'next')}
+							onclick={(e) => scrollRow(e, 1)}>›</button
+						>
+					{/if}
 				</div>
 			{/if}
 		{/each}
@@ -288,13 +313,56 @@
 		margin-top: 1.5rem;
 	}
 
+	.resource-row {
+		position: relative;
+	}
+	.resource-row + .resource-row {
+		margin-top: 1.5rem;
+	}
+	/* One line per kind, so a long list does not push the photos down; the next card peeks in to show there is more. */
 	.resource-grid {
 		display: grid;
-		grid-template-columns: repeat(3, 1fr);
+		grid-auto-flow: column;
+		grid-auto-columns: calc((100% - 3rem) / 3.15);
 		gap: 1.5rem;
+		overflow-x: auto;
+		overscroll-behavior-x: contain;
+		scroll-snap-type: x mandatory;
+		scrollbar-width: none;
 	}
-	.resource-grid + .resource-grid {
-		margin-top: 1.5rem;
+	.resource-grid::-webkit-scrollbar {
+		display: none;
+	}
+	@media (prefers-reduced-motion: no-preference) {
+		.resource-grid {
+			scroll-behavior: smooth;
+		}
+	}
+	.row-arrow {
+		position: absolute;
+		top: 50%;
+		width: 2.5rem;
+		height: 2.5rem;
+		translate: 0 -50%;
+		border: 0;
+		border-radius: 50%;
+		background: var(--orange);
+		color: var(--on-orange);
+		font-size: 1.4rem;
+		line-height: 1;
+		cursor: pointer;
+	}
+	/* In the page gutter, clear of the card text. */
+	.row-arrow.previous {
+		left: calc(var(--gutter) * -0.8);
+	}
+	.row-arrow.next {
+		right: calc(var(--gutter) * -0.8);
+	}
+	/* :global, or Svelte drops a value it only sees set from the script. */
+	.resource-row:global([data-start='true']) .previous,
+	.resource-row:global([data-end='true']) .next {
+		display: none;
 	}
 	.resource {
 		display: flex;
@@ -305,27 +373,10 @@
 		background: var(--bg-raised);
 		color: var(--text);
 		text-decoration: none;
+		scroll-snap-align: start;
 	}
 	.resource:hover {
 		background: var(--bg-hover);
-	}
-	/* Thumbnail left, text right, so the card is as tall as its picture. */
-	.resource.featured {
-		grid-column: 1 / -1;
-		display: grid;
-		grid-template-columns: 3fr 2fr;
-		align-content: center;
-		column-gap: 2rem;
-		padding-left: 0;
-	}
-	.featured .thumb {
-		grid-column: 1;
-		grid-row: 1 / span 4;
-		margin: -1.2rem 0;
-		border-radius: var(--radius-photo) 0 0 var(--radius-photo);
-	}
-	.featured .go {
-		margin-top: 0;
 	}
 	.thumb {
 		position: relative;
@@ -367,9 +418,6 @@
 		font-weight: 700;
 		font-size: 1.15rem;
 		line-height: 1.2;
-	}
-	.featured .r-title {
-		font-size: clamp(1.4rem, 2.2vw, 1.9rem);
 	}
 	.why {
 		color: var(--muted);
@@ -475,16 +523,16 @@
 			grid-template-columns: 1fr;
 			padding-block: 9rem 3rem;
 		}
+		/* Edge to edge, so a card can be swiped from the side of the screen. */
 		.resource-grid {
-			grid-template-columns: 1fr;
+			grid-auto-columns: min(80%, 22rem);
+			gap: 1rem;
+			margin-inline: calc(var(--gutter) * -1);
+			padding-inline: var(--gutter);
+			scroll-padding-inline: var(--gutter);
 		}
-		.resource.featured {
-			display: flex;
-			padding-left: 1.2rem;
-		}
-		.featured .thumb {
-			margin: -1.2rem -1.2rem 0.6rem;
-			border-radius: var(--radius-photo) var(--radius-photo) 0 0;
+		.row-arrow {
+			display: none;
 		}
 	}
 </style>
