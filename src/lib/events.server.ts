@@ -18,7 +18,7 @@ const feed = (id: string) =>
 let cached: Promise<CalEvent[]> | undefined;
 
 // Fetched once per build. Luma sends no CORS headers, so this cannot run in the browser;
-// a daily rebuild (.github/workflows/rebuild.yml) keeps the list fresh.
+// a daily rebuild (.github/workflows/ftp-deploy.yml) keeps the list fresh.
 export function upcomingEvents(now = new Date()): Promise<CalEvent[]> {
 	cached ??= Promise.all([feed(calendars.chapter.id), feed(calendars.global.id)])
 		.then(([chapter, global]) => {
