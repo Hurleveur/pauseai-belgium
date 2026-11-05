@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { tick } from 'svelte';
 	import { t } from '#lib/i18n.js';
 	import type { PageProps } from './$types';
 
@@ -12,16 +13,35 @@
 	// Longer titles get more, smaller lines: 39 characters take 3, 66 take 4.
 	const titleLines = $derived(Math.round(Math.sqrt(home.hero.heading.length / 4)));
 
-	const scrollRow = (e: MouseEvent & { currentTarget: HTMLElement }, direction: number) => {
-		const row = e.currentTarget.parentElement?.querySelector('.resource-grid');
-		row?.scrollBy({ left: direction * row.clientWidth });
+	// A row with copies of its cards on each side loops: it starts on the real cards, and once
+	// scrolling stops inside a copy it jumps to the same place among the real ones. Copies are
+	// added after load, so search engines and readers without JavaScript get each card once.
+	let looping = $state(false);
+	let scrollEnd: ReturnType<typeof setTimeout>;
+	const loops = (count: number) => count > 3;
+	const copyWidth = (row: HTMLElement, count: number) => {
+		const cards = row.children as HTMLCollectionOf<HTMLElement>;
+		return cards[count].offsetLeft - cards[0].offsetLeft;
 	};
-
-	const syncArrows = (e: UIEvent & { currentTarget: HTMLElement }) => {
-		const row = e.currentTarget;
-		const arrows = row.parentElement!.dataset;
-		arrows.start = String(row.scrollLeft < 1);
-		arrows.end = String(row.scrollLeft + row.clientWidth > row.scrollWidth - 2);
+	const startLoop = (row: HTMLElement, count: number) => {
+		if (!loops(count)) return;
+		looping = true;
+		tick().then(() => row.scrollTo({ left: copyWidth(row, count), behavior: 'instant' }));
+	};
+	// shortcut: one timer for both rows, a row left mid-copy wraps on its next scroll.
+	const wrapAfterScroll = (row: HTMLElement, count: number) => {
+		if (!looping || !loops(count)) return;
+		clearTimeout(scrollEnd);
+		scrollEnd = setTimeout(() => {
+			const width = copyWidth(row, count);
+			const shift = row.scrollLeft < width ? width : row.scrollLeft > width * 2 - 2 ? -width : 0;
+			if (shift) row.scrollTo({ left: row.scrollLeft + shift, behavior: 'instant' });
+		}, 150);
+	};
+	const scrollRow = (e: MouseEvent & { currentTarget: HTMLElement }, direction: number) => {
+		const row = e.currentTarget.parentElement?.querySelector<HTMLElement>('.resource-grid');
+		const cards = row?.children as HTMLCollectionOf<HTMLElement> | undefined;
+		if (cards) row?.scrollBy({ left: direction * (cards[1].offsetLeft - cards[0].offsetLeft) });
 	};
 
 	const thumb = (id: string) => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
@@ -98,8 +118,14 @@
 {#if home.resources.length}
 	<section class="wrap resources" aria-labelledby="resources-title">
 		<h2 id="resources-title">{t(lang, 'resources')}</h2>
-		{#snippet card(r: (typeof home.resources)[number])}
-			<a class="resource" href={r.url} rel="noopener">
+		{#snippet card(r: (typeof home.resources)[number], copy = false)}
+			<a
+				class="resource"
+				href={r.url}
+				rel="noopener"
+				aria-hidden={copy || undefined}
+				tabindex={copy ? -1 : undefined}
+			>
 				{#if r.youtube_id}
 					<span class="thumb">
 						<img src={thumb(r.youtube_id)} alt="" loading="lazy" width="480" height="360" />
@@ -114,13 +140,27 @@
 		{/snippet}
 		{#each [videos, reads] as group, g (g)}
 			{#if group.length}
-				<div class="resource-row" data-start="true">
-					<div class="resource-grid" onscroll={syncArrows}>
+				<div class="resource-row">
+					<div
+						class="resource-grid"
+						use:startLoop={group.length}
+						onscroll={(e) => wrapAfterScroll(e.currentTarget, group.length)}
+					>
+						{#if looping && loops(group.length)}
+							{#each group as r (r.url)}
+								{@render card(r, true)}
+							{/each}
+						{/if}
 						{#each group as r (r.url)}
 							{@render card(r)}
 						{/each}
+						{#if looping && loops(group.length)}
+							{#each group as r (r.url)}
+								{@render card(r, true)}
+							{/each}
+						{/if}
 					</div>
-					{#if group.length > 3}
+					{#if loops(group.length)}
 						<button
 							class="row-arrow previous"
 							aria-label={t(lang, 'previous')}
@@ -358,11 +398,6 @@
 	}
 	.row-arrow.next {
 		right: calc(var(--gutter) * -0.8);
-	}
-	/* :global, or Svelte drops a value it only sees set from the script. */
-	.resource-row:global([data-start='true']) .previous,
-	.resource-row:global([data-end='true']) .next {
-		display: none;
 	}
 	.resource {
 		display: flex;
