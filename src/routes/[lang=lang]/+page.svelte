@@ -461,7 +461,9 @@
 			--title-size: min(5.5rem, 6.5vw, 12vh);
 			max-width: calc(var(--title-chars) / var(--title-lines) * 0.66em);
 			margin-bottom: calc(var(--title-size) / 2);
-			font-size: calc(var(--title-size) * 3 / var(--title-lines));
+			/* Capped so a short title stays close in size to the others; its line spacing fills the block. */
+			font-size: min(var(--title-size) * 0.86, var(--title-size) * 3 / var(--title-lines));
+			line-height: calc(var(--title-size) * 3.15 / var(--title-lines));
 		}
 		.lead {
 			min-height: 5lh;
