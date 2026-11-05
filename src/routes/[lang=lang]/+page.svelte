@@ -165,10 +165,6 @@
 		gap: 3rem;
 		padding-block: 9rem 5rem;
 	}
-	/* Centred, not bottom-aligned: a long headline (French) would push the calendar buttons off the first screen. */
-	.hero-events {
-		align-self: center;
-	}
 	.hero-events h2 {
 		margin: 0 0 0.8rem;
 		font-size: 1rem;
@@ -208,6 +204,7 @@
 		display: grid;
 		grid-template-columns: 1fr 1fr;
 		align-items: stretch;
+		margin-bottom: 0;
 	}
 	.hero-events .button {
 		display: flex;
@@ -236,6 +233,10 @@
 		flex-wrap: wrap;
 		gap: 0.8rem;
 		margin-top: 2rem;
+	}
+	/* Same height as the calendar buttons, which it lines up with. */
+	.actions .button {
+		line-height: 1.25;
 	}
 
 	.notice {
