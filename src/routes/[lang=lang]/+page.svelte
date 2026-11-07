@@ -512,6 +512,8 @@
 	}
 	.gallery img {
 		width: 100%;
+		/* Holds a place until the photo arrives: at zero height all of them count as near the screen, so lazy loading fetches them together. */
+		aspect-ratio: auto 16 / 9;
 		border-radius: var(--radius-photo);
 	}
 	.gallery figcaption {
