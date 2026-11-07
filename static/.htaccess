@@ -30,4 +30,8 @@ RewriteRule ^$ https://%{ENV:SITE_HOST}/en/ [R=302,L]
 	<If "%{REQUEST_URI} =~ m#^/_app/immutable/#">
 		Header set Cache-Control "public, max-age=31536000, immutable"
 	</If>
+	# Photos keep their name, so a replaced photo can take up to a month to reach returning visitors.
+	<If "%{REQUEST_URI} =~ m#^/images/#">
+		Header set Cache-Control "public, max-age=2592000"
+	</If>
 </IfModule>
