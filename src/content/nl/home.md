@@ -7,6 +7,20 @@ hero:
   image: /images/hero-timeline-european-parliament-2026-09-21.jpg
   cta_label: Word lid van PauseAI België
   cta_href: /nl/join/
+news:
+  kicker: De beweging groeit
+  heading: Op 21 november werd er in Londen gedemonstreerd voor een pauze
+  body: Meer dan 1.000 mensen liepen samen met PauseAI UK door het centrum van Londen naar Downing Street. The Guardian koos de mars uit voor zijn fotoreportage van het weekend. De volgende mars in Londen vindt plaats op 10 april 2027, en wij willen dat Brussel dit voorbeeld volgt.
+  image: /images/london-march-2026-11-21-video.jpg
+  video: /videos/london-march-2026-11-21.mp4
+  captions: /videos/london-march-2026-11-21
+  alt: Video van de mars in Londen, met honderden oranje PauseAI-borden, een fanfare en toespraken voor Downing Street.
+  credit: 'Video: PauseAI UK'
+  links:
+    - label: Lees er meer over in The Guardian
+      href: https://www.theguardian.com/news/gallery/2026/nov/22/ai-protests-and-cold-swans-photos-of-the-weekend
+    - label: De mars in april in Londen
+      href: https://lu.ma/pauseai-april-27
 points:
   - title: Het komt met er rasse schreden aan
     body: De grote AI-bedrijven, onderzoekers, en onafhankelijke experten verwachten dat AI binnen enkele jaren even bekwaam zal zijn in de meeste taken als de beste mensen. Nog veel krachtigere systemen zouden snel kunnen volgen.
@@ -147,5 +161,5 @@ join:
   cta_label: Sluit u bij ons aan
   cta_href: /nl/join/
 machine_translated: true
-translated_from: 71352c21427f
+translated_from: 1c3a43361e50
 ---

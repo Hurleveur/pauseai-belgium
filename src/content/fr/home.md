@@ -7,6 +7,20 @@ hero:
   image: /images/hero-timeline-european-parliament-2026-09-21.jpg
   cta_label: Rejoignez PauseAI Belgium
   cta_href: /fr/join/
+news:
+  kicker: Le mouvement prend de l'ampleur
+  heading: Le 21 novembre, une manifestation a eu lieu à Londres pour réclamer une pause
+  body: Plus de 1 000 personnes ont défilé aux côtés de PauseAI UK dans le centre de Londres jusqu'à Downing Street. Le Guardian a sélectionné ce défilé pour illustrer sa rubrique « Photos du week-end ». Le prochain défilé à Londres aura lieu le 10 avril 2027, et nous souhaitons que Bruxelles suive le mouvement.
+  image: /images/london-march-2026-11-21-video.jpg
+  video: /videos/london-march-2026-11-21.mp4
+  captions: /videos/london-march-2026-11-21
+  alt: Vidéo de la manifestation à Londres, avec des centaines de pancartes orange de PauseAI, une fanfare et des discours devant Downing Street.
+  credit: 'Vidéo : PauseAI UK'
+  links:
+    - label: À découvrir dans The Guardian
+      href: https://www.theguardian.com/news/gallery/2026/nov/22/ai-protests-and-cold-swans-photos-of-the-weekend
+    - label: La marche d'avril à Londres
+      href: https://lu.ma/pauseai-april-27
 points:
   - title: Cela approche à grands pas
     body: Les grands laboratoires, les chercheurs et les prévisionnistes indépendants s'attendent à ce que l'IA soit, d'ici quelques années, aussi performante que les meilleurs humains dans la plupart des tâches. Des systèmes bien plus performants pourraient suivre rapidement.
@@ -147,5 +161,5 @@ join:
   cta_label: Rejoignez-nous
   cta_href: /fr/join/
 machine_translated: true
-translated_from: 71352c21427f
+translated_from: 1c3a43361e50
 ---
