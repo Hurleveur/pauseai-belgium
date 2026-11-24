@@ -1,6 +1,8 @@
 # Apache on OVH web hosting; replaces netlify.toml's redirect rules.
 # No file listings for folders without an index.html (OVH lists them by default).
 Options -Indexes
+# OVH sends caption files with no type, and Firefox ignores a caption track that is not text/vtt.
+AddType text/vtt .vtt
 RewriteEngine On
 
 # The bare domain: OVH passes the Host header as pauseai.be:443 on HTTPS, and Apache would put that port in redirects.
