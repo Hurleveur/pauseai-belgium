@@ -26,9 +26,12 @@ const textKeys = new Set([
 	'caption',
 	'quote',
 	'by',
-	'author'
+	'author',
+	'kicker',
+	'credit',
+	'label'
 ]);
-const hrefKeys = new Set(['cta_href', 'link_href']);
+const hrefKeys = new Set(['cta_href', 'link_href', 'href']);
 
 // \u0001 and \u0002 stand in for < and > until the text has been escaped for XML.
 const O = '\u0001';

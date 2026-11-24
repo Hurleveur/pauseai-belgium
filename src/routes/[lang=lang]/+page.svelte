@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { tick } from 'svelte';
-	import { t } from '#lib/i18n.js';
+	import { localeNames, locales, t } from '#lib/i18n.js';
 	import type { PageProps } from './$types';
 
 	let { data }: PageProps = $props();
@@ -114,6 +114,49 @@
 		</div>
 	{/each}
 </section>
+
+{#if home.news?.heading}
+	<section class="wrap news" aria-labelledby="news-title">
+		<figure>
+			{#if home.news.video}
+				<!-- preload="none": only the poster loads until a visitor presses play. -->
+				<!-- svelte-ignore a11y_media_has_caption: the caption tracks come from the #each below, which the check cannot see. -->
+				<video
+					src={home.news.video}
+					poster={home.news.image}
+					aria-label={home.news.alt}
+					controls
+					playsinline
+					preload="none"
+				>
+					<!-- One file per language, <captions>.<locale>.vtt; the page's own language is shown by default. -->
+					{#each home.news.captions ? locales : [] as l (l)}
+						<track
+							kind="captions"
+							srclang={l}
+							label={localeNames[l]}
+							src="{home.news.captions}.{l}.vtt"
+							default={l === lang}
+						/>
+					{/each}
+				</video>
+			{:else}
+				<img src={home.news.image} alt={home.news.alt} loading="lazy" />
+			{/if}
+			<figcaption>{home.news.credit}</figcaption>
+		</figure>
+		<div>
+			<p class="kicker">{home.news.kicker}</p>
+			<h2 id="news-title">{home.news.heading}</h2>
+			<p>{home.news.body}</p>
+			<p class="news-links">
+				{#each home.news.links ?? [] as link, i (link.href)}
+					<a class={['button', i > 0 && 'ghost']} href={link.href} rel="noopener">{link.label}</a>
+				{/each}
+			</p>
+		</div>
+	</section>
+{/if}
 
 {#if home.resources.length}
 	<section class="wrap resources" aria-labelledby="resources-title">
@@ -353,6 +396,50 @@
 		margin-top: 1.5rem;
 	}
 
+	/* Photo and text side by side, the photo first so the crowd is seen before the words. */
+	.news {
+		display: grid;
+		grid-template-columns: 3fr 2fr;
+		align-items: center;
+		gap: clamp(2rem, 4vw, 4rem);
+	}
+	.news figure {
+		margin: 0;
+	}
+	.news img,
+	.news video {
+		display: block;
+		width: 100%;
+		height: auto;
+		aspect-ratio: auto 16 / 9;
+		border-radius: var(--radius-photo);
+	}
+	.news figcaption {
+		padding: 0.5rem 0.2rem 0;
+		color: var(--muted);
+		font-size: 0.8rem;
+	}
+	.news h2 {
+		font-size: clamp(1.6rem, 2.6vw, 2.2rem);
+	}
+	.news p {
+		color: var(--muted);
+	}
+	.news .kicker {
+		margin: 0 0 0.5rem;
+		color: var(--link);
+		font-weight: 600;
+		font-size: 0.9rem;
+		text-transform: uppercase;
+		letter-spacing: 0.06em;
+	}
+	.news-links {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.8rem;
+		margin-top: 1.5rem;
+	}
+
 	.resource-row {
 		position: relative;
 	}
@@ -570,6 +657,9 @@
 		}
 		.row-arrow {
 			display: none;
+		}
+		.news {
+			grid-template-columns: 1fr;
 		}
 	}
 </style>

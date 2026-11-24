@@ -49,6 +49,38 @@ _FIRST PUBLISHED BY ME._
 	);
 });
 
+test('translates the home news block and keeps its files and outside links', async () => {
+	const src = `---
+news:
+  kicker: The movement is growing
+  credit: 'Video: PauseAI UK'
+  video: /videos/a.mp4
+  captions: /videos/a
+  links:
+    - label: The April march
+      href: https://lu.ma/x
+    - label: Join us
+      href: /en/join/
+---
+`;
+	const sent: string[] = [];
+	const { text } = await translateDoc(
+		src,
+		'fr',
+		async (t) => (sent.push(...t), t.map((s) => `FR ${s}`))
+	);
+	assert.deepEqual(sent.sort(), [
+		'Join us',
+		'The April march',
+		'The movement is growing',
+		'Video: PauseAI UK'
+	]);
+	assert.match(text, /video: \/videos\/a\.mp4\n/);
+	assert.match(text, /captions: \/videos\/a\n/);
+	assert.match(text, /href: https:\/\/lu\.ma\/x\n/);
+	assert.match(text, /href: \/fr\/join\/\n/);
+});
+
 test('every real content line survives the round trip unchanged', async () => {
 	const files = [
 		'src/content/en/home.md',

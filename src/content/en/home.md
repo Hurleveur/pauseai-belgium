@@ -7,6 +7,20 @@ hero:
   image: /images/hero-timeline-european-parliament-2026-09-21.jpg
   cta_label: Join PauseAI Belgium
   cta_href: /en/join/
+news:
+  kicker: The movement is growing
+  heading: London marched for a pause on 21 November
+  body: Over 1,000 people marched with PauseAI UK through central London to Downing Street. The Guardian picked the march for its photos of the weekend. The next London march is on 10 April 2027, and we want Brussels to follow.
+  image: /images/london-march-2026-11-21-video.jpg
+  video: /videos/london-march-2026-11-21.mp4
+  captions: /videos/london-march-2026-11-21
+  alt: Video of the London march, with hundreds of orange PauseAI placards, a brass band and speeches outside Downing Street.
+  credit: 'Video: PauseAI UK'
+  links:
+    - label: See it in The Guardian
+      href: https://www.theguardian.com/news/gallery/2026/nov/22/ai-protests-and-cold-swans-photos-of-the-weekend
+    - label: The April march in London
+      href: https://lu.ma/pauseai-april-27
 points:
   - title: It is coming fast
     body: The big labs, researchers and independent forecasters expect AI as capable as the best humans at most tasks within a few years. Far more capable systems could follow quickly.
