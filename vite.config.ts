@@ -4,6 +4,7 @@ import { sveltekit } from '@sveltejs/kit/vite';
 import { defineConfig } from 'vite';
 import { escapeAttributes } from './src/lib/escape-attributes.ts';
 import { headingIds } from './src/lib/heading-ids.ts';
+import { lazyImages } from './src/lib/lazy-images.ts';
 
 export default defineConfig({
 	plugins: [
@@ -15,7 +16,10 @@ export default defineConfig({
 			},
 			adapter: adapter(),
 			preprocess: [
-				mdsvex({ extensions: ['.svx', '.md'], rehypePlugins: [headingIds, escapeAttributes] })
+				mdsvex({
+					extensions: ['.svx', '.md'],
+					rehypePlugins: [headingIds, lazyImages, escapeAttributes]
+				})
 			],
 			extensions: ['.svelte', '.svx', '.md']
 		})
