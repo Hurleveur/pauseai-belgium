@@ -92,7 +92,9 @@
 				<p class="e-empty">{t(lang, 'events_empty')}</p>
 			{/if}
 			<p class="cals">
-				<a class="button" href={data.calendars.chapter} rel="noopener">{t(lang, 'cal_chapter')}</a>
+				<a class="button ghost" href={data.calendars.chapter} rel="noopener"
+					>{t(lang, 'cal_chapter')}</a
+				>
 				<a class="button ghost" href={data.calendars.global} rel="noopener"
 					>{t(lang, 'cal_global')}</a
 				>
@@ -207,12 +209,32 @@
 						<button
 							class="row-arrow previous"
 							aria-label={t(lang, 'previous')}
-							onclick={(e) => scrollRow(e, -1)}>‹</button
+							onclick={(e) => scrollRow(e, -1)}
+							><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"
+								><path
+									d="M14.5 6l-6 6 6 6"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="2.25"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								/></svg
+							></button
 						>
 						<button
 							class="row-arrow next"
 							aria-label={t(lang, 'next')}
-							onclick={(e) => scrollRow(e, 1)}>›</button
+							onclick={(e) => scrollRow(e, 1)}
+							><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"
+								><path
+									d="M9.5 6l6 6-6 6"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="2.25"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								/></svg
+							></button
 						>
 					{/if}
 				</div>
@@ -471,13 +493,19 @@
 		width: 2.5rem;
 		height: 2.5rem;
 		translate: 0 -50%;
-		border: 0;
+		display: grid;
+		place-items: center;
+		padding: 0;
+		border: 1px solid var(--line);
 		border-radius: 50%;
-		background: var(--orange);
-		color: var(--on-orange);
-		font-size: 1.4rem;
-		line-height: 1;
+		background: var(--bg-raised);
+		color: var(--text);
+		box-shadow: 0 4px 14px rgb(0 0 0 / 0.18);
 		cursor: pointer;
+	}
+	.row-arrow:hover {
+		background: var(--bg-hover);
+		border-color: var(--muted);
 	}
 	/* In the page gutter, clear of the card text. */
 	.row-arrow.previous {
@@ -520,7 +548,15 @@
 		width: 3rem;
 		height: 3rem;
 		border-radius: 50%;
+		/* Over the photo in both themes, so a fixed dark scrim; orange only once the card is pointed at. */
+		background: rgb(20 17 26 / 0.6);
+		backdrop-filter: blur(6px);
+		box-shadow: inset 0 0 0 1.5px rgb(255 255 255 / 0.35);
+		transition: background 150ms ease-out;
+	}
+	.resource:is(:hover, :focus-visible) .play {
 		background: var(--orange);
+		box-shadow: none;
 	}
 	.play::after {
 		content: '';
@@ -529,7 +565,11 @@
 		top: 0.9rem;
 		border-style: solid;
 		border-width: 0.6rem 0 0.6rem 0.95rem;
-		border-color: transparent transparent transparent var(--on-orange);
+		border-color: transparent transparent transparent #fff;
+		transition: border-color 150ms ease-out;
+	}
+	.resource:is(:hover, :focus-visible) .play::after {
+		border-left-color: var(--on-orange);
 	}
 	.meta {
 		color: var(--muted);
@@ -611,17 +651,14 @@
 
 	.join {
 		padding: clamp(2rem, 5vw, 4rem);
+		/* A tint, not a slab: its button stays the one orange thing on screen. */
+		border: 1px solid color-mix(in oklab, var(--orange) 35%, transparent);
 		border-radius: calc(var(--radius-photo) * 2);
-		background: var(--orange);
-		color: var(--on-orange);
+		background: color-mix(in oklab, var(--orange) 6%, var(--bg-raised));
 	}
 	.join p {
 		max-width: 50ch;
 		font-size: 1.15em;
-	}
-	.join .button {
-		background: var(--on-orange);
-		color: var(--orange);
 	}
 
 	/* The title block is as tall as three full-size lines in every language, and the lead keeps room for its longest translation, so the title starts and ends at the same height. The width, in em, gives each title its line count at any window size. */
