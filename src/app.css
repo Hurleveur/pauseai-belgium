@@ -22,7 +22,8 @@
 	--font-body: 'DM Sans Variable', system-ui, sans-serif;
 
 	--gutter: clamp(1rem, 4vw, 3rem);
-	--measure: 68ch;
+	/* About 70 characters of DM Sans text: its letters average well under the width of a 0, which `ch` measures. */
+	--measure: 48ch;
 	--radius-photo: 14px;
 
 	color-scheme: dark;
