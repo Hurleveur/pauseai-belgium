@@ -8,7 +8,6 @@ hero:
   cta_label: Rejoignez PauseAI Belgium
   cta_href: /fr/join/
 news:
-  kicker: Le mouvement prend de l'ampleur
   heading: Le 21 novembre, une manifestation a eu lieu à Londres pour réclamer une pause
   body: Plus de 1 000 personnes ont défilé aux côtés de PauseAI UK dans le centre de Londres jusqu'à Downing Street. Le Guardian a sélectionné ce défilé pour illustrer sa rubrique « Photos du week-end ». Le prochain défilé à Londres aura lieu le 10 avril 2027, et nous souhaitons que Bruxelles suive le mouvement.
   image: /images/london-march-2026-11-21-video.jpg

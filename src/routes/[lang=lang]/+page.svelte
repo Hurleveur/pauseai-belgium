@@ -44,6 +44,9 @@
 		if (cards) row?.scrollBy({ left: direction * (cards[1].offsetLeft - cards[0].offsetLeft) });
 	};
 
+	// Luma's location for an online call is a sign-up note in English; say where it happens instead.
+	const where = (location: string) =>
+		/^(online|https?:)|\bzoom\b/i.test(location) ? t(lang, 'event_online') : location;
 	const thumb = (id: string) => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
 	// Date-only starts (all-day events) have no time to show.
 	const when = (iso: string) =>
@@ -83,7 +86,7 @@
 							<a href={e.url || data.calendars.chapter} rel="noopener">
 								<time datetime={e.start}>{when(e.start)}</time>
 								<span class="e-title">{e.title}</span>
-								<span class="e-where">{e.location}</span>
+								<span class="e-where">{where(e.location)}</span>
 							</a>
 						</li>
 					{/each}
@@ -148,12 +151,11 @@
 			<figcaption>{home.news.credit}</figcaption>
 		</figure>
 		<div>
-			<p class="kicker">{home.news.kicker}</p>
 			<h2 id="news-title">{home.news.heading}</h2>
 			<p>{home.news.body}</p>
 			<p class="news-links">
 				{#each home.news.links ?? [] as link, i (link.href)}
-					<a class={['button', i > 0 && 'ghost']} href={link.href} rel="noopener">{link.label}</a>
+					<a class="button ghost" href={link.href} rel="noopener">{link.label}</a>
 				{/each}
 			</p>
 		</div>
@@ -311,9 +313,7 @@
 	}
 	.hero-events h2 {
 		margin: 0 0 0.8rem;
-		font-size: 1rem;
-		text-transform: uppercase;
-		letter-spacing: 0.06em;
+		font-size: 1.25rem;
 	}
 	/* Room for two cards; a third scrolls. */
 	.hero-events ul {
@@ -333,8 +333,8 @@
 		display: grid;
 		gap: 0.25rem;
 		padding: 1rem 1.2rem;
+		border: 1px solid var(--line);
 		border-radius: var(--radius-photo);
-		border-left: 4px solid var(--orange);
 		background: rgb(var(--bg-rgb) / 0.8);
 		backdrop-filter: blur(8px);
 		color: var(--text);
@@ -453,14 +453,6 @@
 	}
 	.news p {
 		color: var(--muted);
-	}
-	.news .kicker {
-		margin: 0 0 0.5rem;
-		color: var(--link);
-		font-weight: 600;
-		font-size: 0.9rem;
-		text-transform: uppercase;
-		letter-spacing: 0.06em;
 	}
 	.news-links {
 		display: flex;
@@ -657,6 +649,9 @@
 	}
 
 	.join {
+		/* Its edge lines up with the text of the sections above, not with the wider .wrap box. */
+		width: calc(100% - 2 * var(--gutter));
+		max-width: calc(1240px - 2 * var(--gutter));
 		padding: clamp(2rem, 5vw, 4rem);
 		/* A tint, not a slab: its button stays the one orange thing on screen. */
 		border: 1px solid color-mix(in oklab, var(--orange) 35%, transparent);

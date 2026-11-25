@@ -8,7 +8,6 @@ hero:
   cta_label: Join PauseAI Belgium
   cta_href: /en/join/
 news:
-  kicker: The movement is growing
   heading: London marched for a pause on 21 November
   body: Over 1,000 people marched with PauseAI UK through central London to Downing Street. The Guardian picked the march for its photos of the weekend. The next London march is on 10 April 2027, and we want Brussels to follow.
   image: /images/london-march-2026-11-21-video.jpg

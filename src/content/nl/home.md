@@ -8,7 +8,6 @@ hero:
   cta_label: Word lid van PauseAI België
   cta_href: /nl/join/
 news:
-  kicker: De beweging groeit
   heading: Op 21 november werd er in Londen gedemonstreerd voor een pauze
   body: Meer dan 1.000 mensen liepen samen met PauseAI UK door het centrum van Londen naar Downing Street. The Guardian koos de mars uit voor zijn fotoreportage van het weekend. De volgende mars in Londen vindt plaats op 10 april 2027, en wij willen dat Brussel dit voorbeeld volgt.
   image: /images/london-march-2026-11-21-video.jpg

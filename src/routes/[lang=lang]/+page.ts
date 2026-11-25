@@ -20,7 +20,6 @@ export type Home = {
 	description: string;
 	hero: { heading: string; lead: string; image: string; cta_label: string; cta_href: string };
 	news?: {
-		kicker: string;
 		heading: string;
 		body: string;
 		image: string;
