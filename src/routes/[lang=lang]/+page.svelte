@@ -699,4 +699,10 @@
 			grid-template-columns: 1fr;
 		}
 	}
+	/* Below this width the site header wraps to three rows (about 140px) and would touch the title. */
+	@media (max-width: 420px) {
+		.hero-inner {
+			padding-top: 11.5rem;
+		}
+	}
 </style>
