@@ -1,9 +1,15 @@
 ---
 title: Rejoignez-nous
 lead: L'IA vous inquiète ? Vous pouvez faire bouger les choses. Aucune expérience n'est requise, il suffit d'un peu de temps et d'attention.
+actions:
+  - label: Inscrivez-vous en tant que bénévole
+    href: https://pauseai.info/join
+  - label: Écrivez-nous par e-mail
+    href: mailto:alexandre@pauseai.info
+actions_note: 'Le formulaire se trouve sur pauseai.info : sélectionnez « Belgique » et nous vous contacterons. Chaque nouveau membre reçoit un appel afin de définir une première démarche.'
 description: Comment rejoindre PauseAI Belgium, un groupe de bénévoles présent à Bruxelles et dans toute la Belgique.
 machine_translated: true
-translated_from: 01c12e34bf9c
+translated_from: 2d6a93190463
 ---
 
 PauseAI Belgium est une section couvrant l’ensemble du pays, qui travaille en néerlandais, en français et en anglais. Nous sommes pacifiques et non violents. Nous ne sommes pas contre l’IA : nous utilisons nous-mêmes des outils d’IA. Nous souhaitons uniquement une pause concernant les systèmes les plus puissants et les moins bien compris.

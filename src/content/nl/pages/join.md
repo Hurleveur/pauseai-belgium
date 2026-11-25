@@ -1,9 +1,15 @@
 ---
 title: Sluit u bij ons aan
 lead: Maakt u zich zorgen over AI? U kunt een verschil maken. Ervaring is niet nodig, alleen wat tijd en betrokkenheid.
+actions:
+  - label: Meld u aan als vrijwilliger
+    href: https://pauseai.info/join
+  - label: Stuur ons een e-mail
+    href: mailto:alexandre@pauseai.info
+actions_note: 'Het formulier vindt u op pauseai.info: kies voor België en wij nemen contact met u op. Elk nieuw lid wordt gebeld om een eerste stap te bespreken.'
 description: Hoe kunt u lid worden van PauseAI Belgium, een vrijwilligersgroep in Brussel en in heel België?
 machine_translated: true
-translated_from: 01c12e34bf9c
+translated_from: 2d6a93190463
 ---
 
 PauseAI Belgium is één afdeling voor het hele land en werkt in het Nederlands, Frans en Engels. Wij zijn vreedzaam en geweldloos. Wij zijn niet tegen AI: wij maken zelf gebruik van AI-tools. Wij willen alleen een pauze voor de krachtigste en minst begrepen systemen.
