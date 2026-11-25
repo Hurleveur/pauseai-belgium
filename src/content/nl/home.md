@@ -3,7 +3,7 @@ title: PauseAI België
 description: PauseAI België is een groep van vrijwilligers die pleit voor een internationaal akkoord om de ontwikkeling van de krachtigste AI-systemen te pauzeren totdat dit op een veilige manier kan, en we deze modellen onder democratische controle kunnen houden.
 hero:
   heading: Wilt u mee beslissen over de toekomst?
-  lead: PauseAI België is een groep van vrijwilligers die pleit voor een internationaal akkoord om de ontwikkeling van de krachtigste AI-systemen te pauzeren totdat dit op een veilige manier kan, en we deze modellen onder democratische controle kunnen hou
+  lead: PauseAI België is een groep van vrijwilligers die pleit voor een internationaal akkoord om de ontwikkeling van de krachtigste AI-systemen te pauzeren totdat dit op een veilige manier kan, en we deze modellen onder democratische controle kunnen houden.
   image: /images/hero-timeline-european-parliament-2026-09-21.jpg
   cta_label: Word lid van PauseAI België
   cta_href: /nl/join/
