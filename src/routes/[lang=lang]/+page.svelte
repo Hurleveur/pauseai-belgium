@@ -285,6 +285,13 @@
 		--photo-width: max(100vw, 100vh * 16 / 9);
 		--photo-size: var(--photo-width) calc(var(--photo-width) * 9 / 16);
 		background:
+			/* Under the site header, so its links stay readable over the photo. */
+			linear-gradient(
+				180deg,
+				rgb(var(--bg-rgb) / 0.95) 0%,
+				rgb(var(--bg-rgb) / 0.8) 4rem,
+				transparent 10rem
+			),
 			linear-gradient(
 				90deg,
 				rgb(var(--bg-rgb) / 0.92) 0%,
