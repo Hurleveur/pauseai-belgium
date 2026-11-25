@@ -699,8 +699,8 @@
 			grid-template-columns: 1fr;
 		}
 	}
-	/* Below this width the site header wraps to three rows (about 140px) and would touch the title. */
-	@media (max-width: 420px) {
+	/* Below this width the site header, laid over the photo, can wrap to three rows (about 150px in French) and would touch the title. */
+	@media (max-width: 620px) {
 		.hero-inner {
 			padding-top: 11.5rem;
 		}

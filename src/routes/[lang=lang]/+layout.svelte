@@ -30,7 +30,7 @@
 
 <a class="skip visually-hidden" href="#main">{t(lang, 'skip')}</a>
 
-<header class="site-header">
+<header class="site-header" class:overlay={page.route.id === '/[lang=lang]'}>
 	<div class="wrap bar">
 		<a class="brand" href="/{lang}/">
 			<span class="mark"><Logo label="PauseAI" /></span>
@@ -38,6 +38,7 @@
 				>{lang === 'nl' ? 'België' : lang === 'fr' ? 'Belgique' : 'Belgium'}</span
 			>
 		</a>
+		<a class="join-top" href="/{lang}/join/">{t(lang, 'nav_join')}</a>
 		<nav aria-label="Main">
 			<ul>
 				{#each nav as item (item.href)}
@@ -47,7 +48,7 @@
 						>
 					</li>
 				{/each}
-				<li><a class="join" href="/{lang}/join/">{t(lang, 'nav_join')}</a></li>
+				<li class="join-item"><a class="join" href="/{lang}/join/">{t(lang, 'nav_join')}</a></li>
 			</ul>
 		</nav>
 		<div class="tools">
@@ -105,9 +106,13 @@
 	}
 
 	.site-header {
+		position: relative;
+		z-index: 5;
+	}
+	/* Only the home page has a photo to show through the header. */
+	.site-header.overlay {
 		position: absolute;
 		inset: 0 0 auto;
-		z-index: 5;
 	}
 	.bar {
 		display: flex;
@@ -159,6 +164,9 @@
 	nav .join {
 		color: var(--link);
 		font-weight: 700;
+	}
+	.join-top {
+		display: none;
 	}
 	.langs {
 		gap: 0.2rem;
@@ -217,6 +225,25 @@
 		nav ul {
 			gap: 1.1rem;
 			white-space: nowrap;
+		}
+		/* The menu scrolls sideways here and Join, its last item, would start off-screen: it moves up beside the logo. */
+		.join-item {
+			display: none;
+		}
+		.join-top {
+			display: inline-flex;
+			align-items: center;
+			min-height: 2.5rem;
+			padding: 0 1rem;
+			border-radius: 999px;
+			box-shadow: inset 0 0 0 2px color-mix(in oklab, var(--orange) 60%, transparent);
+			color: var(--link);
+			font-weight: 700;
+			text-decoration: none;
+			white-space: nowrap;
+		}
+		.join-top:hover {
+			box-shadow: inset 0 0 0 2px var(--orange);
 		}
 	}
 </style>

@@ -26,13 +26,7 @@
 
 <style>
 	.page {
-		padding-top: clamp(8rem, 14vw, 11rem);
-	}
-	/* Below this width the site header wraps to three rows (about 140px) and would cover the title. */
-	@media (max-width: 420px) {
-		.page {
-			padding-top: 10.5rem;
-		}
+		padding-top: clamp(1.5rem, 7vw, 6rem);
 	}
 	header {
 		margin-bottom: 2.5rem;
