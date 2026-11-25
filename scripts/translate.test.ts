@@ -52,7 +52,7 @@ _FIRST PUBLISHED BY ME._
 test('translates the home news block and keeps its files and outside links', async () => {
 	const src = `---
 news:
-  kicker: The movement is growing
+  heading: The movement is growing
   credit: 'Video: PauseAI UK'
   video: /videos/a.mp4
   captions: /videos/a
@@ -79,6 +79,27 @@ news:
 	assert.match(text, /captions: \/videos\/a\n/);
 	assert.match(text, /href: https:\/\/lu\.ma\/x\n/);
 	assert.match(text, /href: \/fr\/join\/\n/);
+});
+
+test('translates the buttons under a page introduction and keeps their links', async () => {
+	const src = `---
+actions:
+  - label: Sign up as a volunteer
+    href: https://pauseai.info/join
+  - label: Email us
+    href: mailto:alexandre@pauseai.info
+actions_note: We will contact you.
+---
+`;
+	const sent: string[] = [];
+	const { text } = await translateDoc(
+		src,
+		'nl',
+		async (t) => (sent.push(...t), t.map((s) => `NL ${s}`))
+	);
+	assert.deepEqual(sent.sort(), ['Email us', 'Sign up as a volunteer', 'We will contact you.']);
+	assert.match(text, /href: https:\/\/pauseai\.info\/join\n/);
+	assert.match(text, /href: mailto:alexandre@pauseai\.info\n/);
 });
 
 test('every real content line survives the round trip unchanged', async () => {

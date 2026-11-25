@@ -1,6 +1,12 @@
 ---
 title: Join us
 lead: Worried about AI? You can make a difference. No experience needed, just some time and care.
+actions:
+  - label: Sign up as a volunteer
+    href: https://pauseai.info/join
+  - label: Email us
+    href: mailto:alexandre@pauseai.info
+actions_note: 'The form is on pauseai.info: choose Belgium and we will get in touch. Every new member gets a call to find a first step.'
 description: How to join PauseAI Belgium, a volunteer group in Brussels and across Belgium.
 ---
 

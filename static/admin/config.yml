@@ -44,7 +44,6 @@ collections:
             required: false
             i18n: true
             fields:
-              - { name: kicker, label: Small line above the heading, widget: string, i18n: true }
               - { name: heading, label: Heading, widget: string, i18n: true }
               - { name: body, label: Text, widget: text, i18n: true }
               - { name: image, label: Photo (the video cover, when there is a video), widget: image, i18n: duplicate }
@@ -117,5 +116,14 @@ collections:
     fields:
       - { name: title, label: Title, widget: string, i18n: true }
       - { name: lead, label: Introduction, widget: text, required: false, i18n: true }
+      - name: actions
+        label: Buttons under the introduction (the first is orange)
+        widget: list
+        required: false
+        i18n: true
+        fields:
+          - { name: label, label: Button text, widget: string }
+          - { name: href, label: Button link, widget: string }
+      - { name: actions_note, label: Line under the buttons, widget: text, required: false, i18n: true }
       - { name: description, label: Search engine description, widget: text, required: false, i18n: true }
       - { name: body, label: Text, widget: markdown, i18n: true }
