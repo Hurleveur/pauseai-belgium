@@ -159,4 +159,6 @@ join:
   body: We are volunteers from all over Belgium, in Dutch, French and English. We demonstrate, hand out flyers, write to politicians and meet every week. No experience needed.
   cta_label: Join us
   cta_href: /en/join/
+  link_label: Write to your representatives
+  link_href: /en/representatives/
 ---

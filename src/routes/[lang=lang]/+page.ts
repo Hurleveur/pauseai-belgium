@@ -33,7 +33,14 @@ export type Home = {
 	resources: Resource[];
 	gallery: Photo[];
 	thoughts: { quote: string; author: string; link_label: string; link_href?: string };
-	join: { heading: string; body: string; cta_label: string; cta_href: string };
+	join: {
+		heading: string;
+		body: string;
+		cta_label: string;
+		cta_href: string;
+		link_label?: string;
+		link_href?: string;
+	};
 };
 
 export const load: PageLoad = ({ params, data }) => {

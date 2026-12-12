@@ -45,7 +45,7 @@ _Sandwich boards at the Climate March, Brussels, 11 October 2026. We handed out 
 
 Everything is coordinated in a weekly online call and a group chat. Two working groups carry most of the work:
 
-- **MEPs and politicians**: writing to Belgian MEPs and members of parliament, and building a relationship with them over time. [How you can help](/en/meps/).
+- **MEPs and politicians**: writing to Belgian MEPs and members of parliament, and building a relationship with them over time. [How you can help](/en/representatives/).
 - **Events**: demonstrations, stands, flyering, and a monthly in-person meetup we are starting on weekends.
 
 Each member does what fits their time and skills. Some come to one demonstration a year, others write emails every week, translate, take photos or keep our social media going.
