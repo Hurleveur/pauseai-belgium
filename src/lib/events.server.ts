@@ -12,7 +12,12 @@ const inBelgium =
 const feed = (id: string) =>
 	fetch(`https://api.lu.ma/ics/get?entity=calendar&id=${id}`).then((r) => {
 		if (!r.ok) throw new Error(`Luma ${id}: HTTP ${r.status}`);
-		return r.text();
+		return r.text().then((ics) => {
+			// A 200 without events left the live page empty once (2026-12-11) with nothing in the log.
+			if (!ics.includes('BEGIN:VEVENT'))
+				console.warn(`[events] Luma ${id}: no events in ${ics.length} bytes: ${ics.slice(0, 120)}`);
+			return ics;
+		});
 	});
 
 let cached: Promise<CalEvent[]> | undefined;
