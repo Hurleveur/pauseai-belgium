@@ -133,6 +133,8 @@
 		width: 100%;
 		aspect-ratio: 4 / 3;
 		object-fit: cover;
+		/* People stand in the upper part of a photo: a crop from the middle cuts off their heads. */
+		object-position: 50% 15%;
 	}
 	.next-text {
 		padding: clamp(1.2rem, 3vw, 2rem);
