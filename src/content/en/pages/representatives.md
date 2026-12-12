@@ -4,7 +4,7 @@ lead: Belgian politicians at every level, from your regional parliament to the E
 description: How to write to Belgian members of the European, federal and regional parliaments about the risks of advanced AI, with an example email.
 email:
   heading: An example email to start from
-  body: Choose who to write to from the lists below, then open this in your email app and make it your own. A personal email from a voter carries far more weight than a copied one, so rewrite at least the part in brackets.
+  body: Pick one or two members of parliament from the links under "Who to write to", then open this in your email app and make it your own. A personal email from a voter carries far more weight than a copied one, so rewrite at least the part in brackets.
   subject: Will you support a pause on superintelligent AI?
   paragraphs:
     - body: Dear [name of the representative],
