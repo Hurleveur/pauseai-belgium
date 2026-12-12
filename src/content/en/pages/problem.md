@@ -1,6 +1,13 @@
 ---
 title: The problem
 lead: An AI smarter than us could cause the extinction of humanity. The people building it say so themselves.
+aside:
+  image: /images/poster-2027.jpg
+  alt: A printed poster reading "2027. Do you want a say in what happens next?"
+  heading: So what can we do?
+  body: A temporary, international pause on the most powerful AI systems, agreed in a treaty and enforced together.
+  label: Read our proposal
+  href: /en/proposal/
 description: Why scientists and AI lab leaders warn that superhuman AI could escape our control, and why a race makes it worse.
 ---
 

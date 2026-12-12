@@ -1,6 +1,13 @@
 ---
 title: About us
 lead: A group of volunteers in Brussels and across Belgium who want humanity to stay in charge of its future.
+aside:
+  image: /images/demo-2026-09-21-flat-cap.jpg
+  alt: A man in a flat cap and PauseAI T-shirt speaks into a megaphone.
+  heading: Want to help?
+  body: No experience needed. Every new member gets a call to find a first step.
+  label: Join us
+  href: /en/join/
 description: Who PauseAI Belgium is, how we work and what we have done so far.
 ---
 

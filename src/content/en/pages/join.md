@@ -7,6 +7,13 @@ actions:
   - label: Email us
     href: mailto:alexandre@pauseai.info
 actions_note: 'The form is on pauseai.info: choose Belgium and we will get in touch. Every new member gets a call to find a first step.'
+aside:
+  image: /images/demo-2026-09-21-overview.jpg
+  alt: Volunteers in orange PauseAI T-shirts hold timeline posters on Place du Luxembourg while a TV camera films.
+  heading: Meet us first
+  body: Not sure yet? Come to one of our events and talk to the volunteers.
+  label: See upcoming events
+  href: https://luma.com/PauseAI.be
 description: How to join PauseAI Belgium, a volunteer group in Brussels and across Belgium.
 ---
 

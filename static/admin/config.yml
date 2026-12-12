@@ -141,5 +141,17 @@ collections:
             widget: list
             fields:
               - { name: body, label: Paragraph, widget: text }
+      - name: aside
+        label: Next step (a photo and a button beside the text on a wide screen; on a phone, the button only, after the text)
+        widget: object
+        required: false
+        i18n: true
+        fields:
+          - { name: image, label: Photo, widget: image, required: false, i18n: duplicate }
+          - { name: alt, label: Description for screen readers, widget: string, required: false }
+          - { name: heading, label: Heading, widget: string }
+          - { name: body, label: Line under the heading, widget: text }
+          - { name: label, label: Button text, widget: string }
+          - { name: href, label: Button link, widget: string }
       - { name: description, label: Search engine description, widget: text, required: false, i18n: true }
       - { name: body, label: Text, widget: markdown, i18n: true }

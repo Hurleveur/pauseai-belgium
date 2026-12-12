@@ -5,6 +5,7 @@
 	let { data }: PageProps = $props();
 	const Body = $derived(data.component);
 	const email = $derived(data.meta.email);
+	const aside = $derived(data.meta.aside);
 	const fallbackLang = $derived(data.fallback ? 'en' : undefined);
 	const emailText = $derived(
 		email?.paragraphs.map((p: { body: string }) => p.body).join('\n\n') ?? ''
@@ -28,7 +29,7 @@
 	{#if data.meta.description}<meta name="description" content={data.meta.description} />{/if}
 </svelte:head>
 
-<article class={['wrap page', email && 'with-email']}>
+<article class={['wrap page', (email || aside) && 'with-side']}>
 	{#if data.fallback}
 		<p class="notice" lang="en">{t(data.lang, 'untranslated')}</p>
 	{/if}
@@ -47,7 +48,7 @@
 	</header>
 	<!-- Between the introduction and the text on a phone; beside both on a wide screen. -->
 	{#if email}
-		<aside class="email" aria-labelledby="email-title">
+		<aside class="side email" aria-labelledby="email-title">
 			<!-- Its text is the English one on an untranslated page; its buttons are not. -->
 			<h2 id="email-title" lang={fallbackLang}>{email.heading}</h2>
 			<p class="email-note" lang={fallbackLang}>{email.body}</p>
@@ -71,6 +72,17 @@
 	<div class="prose" lang={fallbackLang}>
 		<Body />
 	</div>
+	<!-- The page's next step: at the end of the text on a phone, beside it on a wide screen. -->
+	{#if aside}
+		<aside class="side next" aria-labelledby="next-title" lang={fallbackLang}>
+			{#if aside.image}<img src={aside.image} alt={aside.alt ?? ''} loading="lazy" />{/if}
+			<div class="next-text">
+				<h2 id="next-title">{aside.heading}</h2>
+				<p>{aside.body}</p>
+				<a class="button" href={aside.href}>{aside.label}</a>
+			</div>
+		</aside>
+	{/if}
 </article>
 
 <style>
@@ -101,12 +113,37 @@
 		color: var(--muted);
 	}
 	/* Same tint as the home page's join box: the page's call to action. */
-	.email {
-		margin-bottom: 2.5rem;
+	.side {
 		padding: clamp(1.2rem, 3vw, 2rem);
 		border: 1px solid color-mix(in oklab, var(--orange) 35%, transparent);
 		border-radius: calc(var(--radius-photo) * 1.5);
 		background: color-mix(in oklab, var(--orange) 6%, var(--bg-raised));
+	}
+	.email {
+		margin-bottom: 2.5rem;
+	}
+	.next {
+		margin-top: 3rem;
+		overflow: hidden;
+		padding: 0;
+	}
+	/* The text already has its photos; this one only fills the side column. */
+	.next img {
+		display: none;
+		width: 100%;
+		aspect-ratio: 4 / 3;
+		object-fit: cover;
+	}
+	.next-text {
+		padding: clamp(1.2rem, 3vw, 2rem);
+	}
+	.next h2 {
+		margin: 0 0 0.5rem;
+		font-size: 1.4rem;
+	}
+	.next p {
+		margin: 0 0 1.2rem;
+		color: var(--muted);
 	}
 	.email h2 {
 		margin: 0 0 0.5rem;
@@ -151,7 +188,7 @@
 	}
 	/* The card fills the column beside the title and the text, and stays in view while reading. */
 	@media (min-width: 1100px) {
-		.with-email {
+		.with-side {
 			display: grid;
 			grid-template-columns: minmax(0, var(--measure)) minmax(20rem, 32rem);
 			/* The last row is flexible, so the card's height never stretches the header's row. */
@@ -160,15 +197,24 @@
 			column-gap: 4rem;
 			align-items: start;
 		}
-		.with-email > :not(.email) {
+		.with-side > :not(.side) {
 			grid-column: 1;
 		}
-		.with-email .email {
+		.with-side .side {
 			grid-column: 2;
 			grid-row: 1 / -1;
 			position: sticky;
 			top: 2rem;
-			margin-bottom: 0;
+			margin-block: 0;
+		}
+		.next img {
+			display: block;
+		}
+	}
+	/* A sticky card taller than the window would hide its own button. */
+	@media (min-width: 1100px) and (max-height: 720px) {
+		.with-side .side {
+			position: static;
 		}
 	}
 	.notice {
