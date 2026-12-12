@@ -20,6 +20,17 @@ const feed = (id: string) =>
 		});
 	});
 
+// One row per title, so a weekly call does not fill the list; its row links to the next occurrence.
+// Also drops an event listed on both calendars.
+export function pickUpcoming(events: CalEvent[], now: Date): CalEvent[] {
+	const seen = new Set<string>();
+	return events
+		.filter((e) => new Date(e.start) >= now)
+		.sort((a, b) => a.start.localeCompare(b.start))
+		.filter((e) => !seen.has(e.title) && seen.add(e.title))
+		.slice(0, 6);
+}
+
 let cached: Promise<CalEvent[]> | undefined;
 
 // Fetched once per build. Luma sends no CORS headers, so this cannot run in the browser;
@@ -31,12 +42,7 @@ export function upcomingEvents(now = new Date()): Promise<CalEvent[]> {
 				...parseIcs(chapter),
 				...parseIcs(global).filter((e) => inBelgium.test(`${e.location} ${e.title}`))
 			];
-			const seen = new Set<string>();
-			return all
-				.filter((e) => new Date(e.start) >= now)
-				.filter((e) => !seen.has(e.title + e.start) && seen.add(e.title + e.start))
-				.sort((a, b) => a.start.localeCompare(b.start))
-				.slice(0, 6);
+			return pickUpcoming(all, now);
 		})
 		.catch((err) => {
 			// A Luma outage must not block a deploy; the page then shows the calendar links only.
