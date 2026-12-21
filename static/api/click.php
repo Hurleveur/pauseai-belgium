@@ -1,0 +1,44 @@
+<?php
+// Counts clicks on "open in your email app" per month, kind of representative and language.
+// Stores nothing else: no IP address, no user agent, no cookie, no identifier, and never reads them.
+declare(strict_types=1);
+
+// The counts sit in data/, which has its own .htaccess denying all web access: the host's folder above
+// the web root cannot be derived safely, and a folder that is not writable there would lose every count.
+const COUNTS = __DIR__ . '/data/counts.json';
+
+if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
+	header('Allow: POST');
+	http_response_code(405);
+	exit;
+}
+
+$type = $_POST['type'] ?? '';
+$lang = $_POST['lang'] ?? '';
+if (!is_string($type) || !is_string($lang) || !in_array($type, ['mep', 'federal', 'regional'], true) || !in_array($lang, ['en', 'fr', 'nl'], true)) {
+	http_response_code(400);
+	exit;
+}
+
+$file = fopen(COUNTS, 'c+');
+if ($file === false || !flock($file, LOCK_EX)) {
+	http_response_code(500);
+	exit;
+}
+$counts = json_decode(stream_get_contents($file) ?: '{}', true);
+if (!is_array($counts)) {
+	// An unreadable file is left alone rather than overwritten with a fresh count.
+	flock($file, LOCK_UN);
+	http_response_code(500);
+	exit;
+}
+$month = gmdate('Y-m');
+$counts[$month][$type][$lang] = ($counts[$month][$type][$lang] ?? 0) + 1;
+ftruncate($file, 0);
+rewind($file);
+fwrite($file, json_encode($counts, JSON_PRETTY_PRINT));
+fflush($file);
+flock($file, LOCK_UN);
+fclose($file);
+
+http_response_code(204);
