@@ -27,11 +27,11 @@
 	}
 	onMount(reroll);
 
-	// A count of clicks per kind of representative and language, nothing else: no cookie, no identifier, no address.
+	// A count of opens and copies per kind of representative and language, nothing else: no cookie, no identifier, no address.
 	// sendBeacon never delays the mailto link; a missing or failing endpoint is ignored.
-	function countClick() {
+	function countClick(action: 'open' | 'copy') {
 		try {
-			const body = new URLSearchParams({ type: current, lang: data.lang });
+			const body = new URLSearchParams({ action, type: current, lang: data.lang });
 			if (!navigator.sendBeacon('/api/click.php', body))
 				fetch('/api/click.php', { method: 'POST', body, keepalive: true }).catch(() => {});
 		} catch {
@@ -41,6 +41,7 @@
 	let textBox = $state<HTMLElement>();
 
 	async function copyEmail() {
+		countClick('copy');
 		try {
 			await navigator.clipboard.writeText(emailText);
 			copied = true;
@@ -100,7 +101,7 @@
 					{#each mail.paragraphs as p, i (i)}<p>{p}</p>{/each}
 				</div>
 				<p class="email-actions">
-					<a class="button" href={mailto(mail)} onclick={countClick}>{t(data.lang, 'email_open')}</a
+					<a class="button" href={mailto(mail)} onclick={() => countClick('open')}>{t(data.lang, 'email_open')}</a
 					>
 					<button type="button" class="button ghost" onclick={copyEmail} aria-live="polite"
 						>{t(data.lang, copied ? 'email_copied' : 'email_copy')}</button

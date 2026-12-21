@@ -1,5 +1,5 @@
 <?php
-// Counts clicks on "open in your email app" per month, kind of representative and language.
+// Counts opens ("open in your email app") and copies of the example email per month, kind of representative and language.
 // Stores nothing else: no IP address, no user agent, no cookie, no identifier, and never reads them.
 declare(strict_types=1);
 
@@ -13,9 +13,10 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
 	exit;
 }
 
+$action = $_POST['action'] ?? '';
 $type = $_POST['type'] ?? '';
 $lang = $_POST['lang'] ?? '';
-if (!is_string($type) || !is_string($lang) || !in_array($type, ['mep', 'federal', 'regional'], true) || !in_array($lang, ['en', 'fr', 'nl'], true)) {
+if (!is_string($action) || !in_array($action, ['open', 'copy'], true) || !is_string($type) || !is_string($lang) || !in_array($type, ['mep', 'federal', 'regional'], true) || !in_array($lang, ['en', 'fr', 'nl'], true)) {
 	http_response_code(400);
 	exit;
 }
@@ -33,7 +34,7 @@ if (!is_array($counts)) {
 	exit;
 }
 $month = gmdate('Y-m');
-$counts[$month][$type][$lang] = ($counts[$month][$type][$lang] ?? 0) + 1;
+$counts[$month][$action][$type][$lang] = ($counts[$month][$action][$type][$lang] ?? 0) + 1;
 ftruncate($file, 0);
 rewind($file);
 fwrite($file, json_encode($counts, JSON_PRETTY_PRINT));
