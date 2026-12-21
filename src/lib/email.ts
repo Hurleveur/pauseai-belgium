@@ -24,4 +24,4 @@ export function draft(email: EmailData, audienceId: string, random: () => number
 
 // RFC 6068 asks for CRLF line breaks in a mailto body.
 export const mailto = ({ subject, paragraphs }: Draft) =>
-	`mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(paragraphs.join('\r\n\r\n'))}`;
+	`mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(paragraphs.join('\n\n').replace(/\n/g, '\r\n'))}`;

@@ -23,32 +23,27 @@ if (!is_string($action) || !in_array($action, ['open', 'copy'], true) || !is_str
 	exit;
 }
 
-$file = fopen(COUNTS, 'c+');
-if ($file === false || !flock($file, LOCK_EX)) {
+// A separate lock file: the counts file itself is replaced by rename below, so a lock on it would not hold.
+$lock = fopen(__DIR__ . '/data/counts.lock', 'c');
+if ($lock === false || !flock($lock, LOCK_EX)) {
 	http_response_code(500);
 	exit;
 }
-$counts = json_decode(stream_get_contents($file) ?: '{}', true);
+$saved = is_file(COUNTS) ? file_get_contents(COUNTS) : '{}';
+$counts = $saved === false ? null : json_decode($saved ?: '{}', true);
 if (!is_array($counts)) {
 	// An unreadable file is left alone rather than overwritten with a fresh count.
-	flock($file, LOCK_UN);
 	http_response_code(500);
 	exit;
 }
 $month = gmdate('Y-m');
 $counts[$month][$action][$type][$lang] = ($counts[$month][$action][$type][$lang] ?? 0) + 1;
 $json = json_encode($counts, JSON_PRETTY_PRINT);
-// Truncating before a failed encode would wipe every past count.
-if ($json === false) {
-	flock($file, LOCK_UN);
+// Written whole to a temporary file, then renamed over the counts: a full disk or a failed write leaves the past counts intact.
+$tmp = COUNTS . '.tmp';
+if ($json === false || file_put_contents($tmp, $json) !== strlen($json) || !rename($tmp, COUNTS)) {
 	http_response_code(500);
 	exit;
 }
-ftruncate($file, 0);
-rewind($file);
-fwrite($file, $json);
-fflush($file);
-flock($file, LOCK_UN);
-fclose($file);
 
 http_response_code(204);

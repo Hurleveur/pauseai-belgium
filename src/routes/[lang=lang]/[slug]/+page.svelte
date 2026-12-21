@@ -98,14 +98,7 @@
 			{#if mail}
 				<!-- A scrolling box must take focus so a keyboard can scroll it (WCAG 2.1.1). -->
 				<!-- svelte-ignore a11y_no_noninteractive_tabindex -->
-				<div
-					class="email-text"
-					bind:this={textBox}
-					tabindex="0"
-					role="region"
-					aria-labelledby="email-title"
-					lang={fallbackLang}
-				>
+				<div class="email-text" bind:this={textBox} tabindex="0" lang={fallbackLang}>
 					<p class="email-subject" aria-live="polite">
 						{t(data.lang, 'email_subject')}: {mail.subject}
 					</p>
