@@ -30,7 +30,7 @@ if ($lock === false || !flock($lock, LOCK_EX)) {
 	exit;
 }
 $saved = is_file(COUNTS) ? file_get_contents(COUNTS) : '{}';
-$counts = $saved === false ? null : json_decode($saved ?: '{}', true);
+$counts = is_string($saved) ? json_decode($saved, true) : null;
 if (!is_array($counts)) {
 	// An unreadable file is left alone rather than overwritten with a fresh count.
 	http_response_code(500);
