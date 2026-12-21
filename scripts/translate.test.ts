@@ -102,6 +102,43 @@ actions_note: We will contact you.
 	assert.match(text, /href: mailto:alexandre@pauseai\.info\n/);
 });
 
+test('translates the email variants and keeps slot keys, audience ids and placeholders', async () => {
+	const src = `---
+email:
+  heading: An example email
+  slots:
+    - key: greeting
+      variants:
+        - body: 'Dear [name of the representative],'
+    - key: ask
+  audiences:
+    - id: mep
+      label: European Parliament
+      subjects:
+        - body: Will you help?
+      slots:
+        - key: ask
+          variants:
+            - body: Please sign.
+---
+`;
+	const sent: string[] = [];
+	const { text } = await translateDoc(
+		src,
+		'nl',
+		async (t) => (sent.push(...t), t.map((s) => `NL ${s}`))
+	);
+	assert.deepEqual(sent.sort(), [
+		'An example email',
+		'Dear [name of the representative],',
+		'European Parliament',
+		'Please sign.',
+		'Will you help?'
+	]);
+	assert.match(text, /- key: greeting\n/);
+	assert.match(text, /- id: mep\n/);
+});
+
 test('every real content line survives the round trip unchanged', async () => {
 	const files = [
 		'src/content/en/home.md',

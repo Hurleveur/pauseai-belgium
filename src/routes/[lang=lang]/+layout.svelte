@@ -10,7 +10,7 @@
 	const nav = $derived([
 		{ href: `/${lang}/problem/`, label: t(lang, 'nav_problem') },
 		{ href: `/${lang}/proposal/`, label: t(lang, 'nav_proposal') },
-		{ href: `/${lang}/meps/`, label: t(lang, 'nav_meps') },
+		{ href: `/${lang}/representatives/`, label: t(lang, 'nav_representatives') },
 		{ href: `/${lang}/about/`, label: t(lang, 'nav_about') }
 	]);
 

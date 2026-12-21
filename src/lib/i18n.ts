@@ -14,7 +14,7 @@ const ui = {
 		nav_about: 'About us',
 		nav_problem: 'The problem',
 		nav_proposal: 'Our proposal',
-		nav_meps: 'Your MEPs',
+		nav_representatives: 'Politicians',
 		nav_join: 'Join us',
 		skip: 'Skip to content',
 		theme: 'Switch between light and dark mode',
@@ -31,13 +31,21 @@ const ui = {
 		event_online: 'Online',
 		events_empty: 'No event is scheduled yet. Follow our calendar to hear about the next one.',
 		cal_chapter: 'Belgian events',
-		cal_global: 'Global events'
+		cal_global: 'Global events',
+		events_submit: 'Organising an AI event in Belgium?',
+		events_submit_link: 'Submit it to our calendar',
+		email_subject: 'Subject',
+		email_open: 'Open in your email app',
+		email_copy: 'Copy the text',
+		email_copied: 'Copied',
+		email_reroll: 'Show another version',
+		email_audience: 'Who are you writing to?'
 	},
 	nl: {
 		nav_about: 'Over ons',
 		nav_problem: 'Het probleem',
 		nav_proposal: 'Ons voorstel',
-		nav_meps: 'Europarlement',
+		nav_representatives: 'Politici',
 		nav_join: 'Doe mee',
 		skip: 'Naar de inhoud',
 		theme: 'Wissel tussen licht en donker thema',
@@ -55,13 +63,21 @@ const ui = {
 		events_empty:
 			'Er staat nog niets gepland. Volg onze kalender om de volgende activiteit niet te missen.',
 		cal_chapter: 'In België',
-		cal_global: 'Wereldwijd'
+		cal_global: 'Wereldwijd',
+		events_submit: 'Organiseert u een AI-evenement in België?',
+		events_submit_link: 'Zet het op onze kalender',
+		email_subject: 'Onderwerp',
+		email_open: 'Open in uw e-mailprogramma',
+		email_copy: 'Kopieer de tekst',
+		email_copied: 'Gekopieerd',
+		email_reroll: 'Toon een andere versie',
+		email_audience: 'Aan wie schrijft u?'
 	},
 	fr: {
 		nav_about: 'À propos',
 		nav_problem: 'Le problème',
 		nav_proposal: 'Notre proposition',
-		nav_meps: 'Eurodéputés',
+		nav_representatives: 'Vos élus',
 		nav_join: 'Nous rejoindre',
 		skip: 'Aller au contenu',
 		theme: 'Basculer entre mode clair et mode sombre',
@@ -78,7 +94,15 @@ const ui = {
 		events_empty:
 			'Aucun événement n’est encore prévu. Suivez notre calendrier pour être prévenu du prochain.',
 		cal_chapter: 'En Belgique',
-		cal_global: 'Dans le monde'
+		cal_global: 'Dans le monde',
+		events_submit: 'Vous organisez un événement sur l’IA en Belgique ?',
+		events_submit_link: 'Proposez-le dans notre calendrier',
+		email_subject: 'Objet',
+		email_open: 'Ouvrir dans votre messagerie',
+		email_copy: 'Copier le texte',
+		email_copied: 'Copié',
+		email_reroll: 'Afficher une autre version',
+		email_audience: 'À qui écrivez-vous ?'
 	}
 } satisfies Record<Locale, Record<string, string>>;
 

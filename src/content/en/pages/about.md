@@ -1,6 +1,13 @@
 ---
 title: About us
 lead: A group of volunteers in Brussels and across Belgium who want humanity to stay in charge of its future.
+aside:
+  image: /images/demo-2026-09-21-flat-cap.jpg
+  alt: A man in a flat cap and PauseAI T-shirt speaks into a megaphone.
+  heading: Want to help?
+  body: No experience needed. Every new member gets a call to find a first step.
+  label: Join us
+  href: /en/join/
 description: Who PauseAI Belgium is, how we work and what we have done so far.
 ---
 
@@ -45,7 +52,7 @@ _Sandwich boards at the Climate March, Brussels, 11 October 2026. We handed out 
 
 Everything is coordinated in a weekly online call and a group chat. Two working groups carry most of the work:
 
-- **MEPs and politicians**: writing to Belgian MEPs and members of parliament, and building a relationship with them over time. [How you can help](/en/meps/).
+- **MEPs and politicians**: writing to Belgian MEPs and members of parliament, and building a relationship with them over time. [How you can help](/en/representatives/).
 - **Events**: demonstrations, stands, flyering, and a monthly in-person meetup we are starting on weekends.
 
 Each member does what fits their time and skills. Some come to one demonstration a year, others write emails every week, translate, take photos or keep our social media going.

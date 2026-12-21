@@ -30,11 +30,11 @@ _Met de megafoon op de Place du Luxembourg._
 2. **Kom naar een evenement.** Onze evenementen in België staan vermeld op [de kalender van PauseAI Belgium](https://luma.com/PauseAI.be); protesten en online-evenementen van alle afdelingen staan vermeld op [de wereldwijde kalender van PauseAI](https://lu.ma/PauseAI).
 3. **Volg ons** op [Instagram](https://www.instagram.com/pauseaibelgium/).
 
-De snelste manier om lid te worden is door een e-mail te sturen naar [alexandre@pauseai.info](mailto:alexandre@pauseai.info). Vertel ons iets over uzelf en wat u graag zou willen doen: wij begeleiden elk nieuw lid tijdens een telefoongesprek en helpen u bij het zetten van de eerste stap. Bent u geïnteresseerd in politiek? Bekijk dan [hoe u kunt helpen bij ons werk met Europarlementariërs](/nl/meps/). Meer [over ons](/nl/about/).
+De snelste manier om lid te worden is door een e-mail te sturen naar [alexandre@pauseai.info](mailto:alexandre@pauseai.info). Vertel ons iets over uzelf en wat u graag zou willen doen: wij begeleiden elk nieuw lid tijdens een telefoongesprek en helpen u bij het zetten van de eerste stap. Bent u geïnteresseerd in politiek? Bekijk dan [hoe u kunt helpen bij ons werk met Europarlementariërs](/nl/representatives/). Meer [over ons](/nl/about/).
 
 ## Op eigen initiatief, vandaag nog
 
 - Onderteken de [verklaring over superintelligentie](https://superintelligence-statement.org/).
 - Praat erover met vrienden en familie. Veel mensen weten nog steeds niet wat er gaande is.
-- Schrijf naar uw volksvertegenwoordigers. Uw leden van het Europees Parlement stemmen over de EU-regels inzake AI: [zo gaat dat](/nl/meps/).
+- Schrijf naar uw volksvertegenwoordigers. Uw leden van het Europees Parlement stemmen over de EU-regels inzake AI: [zo gaat dat](/nl/representatives/).
 - [Doneer aan PauseAI](https://pauseai.info/donate).

@@ -162,6 +162,10 @@ img {
 	margin-top: 2em;
 	font-size: clamp(1.6rem, 2.6vw, 2.2rem);
 }
+/* A page that opens on a heading keeps the gap under the introduction the same as one that opens on text. */
+.prose > h2:first-child {
+	margin-top: 0;
+}
 .prose blockquote {
 	margin: 1.5em 0;
 	padding-left: 1.2em;

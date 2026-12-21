@@ -30,11 +30,11 @@ _Prendre le mégaphone sur la place du Luxembourg._
 2. **Venez participer à un événement.** Nos événements en Belgique figurent sur [le calendrier de PauseAI Belgium](https://luma.com/PauseAI.be) ; les manifestations et les événements en ligne organisés par toutes les sections sont répertoriés sur [le calendrier mondial de PauseAI](https://lu.ma/PauseAI).
 3. **Suivez-nous** sur [Instagram](https://www.instagram.com/pauseaibelgium/).
 
-Le moyen le plus rapide de nous rejoindre est d'écrire à [alexandre@pauseai.info](mailto:alexandre@pauseai.info). Parlez-nous un peu de vous et de ce que vous aimeriez faire : nous accueillons chaque nouveau membre lors d'un entretien téléphonique et vous aidons à faire vos premiers pas. La politique vous intéresse ? Découvrez [comment contribuer à notre travail auprès des députés européens](/fr/meps/). En savoir plus [sur nous](/fr/about/).
+Le moyen le plus rapide de nous rejoindre est d'écrire à [alexandre@pauseai.info](mailto:alexandre@pauseai.info). Parlez-nous un peu de vous et de ce que vous aimeriez faire : nous accueillons chaque nouveau membre lors d'un entretien téléphonique et vous aidons à faire vos premiers pas. La politique vous intéresse ? Découvrez [comment contribuer à notre travail auprès des députés européens](/fr/representatives/). En savoir plus [sur nous](/fr/about/).
 
 ## Par vous-même, dès aujourd’hui
 
 - Signez la [déclaration sur la superintelligence](https://superintelligence-statement.org/).
 - Parlez-en à vos amis et à votre famille. Beaucoup de gens ignorent encore ce qui se passe.
-- Écrivez à vos élus. Vos députés européens votent sur la réglementation européenne en matière d'IA : [voici comment procéder](/fr/meps/).
+- Écrivez à vos élus. Vos députés européens votent sur la réglementation européenne en matière d'IA : [voici comment procéder](/fr/representatives/).
 - [Faites un don à PauseAI](https://pauseai.info/donate).

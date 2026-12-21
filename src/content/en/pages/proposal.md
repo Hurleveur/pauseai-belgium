@@ -1,6 +1,13 @@
 ---
 title: Our proposal
 lead: A temporary, international pause on training the most powerful general AI systems, until we know how to build them safely and keep them under democratic control.
+aside:
+  image: /images/demo-2026-09-21-afp-interview.jpg
+  alt: A volunteer in a PauseAI T-shirt is interviewed by an AFP camera crew.
+  heading: Put it on their desk
+  body: Belgian politicians rarely hear from voters about AI. A short personal email is the simplest way to start.
+  label: Write to your representatives
+  href: /en/representatives/
 description: What PauseAI Belgium asks for, based on the PauseAI proposal.
 ---
 

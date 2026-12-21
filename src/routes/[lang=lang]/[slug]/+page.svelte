@@ -1,9 +1,55 @@
 <script lang="ts">
+	import { onMount } from 'svelte';
 	import { t } from '#lib/i18n.js';
+	import { draft, mailto, type EmailData } from '#lib/email.js';
 	import type { PageProps } from './$types';
 
 	let { data }: PageProps = $props();
 	const Body = $derived(data.component);
+	const email = $derived<(EmailData & { heading: string; body: string }) | undefined>(
+		data.meta.email
+	);
+	const aside = $derived(data.meta.aside);
+	const fallbackLang = $derived(data.fallback ? 'en' : undefined);
+	let copied = $state(false);
+	let audience = $state('');
+	const current = $derived(email ? audience || email.audiences[0].id : '');
+	// Zero rolls: the first variants, which the prerendered HTML and a visit without JavaScript show.
+	let rolls = $state(0);
+	const mail = $derived.by(() => {
+		const random = rolls ? Math.random : undefined;
+		return email ? draft(email, current, random) : undefined;
+	});
+	const emailText = $derived(mail?.paragraphs.join('\n\n') ?? '');
+	function reroll() {
+		rolls++;
+		copied = false;
+	}
+	onMount(reroll);
+
+	// A count of opens and copies per kind of representative and language, nothing else: no cookie, no identifier, no address.
+	// sendBeacon never delays the mailto link; a missing or failing endpoint is ignored.
+	function countClick(action: 'open' | 'copy') {
+		try {
+			const body = new URLSearchParams({ action, type: current, lang: data.lang });
+			if (!navigator.sendBeacon('/api/click.php', body))
+				fetch('/api/click.php', { method: 'POST', body, keepalive: true }).catch(() => {});
+		} catch {
+			// Counting is optional.
+		}
+	}
+	let textBox = $state<HTMLElement>();
+
+	async function copyEmail() {
+		try {
+			await navigator.clipboard.writeText(emailText);
+			copied = true;
+			countClick('copy');
+		} catch {
+			// No clipboard access (old browser, permission refused): select the text for a manual copy.
+			getSelection()?.selectAllChildren(textBox!);
+		}
+	}
 </script>
 
 <svelte:head>
@@ -11,7 +57,7 @@
 	{#if data.meta.description}<meta name="description" content={data.meta.description} />{/if}
 </svelte:head>
 
-<article class="wrap page">
+<article class={['wrap page', (email || aside) && 'with-side']}>
 	{#if data.fallback}
 		<p class="notice" lang="en">{t(data.lang, 'untranslated')}</p>
 	{/if}
@@ -28,9 +74,64 @@
 			{#if data.meta.actions_note}<p class="actions-note">{data.meta.actions_note}</p>{/if}
 		{/if}
 	</header>
-	<div class="prose" lang={data.fallback ? 'en' : undefined}>
+	<!-- Between the introduction and the text on a phone; beside both on a wide screen. -->
+	{#if email}
+		<aside class="side email" aria-labelledby="email-title">
+			<!-- Its text is the English one on an untranslated page; its buttons are not. -->
+			<h2 id="email-title" lang={fallbackLang}>{email.heading}</h2>
+			<p class="email-note" lang={fallbackLang}>{email.body}</p>
+			<fieldset class="audience">
+				<legend>{t(data.lang, 'email_audience')}</legend>
+				{#each email.audiences as a (a.id)}
+					<label>
+						<input
+							type="radio"
+							name="audience"
+							value={a.id}
+							checked={a.id === current}
+							onchange={() => ((audience = a.id), (copied = false))}
+						/>
+						<span lang={fallbackLang}>{a.label}</span>
+					</label>
+				{/each}
+			</fieldset>
+			{#if mail}
+				<!-- A scrolling box must take focus so a keyboard can scroll it (WCAG 2.1.1). -->
+				<!-- svelte-ignore a11y_no_noninteractive_tabindex -->
+				<div class="email-text" bind:this={textBox} tabindex="0" lang={fallbackLang}>
+					<p class="email-subject" aria-live="polite">
+						{t(data.lang, 'email_subject')}: {mail.subject}
+					</p>
+					{#each mail.paragraphs as p, i (i)}<p>{p}</p>{/each}
+				</div>
+				<p class="email-actions">
+					<a class="button" href={mailto(mail)} onclick={() => countClick('open')}
+						>{t(data.lang, 'email_open')}</a
+					>
+					<button type="button" class="button ghost" onclick={copyEmail} aria-live="polite"
+						>{t(data.lang, copied ? 'email_copied' : 'email_copy')}</button
+					>
+					<button type="button" class="button ghost" onclick={reroll}
+						>{t(data.lang, 'email_reroll')}</button
+					>
+				</p>
+			{/if}
+		</aside>
+	{/if}
+	<div class="prose" lang={fallbackLang}>
 		<Body />
 	</div>
+	<!-- The page's next step: at the end of the text on a phone, beside it on a wide screen. -->
+	{#if aside}
+		<aside class="side next" aria-labelledby="next-title" lang={fallbackLang}>
+			{#if aside.image}<img src={aside.image} alt={aside.alt ?? ''} loading="lazy" />{/if}
+			<div class="next-text">
+				<h2 id="next-title">{aside.heading}</h2>
+				<p>{aside.body}</p>
+				<a class="button" href={aside.href}>{aside.label}</a>
+			</div>
+		</aside>
+	{/if}
 </article>
 
 <style>
@@ -59,6 +160,156 @@
 		margin-top: 1.2rem;
 		max-width: 46ch;
 		color: var(--muted);
+	}
+	/* Same tint as the home page's join box: the page's call to action. */
+	.side {
+		padding: clamp(1.2rem, 3vw, 2rem);
+		border: 1px solid color-mix(in oklab, var(--orange) 35%, transparent);
+		border-radius: calc(var(--radius-photo) * 1.5);
+		background: color-mix(in oklab, var(--orange) 6%, var(--bg-raised));
+	}
+	.email {
+		margin-bottom: 2.5rem;
+	}
+	.next {
+		margin-top: 3rem;
+		overflow: hidden;
+		padding: 0;
+	}
+	/* The text already has its photos; this one only fills the side column. */
+	.next img {
+		display: none;
+		width: 100%;
+		aspect-ratio: 4 / 3;
+		object-fit: cover;
+		/* People stand in the upper part of a photo: a crop from the middle cuts off their heads. */
+		object-position: 50% 15%;
+	}
+	.next-text {
+		padding: clamp(1.2rem, 3vw, 2rem);
+	}
+	.next h2 {
+		margin: 0 0 0.5rem;
+		font-size: 1.4rem;
+	}
+	.next p {
+		margin: 0 0 1.2rem;
+		color: var(--muted);
+	}
+	.email h2 {
+		margin: 0 0 0.5rem;
+		font-size: 1.4rem;
+	}
+	.email-note {
+		margin: 0 0 1.2rem;
+		color: var(--muted);
+		font-size: 0.95rem;
+	}
+	.audience {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		margin: 0 0 1rem;
+		padding: 0;
+		border: 0;
+	}
+	.audience legend {
+		margin-bottom: 0.5rem;
+		padding: 0;
+		font-weight: 700;
+		font-size: 0.95rem;
+	}
+	.audience label {
+		position: relative;
+		padding: 0.45em 1em;
+		border-radius: 999px;
+		box-shadow: inset 0 0 0 2px var(--line);
+		font-size: 0.95rem;
+		cursor: pointer;
+	}
+	.audience label:hover {
+		box-shadow: inset 0 0 0 2px var(--text);
+	}
+	.audience label:has(input:checked) {
+		background: var(--orange);
+		color: var(--on-orange);
+		font-weight: 700;
+		box-shadow: none;
+	}
+	/* The radio itself is hidden but stays focusable; the pill shows the focus ring. */
+	.audience input {
+		position: absolute;
+		opacity: 0;
+		inset: 0;
+		margin: 0;
+		cursor: pointer;
+	}
+	.audience label:has(input:focus-visible) {
+		outline: 3px solid var(--text);
+		outline-offset: 2px;
+	}
+	.email-text {
+		max-height: 22rem;
+		overflow-y: auto;
+		padding: 1rem 1.2rem;
+		border: 1px solid var(--line);
+		border-radius: var(--radius-photo);
+		background: var(--bg);
+		font-size: 0.95rem;
+	}
+	.email-text p {
+		margin: 0 0 0.8em;
+		white-space: pre-line;
+	}
+	.email-subject {
+		font-weight: 700;
+	}
+	.email-actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.8rem;
+		margin: 1.2rem 0 0;
+	}
+	.email-actions .button {
+		padding: 0.7em 1.2em;
+		font-size: 0.95rem;
+	}
+	button.button {
+		border: 0;
+		font: inherit;
+		font-weight: 700;
+		cursor: pointer;
+	}
+	/* The card fills the column beside the title and the text, and stays in view while reading. */
+	@media (min-width: 1100px) {
+		.with-side {
+			display: grid;
+			grid-template-columns: minmax(0, var(--measure)) minmax(20rem, 32rem);
+			/* The last row is flexible, so the card's height never stretches the header's row. */
+			grid-template-rows: repeat(3, auto) 1fr;
+			justify-content: space-between;
+			column-gap: 4rem;
+			align-items: start;
+		}
+		.with-side > :not(.side) {
+			grid-column: 1;
+		}
+		.with-side .side {
+			grid-column: 2;
+			grid-row: 1 / -1;
+			position: sticky;
+			top: 2rem;
+			margin-block: 0;
+		}
+		.next img {
+			display: block;
+		}
+	}
+	/* A sticky card taller than the window would hide its own button. */
+	@media (min-width: 1100px) and (max-height: 720px) {
+		.with-side .side {
+			position: static;
+		}
 	}
 	.notice {
 		display: inline-block;

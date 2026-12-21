@@ -102,6 +102,11 @@
 					>{t(lang, 'cal_global')}</a
 				>
 			</p>
+			<!-- Luma's calendar page has a Submit Event button; we approve each one there. -->
+			<p class="e-submit">
+				{t(lang, 'events_submit')}
+				<a href={data.calendars.chapter} rel="noopener">{t(lang, 'events_submit_link')}</a>
+			</p>
 		</aside>
 	</div>
 </section>
@@ -274,7 +279,12 @@
 <section class="wrap join">
 	<h2>{home.join.heading}</h2>
 	<p>{home.join.body}</p>
-	<a class="button" href={home.join.cta_href}>{home.join.cta_label}</a>
+	<p class="join-actions">
+		<a class="button" href={home.join.cta_href}>{home.join.cta_label}</a>
+		{#if home.join.link_href}
+			<a class="button ghost" href={home.join.link_href}>{home.join.link_label}</a>
+		{/if}
+	</p>
 </section>
 
 <style>
@@ -357,6 +367,11 @@
 		padding: 0.8em 1em;
 		line-height: 1.25;
 		text-align: center;
+	}
+	.hero-events .e-submit {
+		margin: 0.9rem 0 0;
+		color: var(--muted);
+		font-size: 0.9rem;
 	}
 	.hero-events time {
 		color: var(--link);
@@ -661,6 +676,13 @@
 	.join p {
 		max-width: 50ch;
 		font-size: 1.15em;
+	}
+	.join .join-actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.8rem;
+		max-width: none;
+		margin-bottom: 0;
 	}
 
 	/* The title block is as tall as three full-size lines in every language, and the lead keeps room for its longest translation, so the title starts and ends at the same height. The width, in em, gives each title its line count at any window size. */

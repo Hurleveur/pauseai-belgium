@@ -107,6 +107,8 @@ collections:
               - { name: body, label: Text, widget: text, i18n: true }
               - { name: cta_label, label: Button text, widget: string, i18n: true }
               - { name: cta_href, label: Button link, widget: string, i18n: true }
+              - { name: link_label, label: Second button text, widget: string, required: false, i18n: true }
+              - { name: link_href, label: Second button link, widget: string, required: false, i18n: true }
 
   - name: pages
     label: Pages
@@ -125,5 +127,57 @@ collections:
           - { name: label, label: Button text, widget: string }
           - { name: href, label: Button link, widget: string }
       - { name: actions_note, label: Line under the buttons, widget: text, required: false, i18n: true }
+      - name: email
+        label: Example email (shown beside the text, assembled at random from the wordings below)
+        widget: object
+        required: false
+        i18n: true
+        fields:
+          - { name: heading, label: Heading, widget: string }
+          - { name: body, label: Line under the heading, widget: text }
+          - name: slots
+            label: Email parts, in the order they appear (give each 3 to 5 wordings; a part with no wordings here takes them from each kind of representative)
+            widget: list
+            fields:
+              - { name: key, label: Part (greeting, intro, concern, benefit, role, personal, ask, reply, signoff), widget: string, i18n: duplicate }
+              - name: variants
+                label: Wordings (one is picked at random)
+                widget: list
+                required: false
+                fields:
+                  - { name: body, label: Paragraph, widget: text }
+          - name: audiences
+            label: Kinds of representative (the visitor picks one)
+            widget: list
+            fields:
+              - { name: id, label: Identifier (mep, federal or regional; the click counter uses it), widget: string, i18n: duplicate }
+              - { name: label, label: Name shown on the button, widget: string }
+              - name: subjects
+                label: Email subjects (one is picked at random)
+                widget: list
+                fields:
+                  - { name: body, label: Subject, widget: string }
+              - name: slots
+                label: Parts specific to this kind of representative
+                widget: list
+                fields:
+                  - { name: key, label: Part (same name as in the list above), widget: string, i18n: duplicate }
+                  - name: variants
+                    label: Wordings (one is picked at random)
+                    widget: list
+                    fields:
+                      - { name: body, label: Paragraph, widget: text }
+      - name: aside
+        label: Next step (a photo and a button beside the text on a wide screen; on a phone, the button only, after the text)
+        widget: object
+        required: false
+        i18n: true
+        fields:
+          - { name: image, label: Photo, widget: image, required: false, i18n: duplicate }
+          - { name: alt, label: Description for screen readers, widget: string, required: false }
+          - { name: heading, label: Heading, widget: string }
+          - { name: body, label: Line under the heading, widget: text }
+          - { name: label, label: Button text, widget: string }
+          - { name: href, label: Button link, widget: string }
       - { name: description, label: Search engine description, widget: text, required: false, i18n: true }
       - { name: body, label: Text, widget: markdown, i18n: true }
