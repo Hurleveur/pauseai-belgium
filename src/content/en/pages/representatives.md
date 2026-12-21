@@ -9,8 +9,8 @@ email:
     - key: greeting
       variants:
         - body: 'Dear [name of the representative],'
-        - body: 'Good day [name of the representative],'
-        - body: 'Dear [name of the representative], I hope this message finds you well.'
+        - body: 'Hello [name of the representative],'
+        - body: 'Dear Mr or Ms [name of the representative],'
     - key: intro
       variants:
         - body: 'My name is [your name] and I live in [your town]. I am writing to you as a voter, because I am worried about where artificial intelligence is heading.'
