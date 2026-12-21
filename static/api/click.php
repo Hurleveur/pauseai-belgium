@@ -2,6 +2,8 @@
 // Counts opens ("open in your email app") and copies of the example email per month, kind of representative and language.
 // Stores nothing else: no IP address, no user agent, no cookie, no identifier, and never reads them.
 declare(strict_types=1);
+// A warning printed before the status line would turn a 500 into a 200 and show the server path.
+ini_set('display_errors', '0');
 
 // The counts sit in data/, which has its own .htaccess denying all web access: the host's folder above
 // the web root cannot be derived safely, and a folder that is not writable there would lose every count.
@@ -35,9 +37,16 @@ if (!is_array($counts)) {
 }
 $month = gmdate('Y-m');
 $counts[$month][$action][$type][$lang] = ($counts[$month][$action][$type][$lang] ?? 0) + 1;
+$json = json_encode($counts, JSON_PRETTY_PRINT);
+// Truncating before a failed encode would wipe every past count.
+if ($json === false) {
+	flock($file, LOCK_UN);
+	http_response_code(500);
+	exit;
+}
 ftruncate($file, 0);
 rewind($file);
-fwrite($file, json_encode($counts, JSON_PRETTY_PRINT));
+fwrite($file, $json);
 fflush($file);
 flock($file, LOCK_UN);
 fclose($file);

@@ -29,8 +29,7 @@ const textKeys = new Set([
 	'author',
 	'credit',
 	'label',
-	'actions_note',
-	'subject'
+	'actions_note'
 ]);
 const hrefKeys = new Set(['cta_href', 'link_href', 'href']);
 

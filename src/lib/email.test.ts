@@ -52,7 +52,7 @@ test('an unknown audience falls back to the first one; a slot nobody fills is an
 
 test('builds a mailto URL with the subject and the paragraphs encoded', () => {
 	const url = mailto({ subject: 'Hi & bye', paragraphs: ['One', 'Two [x]'] });
-	assert.equal(url, 'mailto:?subject=Hi%20%26%20bye&body=One%0A%0ATwo%20%5Bx%5D');
+	assert.equal(url, 'mailto:?subject=Hi%20%26%20bye&body=One%0D%0A%0D%0ATwo%20%5Bx%5D');
 });
 
 test('every variant of the real page keeps its placeholders, and every audience can be drafted', async () => {

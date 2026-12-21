@@ -41,10 +41,10 @@
 	let textBox = $state<HTMLElement>();
 
 	async function copyEmail() {
-		countClick('copy');
 		try {
 			await navigator.clipboard.writeText(emailText);
 			copied = true;
+			countClick('copy');
 		} catch {
 			// No clipboard access (old browser, permission refused): select the text for a manual copy.
 			getSelection()?.selectAllChildren(textBox!);
@@ -96,12 +96,24 @@
 				{/each}
 			</fieldset>
 			{#if mail}
-				<div class="email-text" bind:this={textBox} tabindex="-1" lang={fallbackLang}>
-					<p class="email-subject">{t(data.lang, 'email_subject')}: {mail.subject}</p>
+				<!-- A scrolling box must take focus so a keyboard can scroll it (WCAG 2.1.1). -->
+				<!-- svelte-ignore a11y_no_noninteractive_tabindex -->
+				<div
+					class="email-text"
+					bind:this={textBox}
+					tabindex="0"
+					role="region"
+					aria-labelledby="email-title"
+					lang={fallbackLang}
+				>
+					<p class="email-subject" aria-live="polite">
+						{t(data.lang, 'email_subject')}: {mail.subject}
+					</p>
 					{#each mail.paragraphs as p, i (i)}<p>{p}</p>{/each}
 				</div>
 				<p class="email-actions">
-					<a class="button" href={mailto(mail)} onclick={() => countClick('open')}>{t(data.lang, 'email_open')}</a
+					<a class="button" href={mailto(mail)} onclick={() => countClick('open')}
+						>{t(data.lang, 'email_open')}</a
 					>
 					<button type="button" class="button ghost" onclick={copyEmail} aria-live="polite"
 						>{t(data.lang, copied ? 'email_copied' : 'email_copy')}</button
