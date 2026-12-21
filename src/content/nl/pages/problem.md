@@ -1,9 +1,16 @@
 ---
 title: Het probleem
 lead: Een AI die slimmer is dan wij zou het uitsterven van de mensheid kunnen veroorzaken. Dat zeggen de mensen die deze AI ontwikkelen zelf.
+aside:
+  image: /images/poster-2027.jpg
+  alt: 'Een gedrukte poster met de tekst: „2027. Wilt u inspraak hebben in wat er daarna gebeurt?“'
+  heading: Wat kunnen wij dan doen?
+  body: Een tijdelijke, internationale pauze voor de krachtigste AI-systemen, vastgelegd in een verdrag en gezamenlijk gehandhaafd.
+  label: Lees ons voorstel
+  href: /nl/proposal/
 description: Waarom wetenschappers en leiders van AI-laboratoria waarschuwen dat bovenmenselijke AI aan onze controle zou kunnen ontsnappen, en waarom een wedloop de situatie nog verergert.
 machine_translated: true
-translated_from: bd090c15daf0
+translated_from: 0201310650de
 ---
 
 ## Het komt met rasse schreden aan {#coming-fast}

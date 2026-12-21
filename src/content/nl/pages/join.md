@@ -7,9 +7,16 @@ actions:
   - label: Stuur ons een e-mail
     href: mailto:alexandre@pauseai.info
 actions_note: 'Het formulier vindt u op pauseai.info: kies voor België en wij nemen contact met u op. Elk nieuw lid wordt gebeld om een eerste stap te bespreken.'
+aside:
+  image: /images/demo-2026-09-21-overview.jpg
+  alt: Vrijwilligers in oranje PauseAI-T-shirts houden tijdlijnposters vast op de Place du Luxembourg terwijl een tv-camera dit filmt.
+  heading: Maak eerst kennis met ons
+  body: Twijfelt u nog? Kom dan naar een van onze evenementen en ga in gesprek met de vrijwilligers.
+  label: Bekijk de komende evenementen
+  href: https://luma.com/PauseAI.be
 description: Hoe kunt u lid worden van PauseAI Belgium, een vrijwilligersgroep in Brussel en in heel België?
 machine_translated: true
-translated_from: 2d6a93190463
+translated_from: 65eefeaa6945
 ---
 
 PauseAI Belgium is één afdeling voor het hele land en werkt in het Nederlands, Frans en Engels. Wij zijn vreedzaam en geweldloos. Wij zijn niet tegen AI: wij maken zelf gebruik van AI-tools. Wij willen alleen een pauze voor de krachtigste en minst begrepen systemen.
@@ -27,14 +34,14 @@ _Met de megafoon op de Place du Luxembourg._
 ## Aan de slag
 
 1. **Meld u aan** via het [PauseAI-vrijwilligersformulier](https://pauseai.info/join) en kies voor België. Wij nemen dan contact met u op.
-2. **Kom naar een evenement.** Onze evenementen in België staan vermeld op [de kalender van PauseAI Belgium](https://luma.com/PauseAI.be); protesten en online-evenementen van alle afdelingen staan vermeld op [de wereldwijde kalender van PauseAI](https://lu.ma/PauseAI).
+2. **Kom naar een evenement.** Onze evenementen in België staan vermeld op [de kalender van PauseAI Belgium](https://luma.com/PauseAI.be); protesten en online-evenementen van alle afdelingen staan op [de wereldwijde kalender van PauseAI](https://lu.ma/PauseAI). Organiseert u zelf een AI-evenement in België? Meld het aan bij [onze kalender](https://luma.com/PauseAI.be) en wij zullen het toevoegen.
 3. **Volg ons** op [Instagram](https://www.instagram.com/pauseaibelgium/).
 
-De snelste manier om lid te worden is door een e-mail te sturen naar [alexandre@pauseai.info](mailto:alexandre@pauseai.info). Vertel ons iets over uzelf en wat u graag zou willen doen: wij begeleiden elk nieuw lid tijdens een telefoongesprek en helpen u bij het zetten van de eerste stap. Bent u geïnteresseerd in politiek? Bekijk dan [hoe u kunt helpen bij ons werk met Europarlementariërs](/nl/representatives/). Meer [over ons](/nl/about/).
+De snelste manier om lid te worden is door een e-mail te sturen naar [alexandre@pauseai.info](mailto:alexandre@pauseai.info). Vertel ons iets over uzelf en wat u graag zou willen doen: wij begeleiden elk nieuw lid tijdens een telefoongesprek en helpen u bij het zetten van de eerste stap. Bent u geïnteresseerd in politiek? Lees dan [hoe u uw volksvertegenwoordigers kunt aanschrijven](/nl/representatives/). Meer [over ons](/nl/about/).
 
 ## Op eigen initiatief, vandaag nog
 
 - Onderteken de [verklaring over superintelligentie](https://superintelligence-statement.org/).
 - Praat erover met vrienden en familie. Veel mensen weten nog steeds niet wat er gaande is.
-- Schrijf naar uw volksvertegenwoordigers. Uw leden van het Europees Parlement stemmen over de EU-regels inzake AI: [zo gaat dat](/nl/representatives/).
+- Schrijf naar uw volksvertegenwoordigers in het Europees, federaal of regionaal parlement: [hier leest u hoe u dat kunt doen, met een voorbeeld van een e-mail](/nl/representatives/).
 - [Doneer aan PauseAI](https://pauseai.info/donate).

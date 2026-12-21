@@ -1,9 +1,16 @@
 ---
 title: À propos de nous
 lead: Un groupe de bénévoles à Bruxelles et dans toute la Belgique qui souhaitent que l'humanité garde le contrôle de son avenir.
+aside:
+  image: /images/demo-2026-09-21-flat-cap.jpg
+  alt: Un homme portant une casquette plate et un t-shirt PauseAI s'exprime dans un mégaphone.
+  heading: Vous souhaitez nous aider ?
+  body: Aucune expérience requise. Chaque nouveau membre reçoit un appel pour l'aider à faire ses premiers pas.
+  label: Rejoignez-nous
+  href: /fr/join/
 description: Qui est PauseAI Belgium, comment nous fonctionnons et ce que nous avons accompli jusqu’à présent.
 machine_translated: true
-translated_from: 72795c963826
+translated_from: 912a7a787ee8
 ---
 
 PauseAI Belgium est la section belge de [PauseAI](https://pauseai.info/about), un mouvement citoyen international qui demande une pause dans le développement des systèmes d’IA les plus puissants jusqu’à ce que l’on sache comment les rendre sûrs. Certains d’entre nous travaillent dans le domaine de l’IA, de la cybersécurité ou de la politique européenne ; beaucoup d’entre nous n’y travaillent pas. Personne n’est rémunéré.

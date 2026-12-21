@@ -1,9 +1,16 @@
 ---
 title: Le problème
 lead: Une IA plus intelligente que nous pourrait entraîner l'extinction de l'humanité. Ce sont les personnes qui la développent qui le disent elles-mêmes.
+aside:
+  image: /images/poster-2027.jpg
+  alt: 'Une affiche imprimée sur laquelle on peut lire : « 2027. Souhaitez-vous avoir votre mot à dire sur ce qui va se passer ensuite ? »'
+  heading: Que pouvons-nous donc faire ?
+  body: Une pause internationale temporaire concernant les systèmes d'IA les plus puissants, convenue dans le cadre d'un traité et mise en œuvre conjointement.
+  label: Lisez notre proposition
+  href: /fr/proposal/
 description: Pourquoi les scientifiques et les responsables de laboratoires d'IA avertissent-ils que l'IA surhumaine pourrait échapper à notre contrôle, et pourquoi une course à l'IA ne fait qu'aggraver la situation ?
 machine_translated: true
-translated_from: bd090c15daf0
+translated_from: 0201310650de
 ---
 
 ## Cela approche à grands pas {#coming-fast}

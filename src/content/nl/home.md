@@ -159,6 +159,8 @@ join:
   body: Wij zijn vrijwilligers uit heel België en communiceren in het Nederlands, Frans en Engels. Wij organiseren demonstraties, delen flyers uit, schrijven brieven aan politici en komen wekelijks bijeen. Ervaring is niet vereist.
   cta_label: Sluit u bij ons aan
   cta_href: /nl/join/
+  link_label: Schrijf naar uw volksvertegenwoordigers
+  link_href: /nl/representatives/
 machine_translated: true
-translated_from: 9c3940d00ebb
+translated_from: 4253004235c6
 ---

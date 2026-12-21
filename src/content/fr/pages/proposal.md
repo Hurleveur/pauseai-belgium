@@ -1,9 +1,16 @@
 ---
 title: Notre proposition
 lead: Une pause internationale temporaire dans l'entraînement des systèmes d'IA générale les plus puissants, jusqu'à ce que nous sachions comment les construire en toute sécurité et les maintenir sous contrôle démocratique.
+aside:
+  image: /images/demo-2026-09-21-afp-interview.jpg
+  alt: Un bénévole portant un t-shirt PauseAI est interviewé par une équipe de tournage de l'AFP.
+  heading: Déposez-le sur leur bureau
+  body: Les responsables politiques belges reçoivent rarement des messages de leurs électeurs au sujet de l'IA. Un bref e-mail personnel est le moyen le plus simple de commencer.
+  label: Écrivez à vos élus
+  href: /fr/representatives/
 description: Ce que demande PauseAI Belgium, sur la base de la proposition de PauseAI.
 machine_translated: true
-translated_from: 6ba8b6be93f6
+translated_from: 08f0e53c0216
 ---
 
 Aucun pays ni aucune entreprise ne s'arrêtera de son propre chef tant que les autres continueront à se livrer à une course effrénée. C'est pourquoi cette pause doit être **internationale**, convenue dans le cadre d'un traité et appliquée conjointement.

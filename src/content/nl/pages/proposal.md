@@ -1,9 +1,16 @@
 ---
 title: Ons voorstel
 lead: Een tijdelijke, internationale pauze in het trainen van de krachtigste algemene AI-systemen, totdat wij weten hoe wij deze op veilige wijze kunnen bouwen en onder democratische controle kunnen houden.
+aside:
+  image: /images/demo-2026-09-21-afp-interview.jpg
+  alt: Een vrijwilliger in een PauseAI-T-shirt wordt geïnterviewd door een cameraploeg van AFP.
+  heading: Leg het op hun bureau
+  body: Belgische politici krijgen zelden reacties van kiezers over AI. Een kort persoonlijk e-mailbericht is de eenvoudigste manier om hiermee te beginnen.
+  label: Schrijf naar uw volksvertegenwoordigers
+  href: /nl/representatives/
 description: Wat PauseAI België vraagt, op basis van het voorstel van PauseAI.
 machine_translated: true
-translated_from: 6ba8b6be93f6
+translated_from: 08f0e53c0216
 ---
 
 Geen enkel land of bedrijf zal uit eigen beweging stoppen zolang anderen de race voortzetten. Daarom moet de pauze **internationaal** zijn, in een verdrag worden vastgelegd en gezamenlijk worden gehandhaafd.

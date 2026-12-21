@@ -159,6 +159,8 @@ join:
   body: Nous sommes des bénévoles venus de toute la Belgique, et nous communiquons en néerlandais, en français et en anglais. Nous organisons des manifestations, distribuons des tracts, écrivons aux responsables politiques et nous réunissons chaque semaine. Aucune expérience n'est requise.
   cta_label: Rejoignez-nous
   cta_href: /fr/join/
+  link_label: Écrivez à vos élus
+  link_href: /fr/representatives/
 machine_translated: true
-translated_from: 9c3940d00ebb
+translated_from: 4253004235c6
 ---
