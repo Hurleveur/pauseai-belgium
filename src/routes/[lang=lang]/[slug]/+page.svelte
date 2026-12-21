@@ -1,16 +1,43 @@
 <script lang="ts">
+	import { onMount } from 'svelte';
 	import { t } from '#lib/i18n.js';
+	import { draft, mailto, type EmailData } from '#lib/email.js';
 	import type { PageProps } from './$types';
 
 	let { data }: PageProps = $props();
 	const Body = $derived(data.component);
-	const email = $derived(data.meta.email);
+	const email = $derived<(EmailData & { heading: string; body: string }) | undefined>(
+		data.meta.email
+	);
 	const aside = $derived(data.meta.aside);
 	const fallbackLang = $derived(data.fallback ? 'en' : undefined);
-	const emailText = $derived(
-		email?.paragraphs.map((p: { body: string }) => p.body).join('\n\n') ?? ''
-	);
 	let copied = $state(false);
+	let audience = $state('');
+	const current = $derived(email ? audience || email.audiences[0].id : '');
+	// Zero rolls: the first variants, which the prerendered HTML and a visit without JavaScript show.
+	let rolls = $state(0);
+	const mail = $derived.by(() => {
+		const random = rolls ? Math.random : undefined;
+		return email ? draft(email, current, random) : undefined;
+	});
+	const emailText = $derived(mail?.paragraphs.join('\n\n') ?? '');
+	function reroll() {
+		rolls++;
+		copied = false;
+	}
+	onMount(reroll);
+
+	// A count of clicks per kind of representative and language, nothing else: no cookie, no identifier, no address.
+	// sendBeacon never delays the mailto link; a missing or failing endpoint is ignored.
+	function countClick() {
+		try {
+			const body = new URLSearchParams({ type: current, lang: data.lang });
+			if (!navigator.sendBeacon('/api/click.php', body))
+				fetch('/api/click.php', { method: 'POST', body, keepalive: true }).catch(() => {});
+		} catch {
+			// Counting is optional.
+		}
+	}
 	let textBox = $state<HTMLElement>();
 
 	async function copyEmail() {
@@ -52,21 +79,37 @@
 			<!-- Its text is the English one on an untranslated page; its buttons are not. -->
 			<h2 id="email-title" lang={fallbackLang}>{email.heading}</h2>
 			<p class="email-note" lang={fallbackLang}>{email.body}</p>
-			<div class="email-text" bind:this={textBox} tabindex="-1" lang={fallbackLang}>
-				<p class="email-subject">{t(data.lang, 'email_subject')}: {email.subject}</p>
-				{#each email.paragraphs as p, i (i)}<p>{p.body}</p>{/each}
-			</div>
-			<p class="email-actions">
-				<a
-					class="button"
-					href="mailto:?subject={encodeURIComponent(email.subject)}&body={encodeURIComponent(
-						emailText
-					)}">{t(data.lang, 'email_open')}</a
-				>
-				<button type="button" class="button ghost" onclick={copyEmail} aria-live="polite"
-					>{t(data.lang, copied ? 'email_copied' : 'email_copy')}</button
-				>
-			</p>
+			<fieldset class="audience">
+				<legend>{t(data.lang, 'email_audience')}</legend>
+				{#each email.audiences as a (a.id)}
+					<label>
+						<input
+							type="radio"
+							name="audience"
+							value={a.id}
+							checked={a.id === current}
+							onchange={() => ((audience = a.id), (copied = false))}
+						/>
+						<span lang={fallbackLang}>{a.label}</span>
+					</label>
+				{/each}
+			</fieldset>
+			{#if mail}
+				<div class="email-text" bind:this={textBox} tabindex="-1" lang={fallbackLang}>
+					<p class="email-subject">{t(data.lang, 'email_subject')}: {mail.subject}</p>
+					{#each mail.paragraphs as p, i (i)}<p>{p}</p>{/each}
+				</div>
+				<p class="email-actions">
+					<a class="button" href={mailto(mail)} onclick={countClick}>{t(data.lang, 'email_open')}</a
+					>
+					<button type="button" class="button ghost" onclick={copyEmail} aria-live="polite"
+						>{t(data.lang, copied ? 'email_copied' : 'email_copy')}</button
+					>
+					<button type="button" class="button ghost" onclick={reroll}
+						>{t(data.lang, 'email_reroll')}</button
+					>
+				</p>
+			{/if}
 		</aside>
 	{/if}
 	<div class="prose" lang={fallbackLang}>
@@ -155,6 +198,49 @@
 		margin: 0 0 1.2rem;
 		color: var(--muted);
 		font-size: 0.95rem;
+	}
+	.audience {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		margin: 0 0 1rem;
+		padding: 0;
+		border: 0;
+	}
+	.audience legend {
+		margin-bottom: 0.5rem;
+		padding: 0;
+		font-weight: 700;
+		font-size: 0.95rem;
+	}
+	.audience label {
+		position: relative;
+		padding: 0.45em 1em;
+		border-radius: 999px;
+		box-shadow: inset 0 0 0 2px var(--line);
+		font-size: 0.95rem;
+		cursor: pointer;
+	}
+	.audience label:hover {
+		box-shadow: inset 0 0 0 2px var(--text);
+	}
+	.audience label:has(input:checked) {
+		background: var(--orange);
+		color: var(--on-orange);
+		font-weight: 700;
+		box-shadow: none;
+	}
+	/* The radio itself is hidden but stays focusable; the pill shows the focus ring. */
+	.audience input {
+		position: absolute;
+		opacity: 0;
+		inset: 0;
+		margin: 0;
+		cursor: pointer;
+	}
+	.audience label:has(input:focus-visible) {
+		outline: 3px solid var(--text);
+		outline-offset: 2px;
 	}
 	.email-text {
 		max-height: 22rem;

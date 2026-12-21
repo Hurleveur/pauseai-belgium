@@ -37,7 +37,9 @@ const ui = {
 		email_subject: 'Subject',
 		email_open: 'Open in your email app',
 		email_copy: 'Copy the text',
-		email_copied: 'Copied'
+		email_copied: 'Copied',
+		email_reroll: 'Show another version',
+		email_audience: 'Who are you writing to?'
 	},
 	nl: {
 		nav_about: 'Over ons',
@@ -67,7 +69,9 @@ const ui = {
 		email_subject: 'Onderwerp',
 		email_open: 'Open in uw e-mailprogramma',
 		email_copy: 'Kopieer de tekst',
-		email_copied: 'Gekopieerd'
+		email_copied: 'Gekopieerd',
+		email_reroll: 'Toon een andere versie',
+		email_audience: 'Aan wie schrijft u?'
 	},
 	fr: {
 		nav_about: 'À propos',
@@ -96,7 +100,9 @@ const ui = {
 		email_subject: 'Objet',
 		email_open: 'Ouvrir dans votre messagerie',
 		email_copy: 'Copier le texte',
-		email_copied: 'Copié'
+		email_copied: 'Copié',
+		email_reroll: 'Afficher une autre version',
+		email_audience: 'À qui écrivez-vous ?'
 	}
 } satisfies Record<Locale, Record<string, string>>;
 
