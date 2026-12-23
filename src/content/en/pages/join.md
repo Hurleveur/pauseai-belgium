@@ -15,6 +15,10 @@ aside:
   label: See upcoming events
   href: https://luma.com/PauseAI.be
 description: How to join PauseAI Belgium, a volunteer group in Brussels and across Belgium.
+band:
+  image: /images/demo-2026-09-21-speaker.jpg
+  alt: 'A woman in a denim jacket speaks into a megaphone under a clear blue sky.'
+  caption: 'Speeches on Place du Luxembourg, 21 September 2026.'
 ---
 
 PauseAI Belgium is one chapter for the whole country, working in Dutch, French and English. We are peaceful and non-violent. We are not against AI: we use AI tools ourselves. We want a pause only on the most powerful, least understood systems.

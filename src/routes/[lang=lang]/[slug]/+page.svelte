@@ -10,6 +10,9 @@
 		data.meta.email
 	);
 	const aside = $derived(data.meta.aside);
+	const band = $derived<{ image: string; alt?: string; caption?: string } | undefined>(
+		data.meta.band
+	);
 	// A short page needs no list of its sections.
 	const toc = $derived<{ id: string; text: string }[]>(
 		data.meta.toc?.length >= 3 ? data.meta.toc : []
@@ -145,6 +148,13 @@
 		</aside>
 	{/if}
 </article>
+<!-- After the text, so the card that follows the reader never slides over it. -->
+{#if band}
+	<figure class="wrap band" lang={fallbackLang}>
+		<img src={band.image} alt={band.alt ?? ''} loading="lazy" />
+		{#if band.caption}<figcaption>{band.caption}</figcaption>{/if}
+	</figure>
+{/if}
 
 <style>
 	.page {
@@ -172,6 +182,25 @@
 		margin-top: 1.2rem;
 		max-width: 46ch;
 		color: var(--muted);
+	}
+	.band {
+		margin-block: clamp(2.5rem, 6vw, 5rem) 0;
+	}
+	.band img {
+		width: 100%;
+		aspect-ratio: 4 / 3;
+		object-fit: cover;
+		border-radius: var(--radius-photo);
+	}
+	@media (min-width: 700px) {
+		.band img {
+			aspect-ratio: 21 / 9;
+		}
+	}
+	.band figcaption {
+		margin-top: 0.8rem;
+		color: var(--muted);
+		font-size: 0.9rem;
 	}
 	.toc {
 		margin: 0 0 3rem;

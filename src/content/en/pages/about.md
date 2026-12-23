@@ -9,6 +9,10 @@ aside:
   label: Join us
   href: /en/join/
 description: Who PauseAI Belgium is, how we work and what we have done so far.
+band:
+  image: /images/demo-2026-09-21-overview.jpg
+  alt: 'Volunteers in orange PauseAI T-shirts hold timeline posters on Place du Luxembourg while a TV camera films.'
+  caption: 'Our first demonstration, Place du Luxembourg, Brussels, 21 September 2026.'
 ---
 
 PauseAI Belgium is the Belgian chapter of [PauseAI](https://pauseai.info/about), an international grassroots movement asking for a pause on the development of the most powerful AI systems until we know how to make them safe. Some of us work in AI, cybersecurity or EU policy; many of us do not. Nobody is paid.

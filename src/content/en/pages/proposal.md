@@ -9,6 +9,10 @@ aside:
   label: Write to your representatives
   href: /en/representatives/
 description: What PauseAI Belgium asks for, based on the PauseAI proposal.
+band:
+  image: /images/demo-2026-09-21-wemove-sign.jpg
+  alt: 'A volunteer holds a purple sign reading "60,000 Europeans say AI should serve us, not tech billionaires".'
+  caption: 'With WeMove Europe, 60,000 Europeans say AI should serve us, not tech billionaires.'
 ---
 
 No country or company will stop on its own while others keep racing. That is why the pause has to be **international**, agreed in a treaty and enforced together.

@@ -9,6 +9,10 @@ aside:
   label: Read our proposal
   href: /en/proposal/
 description: Why scientists and AI lab leaders warn that superhuman AI could escape our control, and why a race makes it worse.
+band:
+  image: /images/hero-timeline-european-parliament-2026-09-21.jpg
+  alt: 'Volunteers hold a row of posters, one for each year from 2020 to 2027, in front of the European Parliament.'
+  caption: 'Our AI timeline, from 2020 to 2027, in front of the European Parliament on 21 September 2026.'
 ---
 
 ## It is coming fast {#coming-fast}

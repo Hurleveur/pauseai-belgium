@@ -179,5 +179,14 @@ collections:
           - { name: body, label: Line under the heading, widget: text }
           - { name: label, label: Button text, widget: string }
           - { name: href, label: Button link, widget: string }
+      - name: band
+        label: Photo across the page after the text (optional)
+        widget: object
+        required: false
+        i18n: true
+        fields:
+          - { name: image, label: Photo, widget: image, i18n: duplicate }
+          - { name: alt, label: Description for screen readers, widget: string, required: false }
+          - { name: caption, label: Caption, widget: string, required: false }
       - { name: description, label: Search engine description, widget: text, required: false, i18n: true }
       - { name: body, label: Text, widget: markdown, i18n: true }
