@@ -76,7 +76,7 @@ resources:
     by: Yoshua Bengio et plus de 100 experts, soutenus par plus de 30 pays
     date: février 2026
     why: Ce qui se rapproche le plus d’un consensus scientifique sur les capacités de l’IA de pointe et ses limites.
-  - title: 'Human Compatible: Artificial Intelligence and the Problem of Control'
+  - title: Déclaration sur la superintelligence
     type: reading
     url: https://superintelligence-statement.org/
     youtube_id: ''

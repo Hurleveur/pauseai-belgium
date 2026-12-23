@@ -76,7 +76,7 @@ resources:
     by: Yoshua Bengio en meer dan 100 experten, gesteund door meer dan 30 landen
     date: februari 2026
     why: Dit komt het dichtst in de buurt van een wetenschappelijke consensus over wat geavanceerde AI-systemen kunnen, en waar de tekortkomingen liggen.
-  - title: 'Human Compatible: Artificial Intelligence and the Problem of Control'
+  - title: Verklaring over superintelligentie
     type: reading
     url: https://superintelligence-statement.org/
     youtube_id: ''
