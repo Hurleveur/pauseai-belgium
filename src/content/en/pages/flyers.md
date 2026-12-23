@@ -1,12 +1,25 @@
 ---
 title: Flyers and posters
-lead: Print them, hand them out, carry them. Our volunteers made these for the Brussels Climate March in October 2026, in French, Dutch and English.
-description: Flyers and sandwich boards from PauseAI Belgium, free to download and print.
+lead: The flyers and sandwich boards our volunteers made for our actions, to show what we hand out. Print them as they are, or adapt them for your own action.
+description: Flyers and sandwich boards from PauseAI Belgium, free to print, reuse and adapt.
 ---
 
-They build on the [flyers and posters of PauseAI](https://pauseai.info/flyering), updated and translated for Belgium. Click an image to open the full-size file, ready to print. The QR codes on the boards point to the PauseAI website; the ones on the flyers lead to their sources and to PauseAI. The WhatsApp QR code on the flyers no longer works: to talk with us, [join PauseAI Belgium](/en/join/).
+Click an image to open the full-size file, ready to print.
 
-## Flyers
+## Apply AI Summit, November 2026
+
+A two-sided A5 flyer for people arriving at the EU's Apply AI Summit in Brussels on 17 November 2026: a friendly question at the door rather than a protest sign. We handed out about 1,000. Download the [print-ready PDF](/materials/apply-ai-summit.pdf) or the [editable slides](/materials/apply-ai-summit.pptx), which open in PowerPoint or Google Slides.
+
+<div class="materials">
+<a href="/materials/apply-ai-summit-front.png"><img src="/materials/apply-ai-summit-front.png" alt="One question before you go in." loading="lazy" width="875" height="1240" /><span>Front</span></a>
+<a href="/materials/apply-ai-summit-back.png"><img src="/materials/apply-ai-summit-back.png" alt="We are not against applying AI." loading="lazy" width="875" height="1240" /><span>Back</span></a>
+</div>
+
+## Brussels Climate March, October 2026
+
+These build on the [flyers and posters of PauseAI](https://pauseai.info/flyering), updated and translated for Belgium, in French, Dutch and English. The QR codes on the boards point to the PauseAI website; the ones on the flyers lead to their sources and to PauseAI. The WhatsApp QR code on the flyers no longer works: to talk with us, [join PauseAI Belgium](/en/join/).
+
+### Flyers
 
 The first flyer explains why AI and climate are the same fight. The second lists useful links to learn more, each with its QR code. In French and Dutch they are printed front and back on one sheet; in English, both fit on one sheet.
 
@@ -19,7 +32,7 @@ The first flyer explains why AI and climate are the same fight. The second lists
 <a href="/materials/flyer-en-back.png"><img src="/materials/flyer-en-back.png" alt="Some useful links to learn more" loading="lazy" width="1120" height="1584" /><span>English</span></a>
 </div>
 
-## Sandwich boards
+### Sandwich boards
 
 Three designs to wear at a march or a stand: a direct call to act, the bridge with the climate, and Geoffrey Hinton's warning with the survey behind it.
 
@@ -37,4 +50,4 @@ Three designs to wear at a march or a stand: a direct call to act, the bridge wi
 
 ## Use them
 
-Print as many as you like, for a stand, a march or a notice board. If you plan an action, [tell us](mailto:alexandre@pauseai.info) so we can coordinate and add it to [our calendar](https://luma.com/PauseAI.be).
+Print as many as you like, for a stand, a march or a notice board, or use them as a starting point for a flyer of your own. If you plan an action, [tell us](mailto:alexandre@pauseai.info) so we can coordinate and add it to [our calendar](https://luma.com/PauseAI.be).
