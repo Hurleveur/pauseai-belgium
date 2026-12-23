@@ -272,7 +272,7 @@
 	.audience {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 0.5rem;
+		gap: 0.4rem;
 		margin: 0 0 1rem;
 		padding: 0;
 		border: 0;
@@ -285,10 +285,11 @@
 	}
 	.audience label {
 		position: relative;
-		padding: 0.45em 1em;
+		padding: 0.4em 0.75em;
 		border-radius: 999px;
 		box-shadow: inset 0 0 0 2px var(--line);
-		font-size: 0.95rem;
+		font-size: 0.85rem;
+		white-space: nowrap;
 		cursor: pointer;
 	}
 	.audience label:hover {
@@ -313,7 +314,8 @@
 		outline-offset: 2px;
 	}
 	.email-text {
-		max-height: 22rem;
+		/* The whole card, buttons included, fits a laptop screen on arrival. */
+		max-height: clamp(12rem, 100vh - 42rem, 22rem);
 		overflow-y: auto;
 		padding: 1rem 1.2rem;
 		border: 1px solid var(--line);
