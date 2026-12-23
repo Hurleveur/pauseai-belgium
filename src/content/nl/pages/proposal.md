@@ -9,8 +9,12 @@ aside:
   label: Schrijf naar uw volksvertegenwoordigers
   href: /nl/representatives/
 description: Wat PauseAI België vraagt, op basis van het voorstel van PauseAI.
+band:
+  image: /images/demo-2026-09-21-wemove-sign.jpg
+  alt: 'Een vrijwilliger houdt een paars bord omhoog met de tekst: „60.000 Europeanen vinden dat AI ons moet dienen, niet de techmiljardairs”.'
+  caption: 'Via WeMove Europe laten 60.000 Europeanen weten dat AI ons ten dienste moet staan, en niet de techmiljardairs.'
 machine_translated: true
-translated_from: 08f0e53c0216
+translated_from: 9373d71d82fd
 ---
 
 Geen enkel land of bedrijf zal uit eigen beweging stoppen zolang anderen de race voortzetten. Daarom moet de pauze **internationaal** zijn, in een verdrag worden vastgelegd en gezamenlijk worden gehandhaafd.

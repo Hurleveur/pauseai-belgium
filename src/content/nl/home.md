@@ -111,6 +111,27 @@ resources:
     by: Eliezer Yudkowsky en Nate Soares
     date: september 2025
     why: Het meest overtuigende argument dat het ontwikkelen van bovenmenselijke AI met de huidige methoden slecht afloopt.
+  - title: 'Mensvriendelijk: kunstmatige intelligentie en het probleem van controle'
+    type: reading
+    url: https://www.penguinrandomhouse.com/books/566677/human-compatible-by-stuart-russell/
+    youtube_id: ''
+    by: Stuart Russell
+    date: oktober 2019
+    why: De medeauteur van het standaardwerk over AI legt uit waarom machines die vaste doelen nastreven gevaarlijk zijn, en hoe AI zo kan worden ontworpen dat deze onder menselijke controle blijft.
+  - title: 'Superintelligentie: wegen, gevaren, strategieën'
+    type: reading
+    url: https://www.oxfordmartin.ox.ac.uk/publications/superintelligence-paths-dangers-strategies
+    youtube_id: ''
+    by: Nick Bostrom
+    date: juli 2014
+    why: Het boek van de filosoof uit Oxford waarin voor het eerst werd uiteengezet hoe een AI die slimmer is dan wij, aan onze controle zou kunnen ontsnappen.
+  - title: 'Nexus: Een korte geschiedenis van informatienetwerken, van het stenen tijdperk tot AI'
+    type: reading
+    url: https://www.ynharari.com/book/nexus/
+    youtube_id: ''
+    by: Yuval Noah Harari
+    date: september 2024
+    why: De auteur van *Sapiens* legt uit waarom AI de eerste technologie is die zelfstandig beslissingen kan nemen en ideeën kan bedenken, en wat dat betekent voor de democratie.
   - title: De EU-gedragscode voor algemene AI
     type: reading
     url: https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai
@@ -162,5 +183,5 @@ join:
   link_label: Schrijf naar uw volksvertegenwoordigers
   link_href: /nl/representatives/
 machine_translated: true
-translated_from: 4253004235c6
+translated_from: 6298f48e8a28
 ---

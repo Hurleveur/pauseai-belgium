@@ -9,8 +9,12 @@ aside:
   label: Écrivez à vos élus
   href: /fr/representatives/
 description: Ce que demande PauseAI Belgium, sur la base de la proposition de PauseAI.
+band:
+  image: /images/demo-2026-09-21-wemove-sign.jpg
+  alt: "Un bénévole tient une pancarte violette sur laquelle on peut lire : « 60 000 Européens affirment que l'IA doit être au service de la population, et non des milliardaires du secteur technologique »."
+  caption: "Avec WeMove Europe, 60 000 Européens affirment que l'IA doit être au service de la population, et non des milliardaires du secteur technologique."
 machine_translated: true
-translated_from: 08f0e53c0216
+translated_from: 9373d71d82fd
 ---
 
 Aucun pays ni aucune entreprise ne s'arrêtera de son propre chef tant que les autres continueront à se livrer à une course effrénée. C'est pourquoi cette pause doit être **internationale**, convenue dans le cadre d'un traité et appliquée conjointement.

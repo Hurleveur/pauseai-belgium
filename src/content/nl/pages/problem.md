@@ -9,8 +9,12 @@ aside:
   label: Lees ons voorstel
   href: /nl/proposal/
 description: Waarom wetenschappers en leiders van AI-laboratoria waarschuwen dat bovenmenselijke AI aan onze controle zou kunnen ontsnappen, en waarom een wedloop de situatie nog verergert.
+band:
+  image: /images/hero-timeline-european-parliament-2026-09-21.jpg
+  alt: 'Vrijwilligers houden voor het Europees Parlement een rij posters vast, één voor elk jaar van 2020 tot en met 2027.'
+  caption: 'Onze AI-tijdlijn, van 2020 tot 2027, voor het Europees Parlement op 21 september 2026.'
 machine_translated: true
-translated_from: 0201310650de
+translated_from: 27a2b3b3ddb8
 ---
 
 ## Het komt met rasse schreden aan {#coming-fast}

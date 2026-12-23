@@ -15,8 +15,12 @@ aside:
   label: Consultez les événements à venir
   href: https://luma.com/PauseAI.be
 description: Comment rejoindre PauseAI Belgium, un groupe de bénévoles présent à Bruxelles et dans toute la Belgique.
+band:
+  image: /images/demo-2026-09-21-speaker.jpg
+  alt: "Une femme vêtue d'une veste en jean s'exprime dans un mégaphone sous un ciel bleu limpide."
+  caption: 'Discours prononcés sur la place du Luxembourg, le 21 septembre 2026.'
 machine_translated: true
-translated_from: 69624b0de256
+translated_from: 3f3f120c11e3
 ---
 
 PauseAI Belgium est une section couvrant l’ensemble du pays, qui travaille en néerlandais, en français et en anglais. Nous sommes pacifiques et non violents. Nous ne sommes pas contre l’IA : nous utilisons nous-mêmes des outils d’IA. Nous souhaitons uniquement une pause concernant les systèmes les plus puissants et les moins bien compris.

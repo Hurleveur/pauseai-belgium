@@ -111,6 +111,27 @@ resources:
     by: Eliezer Yudkowsky et Nate Soares
     date: septembre 2025
     why: L'argument le plus convaincant selon lequel la création d'une IA surhumaine avec les méthodes actuelles aboutira à une issue désastreuse.
+  - title: 'Compatible avec l’humain : l’intelligence artificielle et le problème du contrôle'
+    type: reading
+    url: https://www.penguinrandomhouse.com/books/566677/human-compatible-by-stuart-russell/
+    youtube_id: ''
+    by: Stuart Russell
+    date: octobre 2019
+    why: Le coauteur d'un manuel de référence sur l'IA explique pourquoi les machines qui poursuivent des objectifs fixes sont dangereuses, et comment l'IA pourrait être conçue pour rester sous le contrôle de l'homme.
+  - title: 'Superintelligence : voies, dangers, stratégies'
+    type: reading
+    url: https://www.oxfordmartin.ox.ac.uk/publications/superintelligence-paths-dangers-strategies
+    youtube_id: ''
+    by: Nick Bostrom
+    date: juillet 2014
+    why: L'ouvrage du philosophe d'Oxford qui a été le premier à exposer comment une IA plus intelligente que nous pourrait échapper à notre contrôle.
+  - title: "Nexus : Une brève histoire des réseaux d'information, de l'âge de pierre à l'IA"
+    type: reading
+    url: https://www.ynharari.com/book/nexus/
+    youtube_id: ''
+    by: Yuval Noah Harari
+    date: septembre 2024
+    why: L'auteur de *Sapiens* explique pourquoi l'IA est la première technologie capable de prendre des décisions et de générer des idées de manière autonome, et ce que cela implique pour la démocratie.
   - title: Le code de bonnes pratiques de l’UE en matière d’IA à usage général
     type: reading
     url: https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai
@@ -162,5 +183,5 @@ join:
   link_label: Écrivez à vos élus
   link_href: /fr/representatives/
 machine_translated: true
-translated_from: 4253004235c6
+translated_from: 6298f48e8a28
 ---

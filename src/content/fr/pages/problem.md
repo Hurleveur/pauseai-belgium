@@ -9,8 +9,12 @@ aside:
   label: Lisez notre proposition
   href: /fr/proposal/
 description: Pourquoi les scientifiques et les responsables de laboratoires d'IA avertissent-ils que l'IA surhumaine pourrait échapper à notre contrôle, et pourquoi une course à l'IA ne fait qu'aggraver la situation ?
+band:
+  image: /images/hero-timeline-european-parliament-2026-09-21.jpg
+  alt: 'Des bénévoles tiennent une rangée d’affiches, une pour chaque année de 2020 à 2027, devant le Parlement européen.'
+  caption: "Notre chronologie de l'IA, de 2020 à 2027, devant le Parlement européen le 21 septembre 2026."
 machine_translated: true
-translated_from: 0201310650de
+translated_from: 27a2b3b3ddb8
 ---
 
 ## Cela approche à grands pas {#coming-fast}
