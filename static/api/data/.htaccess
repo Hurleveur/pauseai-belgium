@@ -1,4 +1,4 @@
-# The click counts live in this folder; keep the web from downloading them.
+# The counts and the code that writes them live in this folder; keep the web from reading or running them.
 <IfModule mod_authz_core.c>
 	Require all denied
 </IfModule>
