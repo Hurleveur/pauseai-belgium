@@ -39,6 +39,7 @@ const ui = {
 		email_copy: 'Copy the text',
 		email_copied: 'Copied',
 		email_reroll: 'Show another version',
+		toc: 'On this page',
 		email_audience: 'Who are you writing to?'
 	},
 	nl: {
@@ -71,6 +72,7 @@ const ui = {
 		email_copy: 'Kopieer de tekst',
 		email_copied: 'Gekopieerd',
 		email_reroll: 'Toon een andere versie',
+		toc: 'Op deze pagina',
 		email_audience: 'Aan wie schrijft u?'
 	},
 	fr: {
@@ -102,6 +104,7 @@ const ui = {
 		email_copy: 'Copier le texte',
 		email_copied: 'Copié',
 		email_reroll: 'Afficher une autre version',
+		toc: 'Sur cette page',
 		email_audience: 'À qui écrivez-vous ?'
 	}
 } satisfies Record<Locale, Record<string, string>>;

@@ -10,6 +10,10 @@
 		data.meta.email
 	);
 	const aside = $derived(data.meta.aside);
+	// A short page needs no list of its sections.
+	const toc = $derived<{ id: string; text: string }[]>(
+		data.meta.toc?.length >= 3 ? data.meta.toc : []
+	);
 	const fallbackLang = $derived(data.fallback ? 'en' : undefined);
 	let copied = $state(false);
 	let audience = $state('');
@@ -74,6 +78,14 @@
 			{#if data.meta.actions_note}<p class="actions-note">{data.meta.actions_note}</p>{/if}
 		{/if}
 	</header>
+	{#if toc.length}
+		<nav class="toc" aria-labelledby="toc-title" lang={fallbackLang}>
+			<h2 id="toc-title">{t(data.lang, 'toc')}</h2>
+			<ul>
+				{#each toc as item (item.id)}<li><a href="#{item.id}">{item.text}</a></li>{/each}
+			</ul>
+		</nav>
+	{/if}
 	<!-- Between the introduction and the text on a phone; beside both on a wide screen. -->
 	{#if email}
 		<aside class="side email" aria-labelledby="email-title">
@@ -160,6 +172,29 @@
 		margin-top: 1.2rem;
 		max-width: 46ch;
 		color: var(--muted);
+	}
+	.toc {
+		margin: 0 0 3rem;
+	}
+	.toc h2 {
+		margin: 0 0 0.6rem;
+		font-size: 0.95rem;
+		color: var(--muted);
+	}
+	.toc ul {
+		display: grid;
+		gap: 0.35rem;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+	.toc a {
+		color: var(--text);
+		text-decoration-color: var(--line);
+		text-underline-offset: 0.2em;
+	}
+	.toc a:hover {
+		text-decoration-color: var(--orange);
 	}
 	/* Same tint as the home page's join box: the page's call to action. */
 	.side {
@@ -286,7 +321,7 @@
 			display: grid;
 			grid-template-columns: minmax(0, var(--measure)) minmax(20rem, 32rem);
 			/* The last row is flexible, so the card's height never stretches the header's row. */
-			grid-template-rows: repeat(3, auto) 1fr;
+			grid-template-rows: repeat(4, auto) 1fr;
 			justify-content: space-between;
 			column-gap: 4rem;
 			align-items: start;

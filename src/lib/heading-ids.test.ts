@@ -26,9 +26,32 @@ test('a trailing {#id} on a heading becomes its id', () => {
 			}
 		]
 	};
-	headingIds()(tree);
+	const file = { data: { fm: { title: 'T' } as Record<string, unknown> } };
+	headingIds()(tree, file);
 	const [a, b, c] = tree.children;
 	assert.deepEqual([a.properties, a.children[0].value], [{ id: 'control' }, 'Nobody knows']);
-	assert.deepEqual([b.properties, b.children[0].value], [{}, 'No marker']);
+	assert.deepEqual([b.properties, b.children[0].value], [{ id: 'no-marker' }, 'No marker']);
 	assert.deepEqual([c.properties, c.children[0].value], [{}, 'Text {#not-a-heading}']);
+	assert.deepEqual(file.data.fm, {
+		title: 'T',
+		toc: [
+			{ id: 'control', text: 'Nobody knows' },
+			{ id: 'no-marker', text: 'No marker' }
+		]
+	});
+});
+
+test('a section heading without {#id} gets a unique id from its text, accents dropped', () => {
+	const h2 = (value: string) => ({
+		type: 'element',
+		tagName: 'h2',
+		properties: {},
+		children: [{ type: 'text', value }]
+	});
+	const tree = { type: 'root', children: [h2('Pourquoi ça compte ?'), h2('Pourquoi ça compte ?')] };
+	headingIds()(tree);
+	assert.deepEqual(
+		tree.children.map((n) => n.properties),
+		[{ id: 'pourquoi-ca-compte' }, { id: 'pourquoi-ca-compte-2' }]
+	);
 });
