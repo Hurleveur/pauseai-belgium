@@ -234,3 +234,15 @@ img {
 	outline: 2px solid var(--orange);
 	outline-offset: 2px;
 }
+/* A page with no side card lets its image grids use the full width; the text keeps its reading width. Each row holds whole sets of three languages. */
+@media (min-width: 1100px) {
+	.page:not(.with-side) .prose {
+		max-width: none;
+	}
+	.page:not(.with-side) .prose > :not(.materials) {
+		max-width: var(--measure);
+	}
+	.page:not(.with-side) .prose .materials {
+		grid-template-columns: repeat(6, 1fr);
+	}
+}
