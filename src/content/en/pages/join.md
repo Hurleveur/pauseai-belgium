@@ -22,7 +22,7 @@ PauseAI Belgium is one chapter for the whole country, working in Dutch, French a
 ## What we do
 
 - **Demonstrations.** Our [first](https://luma.com/s8bbku99) was on 21 September 2026 in front of the European Parliament. The next global PauseAI protest is on [5 December 2026](https://lu.ma/pauseai-dec26).
-- **Flyering and outreach.** At the Brussels Climate March on 11 October 2026 we handed out 750 flyers.
+- **Flyering and outreach.** At the Brussels Climate March on 11 October 2026 we handed out 750 flyers. [Our flyers and posters](/en/flyers/) are free to print.
 - **Talking to decision makers.** We write to Belgian ministers, members of parliament and MEPs, and ask them to support an international treaty.
 - **Weekly calls** online for all members, and a monthly meetup in person that we are starting on weekends.
 

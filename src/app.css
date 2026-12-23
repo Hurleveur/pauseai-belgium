@@ -210,3 +210,27 @@ img {
 		scroll-behavior: auto !important;
 	}
 }
+
+/* Flyer and poster grid on the flyers page: one column per language. */
+.prose .materials {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 1rem;
+	margin: 1.5em 0;
+}
+.prose .materials a {
+	display: grid;
+	gap: 0.4rem;
+	color: var(--muted);
+	font-size: 0.85rem;
+	text-decoration: none;
+}
+.prose .materials img {
+	width: 100%;
+	height: auto;
+	border-radius: 6px;
+}
+.prose .materials a:hover img {
+	outline: 2px solid var(--orange);
+	outline-offset: 2px;
+}
