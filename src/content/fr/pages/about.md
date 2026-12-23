@@ -10,7 +10,7 @@ aside:
   href: /fr/join/
 description: Qui est PauseAI Belgium, comment nous fonctionnons et ce que nous avons accompli jusqu’à présent.
 machine_translated: true
-translated_from: 912a7a787ee8
+translated_from: e3a061964031
 ---
 
 PauseAI Belgium est la section belge de [PauseAI](https://pauseai.info/about), un mouvement citoyen international qui demande une pause dans le développement des systèmes d’IA les plus puissants jusqu’à ce que l’on sache comment les rendre sûrs. Certains d’entre nous travaillent dans le domaine de l’IA, de la cybersécurité ou de la politique européenne ; beaucoup d’entre nous n’y travaillent pas. Personne n’est rémunéré.
@@ -55,7 +55,7 @@ _Panneaux publicitaires lors de la Marche pour le climat, à Bruxelles, le 11 oc
 Tout est coordonné lors d’une visioconférence hebdomadaire et via un groupe de discussion. Deux groupes de travail assurent l’essentiel du travail :
 
 - **Députés européens et responsables politiques** : écrire aux députés européens belges et aux membres du Parlement, et nouer des relations avec eux au fil du temps. [Comment vous pouvez nous aider](/fr/representatives/).
-- **Événements** : manifestations, stands, distribution de tracts et une rencontre mensuelle en présentiel que nous organisons désormais le week-end.
+- **Événements** : manifestations, stands, [distribution de tracts](/fr/flyers/) et une rencontre mensuelle en présentiel que nous organisons désormais le week-end.
 
 Chaque membre s'implique en fonction de son temps disponible et de ses compétences. Certains participent à une manifestation par an, d'autres rédigent des e-mails chaque semaine, traduisent, prennent des photos ou animent nos réseaux sociaux.
 

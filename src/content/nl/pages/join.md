@@ -16,7 +16,7 @@ aside:
   href: https://luma.com/PauseAI.be
 description: Hoe kunt u lid worden van PauseAI Belgium, een vrijwilligersgroep in Brussel en in heel België?
 machine_translated: true
-translated_from: 65eefeaa6945
+translated_from: 69624b0de256
 ---
 
 PauseAI Belgium is één afdeling voor het hele land en werkt in het Nederlands, Frans en Engels. Wij zijn vreedzaam en geweldloos. Wij zijn niet tegen AI: wij maken zelf gebruik van AI-tools. Wij willen alleen een pauze voor de krachtigste en minst begrepen systemen.
@@ -24,7 +24,7 @@ PauseAI Belgium is één afdeling voor het hele land en werkt in het Nederlands,
 ## Wat wij doen
 
 - **Demonstraties.** Onze [eerste](https://luma.com/s8bbku99) vond plaats op 21 september 2026 voor het Europees Parlement. De volgende wereldwijde PauseAI-demonstratie vindt plaats op 5 [december 2026](https://lu.ma/pauseai-dec26).
-- **Flyeracties en voorlichting.** Tijdens de Klimaatmars in Brussel op 11 oktober 2026 hebben wij 750 flyers uitgedeeld.
+- **Flyeracties en voorlichting.** Tijdens de Klimaatmars in Brussel op 11 oktober 2026 hebben wij 750 flyers uitgedeeld. [Onze flyers en posters](/nl/flyers/) mogen gratis worden afgedrukt.
 - **In gesprek met besluitvormers.** Wij schrijven brieven aan Belgische ministers, parlementsleden en leden van het Europees Parlement en verzoeken hen een internationaal verdrag te steunen.
 - **Wekelijkse** online **vergaderingen** voor alle leden en een maandelijkse bijeenkomst in persoon, die wij vanaf nu in het weekend organiseren.
 

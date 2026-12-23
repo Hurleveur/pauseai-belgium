@@ -10,7 +10,7 @@ aside:
   href: /nl/join/
 description: Wie PauseAI Belgium is, hoe wij te werk gaan en wat wij tot nu toe hebben gedaan.
 machine_translated: true
-translated_from: 912a7a787ee8
+translated_from: e3a061964031
 ---
 
 PauseAI Belgium is de Belgische afdeling van [PauseAI](https://pauseai.info/about), een internationale grassrootsbeweging die oproept tot een pauze in de ontwikkeling van de krachtigste AI-systemen totdat wij weten hoe wij deze veilig kunnen maken. Sommigen van ons zijn werkzaam in de AI-sector, op het gebied van cyberbeveiliging of binnen het EU-beleid; velen van ons zijn dat niet. Niemand wordt hiervoor betaald.
@@ -55,7 +55,7 @@ _Bordjes tijdens de Klimaatmars in Brussel, 11 oktober 2026. Wij hebben 750 flye
 De coördinatie vindt plaats via een wekelijks online overleg en een groepschat. Twee werkgroepen nemen het grootste deel van het werk voor hun rekening:
 
 - **Leden van het Europees Parlement en politici**: brieven schrijven aan Belgische leden van het Europees Parlement en parlementsleden, en in de loop van de tijd een band met hen opbouwen. [Hoe u kunt helpen](/nl/representatives/).
-- **Evenementen**: demonstraties, stands, het uitdelen van flyers en een maandelijkse bijeenkomst waar u persoonlijk aanwezig kunt zijn, die wij in het weekend gaan organiseren.
+- **Evenementen**: demonstraties, stands, [het uitdelen van flyers](/nl/flyers/) en een maandelijkse bijeenkomst waar u persoonlijk aanwezig kunt zijn, die wij in het weekend gaan organiseren.
 
 Elk lid draagt bij op een manier die past bij zijn of haar beschikbare tijd en vaardigheden. Sommigen nemen één keer per jaar deel aan een demonstratie, anderen schrijven wekelijks e-mails, vertalen, maken foto’s of onderhouden onze sociale media.
 
