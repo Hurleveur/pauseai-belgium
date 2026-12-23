@@ -21,7 +21,7 @@ news:
     - label: De mars in april in Londen
       href: https://lu.ma/pauseai-april-27
 points:
-  - title: Het komt met er rasse schreden aan
+  - title: Het komt er met rasse schreden aan
     body: De grote AI-bedrijven, onderzoekers, en onafhankelijke experten verwachten dat AI binnen enkele jaren even bekwaam zal zijn in de meeste taken als de beste mensen. Nog veel krachtigere systemen zouden snel kunnen volgen.
     link_label: Het probleem
     link_href: /nl/problem/#coming-fast
