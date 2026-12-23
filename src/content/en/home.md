@@ -111,6 +111,27 @@ resources:
     by: Eliezer Yudkowsky and Nate Soares
     date: September 2025
     why: The bestselling case that building superhuman AI with today's methods ends badly.
+  - title: 'Human Compatible: Artificial Intelligence and the Problem of Control'
+    type: reading
+    url: https://www.penguinrandomhouse.com/books/566677/human-compatible-by-stuart-russell/
+    youtube_id: ''
+    by: Stuart Russell
+    date: October 2019
+    why: The co-author of the standard AI textbook explains why machines that pursue fixed goals are dangerous, and how AI could be built to stay under human control.
+  - title: 'Superintelligence: Paths, Dangers, Strategies'
+    type: reading
+    url: https://www.oxfordmartin.ox.ac.uk/publications/superintelligence-paths-dangers-strategies
+    youtube_id: ''
+    by: Nick Bostrom
+    date: July 2014
+    why: The Oxford philosopher's book that first laid out how an AI smarter than us could slip out of our control.
+  - title: 'Nexus: A Brief History of Information Networks from the Stone Age to AI'
+    type: reading
+    url: https://www.ynharari.com/book/nexus/
+    youtube_id: ''
+    by: Yuval Noah Harari
+    date: September 2024
+    why: The author of Sapiens on why AI is the first technology that can make decisions and create ideas by itself, and what that means for democracy.
   - title: The EU General-Purpose AI Code of Practice
     type: reading
     url: https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai
