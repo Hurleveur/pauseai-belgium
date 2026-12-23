@@ -76,7 +76,7 @@ resources:
     by: Yoshua Bengio en meer dan 100 experten, gesteund door meer dan 30 landen
     date: februari 2026
     why: Dit komt het dichtst in de buurt van een wetenschappelijke consensus over wat geavanceerde AI-systemen kunnen, en waar de tekortkomingen liggen.
-  - title: Verklaring over superintelligentie
+  - title: 'Human Compatible: Artificial Intelligence and the Problem of Control'
     type: reading
     url: https://superintelligence-statement.org/
     youtube_id: ''
@@ -111,21 +111,21 @@ resources:
     by: Eliezer Yudkowsky en Nate Soares
     date: september 2025
     why: Het meest overtuigende argument dat het ontwikkelen van bovenmenselijke AI met de huidige methoden slecht afloopt.
-  - title: 'Mensvriendelijk: kunstmatige intelligentie en het probleem van controle'
+  - title: 'Human Compatible: Artificial Intelligence and the Problem of Control'
     type: reading
     url: https://www.penguinrandomhouse.com/books/566677/human-compatible-by-stuart-russell/
     youtube_id: ''
     by: Stuart Russell
     date: oktober 2019
     why: De medeauteur van het standaardwerk over AI legt uit waarom machines die vaste doelen nastreven gevaarlijk zijn, en hoe AI zo kan worden ontworpen dat deze onder menselijke controle blijft.
-  - title: 'Superintelligentie: wegen, gevaren, strategieën'
+  - title: 'Superintelligence: Paths, Dangers, Strategies'
     type: reading
     url: https://www.oxfordmartin.ox.ac.uk/publications/superintelligence-paths-dangers-strategies
     youtube_id: ''
     by: Nick Bostrom
     date: juli 2014
     why: Het boek van de filosoof uit Oxford waarin voor het eerst werd uiteengezet hoe een AI die slimmer is dan wij, aan onze controle zou kunnen ontsnappen.
-  - title: 'Nexus: Een korte geschiedenis van informatienetwerken, van het stenen tijdperk tot AI'
+  - title: 'Nexus: A Brief History of Information Networks from the Stone Age to AI'
     type: reading
     url: https://www.ynharari.com/book/nexus/
     youtube_id: ''

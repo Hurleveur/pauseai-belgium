@@ -76,7 +76,7 @@ resources:
     by: Yoshua Bengio et plus de 100 experts, soutenus par plus de 30 pays
     date: février 2026
     why: Ce qui se rapproche le plus d’un consensus scientifique sur les capacités de l’IA de pointe et ses limites.
-  - title: Déclaration sur la superintelligence
+  - title: 'Human Compatible: Artificial Intelligence and the Problem of Control'
     type: reading
     url: https://superintelligence-statement.org/
     youtube_id: ''
@@ -111,21 +111,21 @@ resources:
     by: Eliezer Yudkowsky et Nate Soares
     date: septembre 2025
     why: L'argument le plus convaincant selon lequel la création d'une IA surhumaine avec les méthodes actuelles aboutira à une issue désastreuse.
-  - title: 'Compatible avec l’humain : l’intelligence artificielle et le problème du contrôle'
+  - title: 'Human Compatible: Artificial Intelligence and the Problem of Control'
     type: reading
     url: https://www.penguinrandomhouse.com/books/566677/human-compatible-by-stuart-russell/
     youtube_id: ''
     by: Stuart Russell
     date: octobre 2019
     why: Le coauteur d'un manuel de référence sur l'IA explique pourquoi les machines qui poursuivent des objectifs fixes sont dangereuses, et comment l'IA pourrait être conçue pour rester sous le contrôle de l'homme.
-  - title: 'Superintelligence : voies, dangers, stratégies'
+  - title: 'Superintelligence: Paths, Dangers, Strategies'
     type: reading
     url: https://www.oxfordmartin.ox.ac.uk/publications/superintelligence-paths-dangers-strategies
     youtube_id: ''
     by: Nick Bostrom
     date: juillet 2014
     why: L'ouvrage du philosophe d'Oxford qui a été le premier à exposer comment une IA plus intelligente que nous pourrait échapper à notre contrôle.
-  - title: "Nexus : Une brève histoire des réseaux d'information, de l'âge de pierre à l'IA"
+  - title: 'Nexus: A Brief History of Information Networks from the Stone Age to AI'
     type: reading
     url: https://www.ynharari.com/book/nexus/
     youtube_id: ''
