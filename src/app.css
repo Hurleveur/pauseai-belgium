@@ -175,6 +175,45 @@ img {
 .prose li {
 	margin-bottom: 0.4em;
 }
+/* A volunteer's words with a small portrait: `<figure class="voice">` with an img, a blockquote and a figcaption. */
+.prose .voice {
+	display: grid;
+	grid-template-columns: 5.5rem 1fr;
+	column-gap: 1.25rem;
+	margin: 2em 0;
+}
+.prose .voice img {
+	grid-row: span 2;
+	width: 5.5rem;
+	height: 5.5rem;
+	object-fit: cover;
+	border-radius: var(--radius-photo);
+}
+.prose .voice blockquote {
+	margin: 0;
+}
+.prose .voice blockquote p:first-child {
+	margin-top: 0;
+}
+.prose .voice blockquote p:last-child {
+	margin-bottom: 0;
+}
+.prose .voice figcaption {
+	margin-top: 0.6em;
+	padding-left: calc(1.2em + 3px);
+	font-size: 0.875rem;
+	font-weight: 700;
+}
+@media (max-width: 480px) {
+	.prose .voice {
+		grid-template-columns: 4rem 1fr;
+		column-gap: 0.9rem;
+	}
+	.prose .voice img {
+		width: 4rem;
+		height: 4rem;
+	}
+}
 /* A photo in Markdown: `![alt](src)`, with an `_italic_` caption on the next line. */
 .prose p:has(> img) {
 	margin: 2em 0;

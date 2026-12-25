@@ -2,8 +2,8 @@
 title: About us
 lead: A group of volunteers in Brussels and across Belgium who want humanity to stay in charge of its future.
 aside:
-  image: /images/demo-2026-09-21-flat-cap.jpg
-  alt: A man in a flat cap and PauseAI T-shirt speaks into a megaphone.
+  image: /images/demo-2026-09-21-speaker.jpg
+  alt: 'A woman in a denim jacket speaks into a megaphone under a clear blue sky.'
   heading: Want to help?
   body: No experience needed. Every new member gets a call to find a first step.
   label: Join us
@@ -21,10 +21,31 @@ We are independent of any political party, peaceful and non-violent. We are not 
 
 ## Why we joined {#why-we-joined}
 
-People come to PauseAI Belgium for different reasons. Here is one of them:
+People come to PauseAI Belgium for different reasons. Here are two of them:
 
-> I used to work in a small AI lab, where I came to see the risks that come with AI. The people building these systems now say openly that they cannot fully control them, yet most people around me had no idea. I joined PauseAI because it had already worked out what ordinary people can do with little time and few resources. Now is the time to tell others.
-> A PauseAI Belgium volunteer
+<figure class="voice">
+<img src="/images/voice-alexandre-megaphone.jpg" alt="" width="320" height="320" />
+<blockquote>
+
+I am fascinated by AI. I experimented with it in a small lab, and with my master’s in cybersecurity it was only a matter of time before I saw how dangerous it can be in the wrong hands. It is moving so fast that when its builders warn of the danger, some call it a marketing stunt and others are too stunned to act, while the software the world runs on is already under pressure. I joined PauseAI to share what I have seen, because I believe citizens can still shape the future.
+
+</blockquote>
+<figcaption>Alexandre</figcaption>
+</figure>
+
+<figure class="voice">
+<img src="/images/voice-thomas.jpg" alt="" width="320" height="320" />
+<blockquote>
+
+I am a teacher and the father of two young people. I worry about their future in a world where artificial intelligence currently seems to me to represent more of a threat than an opportunity.
+
+I believe it is urgent to ensure that the development and use of this technology are guided by responsible, humanist and democratic values.
+
+Rather than standing by or simply voicing my concerns, I have chosen to join PauseAI and contribute in my own small way.
+
+</blockquote>
+<figcaption>Thomas</figcaption>
+</figure>
 
 Worried too? You do not need a background in AI to help: [see how you can join](/en/join/).
 

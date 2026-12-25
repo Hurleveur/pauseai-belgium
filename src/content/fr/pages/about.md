@@ -2,8 +2,8 @@
 title: À propos de nous
 lead: Un groupe de bénévoles à Bruxelles et dans toute la Belgique qui souhaitent que l'humanité garde le contrôle de son avenir.
 aside:
-  image: /images/demo-2026-09-21-flat-cap.jpg
-  alt: Un homme portant une casquette plate et un t-shirt PauseAI s'exprime dans un mégaphone.
+  image: /images/demo-2026-09-21-speaker.jpg
+  alt: "Une femme vêtue d'une veste en jean s'exprime dans un mégaphone sous un ciel bleu limpide."
   heading: Vous souhaitez nous aider ?
   body: Aucune expérience requise. Chaque nouveau membre reçoit un appel pour l'aider à faire ses premiers pas.
   label: Rejoignez-nous
@@ -14,7 +14,7 @@ band:
   alt: "Des bénévoles vêtus de t-shirts orange PauseAI tiennent des affiches représentant une frise chronologique sur la place du Luxembourg, sous l'œil d'une caméra de télévision."
   caption: 'Notre première manifestation, Place du Luxembourg, à Bruxelles, le 21 septembre 2026.'
 machine_translated: true
-translated_from: 13b7ed041a8e
+translated_from: 49ad78ae2d4c
 ---
 
 PauseAI Belgium est la section belge de [PauseAI](https://pauseai.info/about), un mouvement citoyen international qui demande une pause dans le développement des systèmes d’IA les plus puissants jusqu’à ce que l’on sache comment les rendre sûrs. Certains d’entre nous travaillent dans le domaine de l’IA, de la cybersécurité ou de la politique européenne ; beaucoup d’entre nous n’y travaillent pas. Personne n’est rémunéré.
@@ -23,10 +23,31 @@ Nous sommes indépendants de tout parti politique, pacifiques et non violents. N
 
 ## Pourquoi nous nous sommes engagés {#why-we-joined}
 
-Les gens rejoignent PauseAI Belgium pour différentes raisons. En voici une :
+Les gens rejoignent PauseAI Belgium pour différentes raisons. En voici deux :
 
-> Je travaillais auparavant dans un petit laboratoire d’IA, où j’ai pris conscience des risques liés à l’IA. Les personnes qui développent ces systèmes admettent désormais ouvertement qu’elles ne peuvent pas les contrôler entièrement, alors que la plupart des gens autour de moi n’en avaient aucune idée. J’ai rejoint PauseAI car cette association avait déjà déterminé ce que des citoyens lambda pouvaient faire avec peu de temps et de ressources. Il est temps désormais d’en parler autour de soi.
-> Un bénévole de PauseAI Belgium
+<figure class="voice">
+<img src="/images/voice-alexandre-megaphone.jpg" alt="" width="320" height="320" />
+<blockquote>
+
+L’IA me fascine. Je l’ai expérimentée dans un petit laboratoire et, avec mon master en cybersécurité, ce n’était qu’une question de temps avant que je voie à quel point elle peut être dangereuse entre de mauvaises mains. Elle progresse si vite que, lorsque ceux qui la construisent mettent en garde contre le danger, certains y voient un coup marketing et d’autres sont trop sidérés pour agir, alors que les logiciels sur lesquels le monde repose sont déjà sous pression. J’ai rejoint PauseAI pour partager ce que j’ai vu, parce que je crois que les citoyens peuvent encore façonner l’avenir.
+
+</blockquote>
+<figcaption>Alexandre</figcaption>
+</figure>
+
+<figure class="voice">
+<img src="/images/voice-thomas.jpg" alt="" width="320" height="320" />
+<blockquote>
+
+Je suis enseignant et père de deux jeunes. Je m’inquiète pour leur avenir dans un monde où l’intelligence artificielle me semble aujourd’hui représenter davantage une menace qu’une opportunité.
+
+Je crois qu’il est urgent de veiller à ce que le développement et l’usage de cette technologie soient guidés par des valeurs responsables, humanistes et démocratiques.
+
+Plutôt que de rester spectateur ou de me contenter d’exprimer mes inquiétudes, j’ai choisi de rejoindre PauseAI et d’y apporter ma modeste contribution.
+
+</blockquote>
+<figcaption>Thomas</figcaption>
+</figure>
 
 Vous êtes inquiet vous aussi ? Pas besoin d'avoir des connaissances en IA pour apporter votre aide : [découvrez comment vous pouvez vous impliquer](/fr/join/).
 
