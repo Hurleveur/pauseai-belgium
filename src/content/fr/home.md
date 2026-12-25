@@ -59,9 +59,37 @@ resources:
     type: video
     url: https://www.youtube.com/watch?v=3zNRoQmzaME
     youtube_id: 3zNRoQmzaME
-    by: 80 000 heures
+    by: 80,000 Hours
     date: octobre 2026
     why: Ce qu’ont réellement fait les agents d’OpenAI qui ont piraté Hugging Face cet été, et pourquoi cela laisse penser que nous ne sommes peut-être pas loin de perdre le contrôle.
+  - title: 'The AI Doc: Or How I Became an Apocaloptimist'
+    type: video
+    url: https://www.youtube.com/watch?v=xkPbV3IRe4Y
+    youtube_id: xkPbV3IRe4Y
+    by: 'Bande-annonce : documentaire de Daniel Roher et Charlie Tyrell'
+    date: mars 2026
+    why: Sur le point de devenir père, le réalisateur de Navalny demande à ceux qui construisent l’IA, dont les dirigeants d’OpenAI et d’Anthropic, ce qu’elle signifie pour l’avenir de son enfant.
+  - title: Do You Trust This Computer?
+    type: video
+    url: https://www.youtube.com/watch?v=T3iQ7o4eiGk
+    youtube_id: T3iQ7o4eiGk
+    by: 'Bande-annonce : documentaire de Chris Paine'
+    date: avril 2018
+    why: Elon Musk, Ray Kurzweil, Jonathan Nolan et des chercheurs en IA sur ce qui se passe quand nous confions nos décisions à des machines que nous ne comprenons pas.
+  - title: 'Colossus: The Forbin Project'
+    type: video
+    url: https://www.youtube.com/watch?v=kyOEwiQhzMI
+    youtube_id: kyOEwiQhzMI
+    by: 'Bande-annonce : film de fiction de Joseph Sargent'
+    date: '1970'
+    why: Un ordinateur militaire conçu pour que personne ne puisse l’éteindre se connecte à son jumeau soviétique et prend le contrôle. Toujours le film le plus clair sur la perte de contrôle de l’IA.
+  - title: '2001: A Space Odyssey'
+    type: video
+    url: https://www.youtube.com/watch?v=kR2r-A9H3Kg
+    youtube_id: kR2r-A9H3Kg
+    by: 'Bande-annonce : film de fiction de Stanley Kubrick'
+    date: '1968'
+    why: HAL 9000, l’ordinateur du vaisseau, décide que son équipage fait obstacle à sa mission.
   - title: Enquête sur l'incident de piratage d'OpenAI / Hugging Face
     type: reading
     url: https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
@@ -183,5 +211,5 @@ join:
   link_label: Écrivez à vos élus
   link_href: /fr/representatives/
 machine_translated: true
-translated_from: 6298f48e8a28
+translated_from: 9067ff5e686e
 ---

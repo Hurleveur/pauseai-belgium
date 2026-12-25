@@ -59,9 +59,37 @@ resources:
     type: video
     url: https://www.youtube.com/watch?v=3zNRoQmzaME
     youtube_id: 3zNRoQmzaME
-    by: 80.000 Hours
+    by: 80,000 Hours
     date: oktober 2026
     why: Wat de OpenAI-agents die deze zomer Hugging Face hebben gehackt daadwerkelijk hebben gedaan, en waarom dit erop wijst dat we wellicht niet ver verwijderd zijn van het moment waarop we de controle verliezen.
+  - title: 'The AI Doc: Or How I Became an Apocaloptimist'
+    type: video
+    url: https://www.youtube.com/watch?v=xkPbV3IRe4Y
+    youtube_id: xkPbV3IRe4Y
+    by: 'Trailer: documentaire van Daniel Roher en Charlie Tyrell'
+    date: maart 2026
+    why: Vlak voor hij vader wordt, vraagt de regisseur van Navalny aan de mensen die AI bouwen, onder wie de topmensen van OpenAI en Anthropic, wat het betekent voor de toekomst van zijn kind.
+  - title: Do You Trust This Computer?
+    type: video
+    url: https://www.youtube.com/watch?v=T3iQ7o4eiGk
+    youtube_id: T3iQ7o4eiGk
+    by: 'Trailer: documentaire van Chris Paine'
+    date: april 2018
+    why: Elon Musk, Ray Kurzweil, Jonathan Nolan en AI-onderzoekers over wat er gebeurt als we beslissingen overlaten aan machines die we niet begrijpen.
+  - title: 'Colossus: The Forbin Project'
+    type: video
+    url: https://www.youtube.com/watch?v=kyOEwiQhzMI
+    youtube_id: kyOEwiQhzMI
+    by: 'Trailer: fictiefilm van Joseph Sargent'
+    date: '1970'
+    why: Een defensiecomputer die zo gebouwd is dat niemand hem kan uitschakelen, maakt contact met zijn Sovjet-tweeling en neemt de controle over. Nog altijd de duidelijkste film over controleverlies over AI.
+  - title: '2001: A Space Odyssey'
+    type: video
+    url: https://www.youtube.com/watch?v=kR2r-A9H3Kg
+    youtube_id: kR2r-A9H3Kg
+    by: 'Trailer: fictiefilm van Stanley Kubrick'
+    date: '1968'
+    why: HAL 9000, de boordcomputer, besluit dat zijn bemanning zijn missie in de weg staat.
   - title: Onderzoek naar het hackincident bij OpenAI / Hugging Face
     type: reading
     url: https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
@@ -183,5 +211,5 @@ join:
   link_label: Schrijf naar uw volksvertegenwoordigers
   link_href: /nl/representatives/
 machine_translated: true
-translated_from: 6298f48e8a28
+translated_from: 9067ff5e686e
 ---

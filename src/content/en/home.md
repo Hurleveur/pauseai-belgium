@@ -62,6 +62,34 @@ resources:
     by: 80,000 Hours
     date: October 2026
     why: What the OpenAI agents that hacked Hugging Face this summer actually did, and why it suggests we may not be far from losing control.
+  - title: 'The AI Doc: Or How I Became an Apocaloptimist'
+    type: video
+    url: https://www.youtube.com/watch?v=xkPbV3IRe4Y
+    youtube_id: xkPbV3IRe4Y
+    by: 'Trailer: documentary by Daniel Roher and Charlie Tyrell'
+    date: March 2026
+    why: "About to become a father, the director of Navalny asks the people building AI, including the heads of OpenAI and Anthropic, what it means for his child's future."
+  - title: Do You Trust This Computer?
+    type: video
+    url: https://www.youtube.com/watch?v=T3iQ7o4eiGk
+    youtube_id: T3iQ7o4eiGk
+    by: 'Trailer: documentary by Chris Paine'
+    date: April 2018
+    why: Elon Musk, Ray Kurzweil, Jonathan Nolan and AI researchers on what happens when we hand decisions to machines we do not understand.
+  - title: 'Colossus: The Forbin Project'
+    type: video
+    url: https://www.youtube.com/watch?v=kyOEwiQhzMI
+    youtube_id: kyOEwiQhzMI
+    by: 'Trailer: fiction film by Joseph Sargent'
+    date: '1970'
+    why: A defence computer built so that no one can switch it off links up with its Soviet twin and takes control. Still the clearest film about losing control of AI.
+  - title: '2001: A Space Odyssey'
+    type: video
+    url: https://www.youtube.com/watch?v=kR2r-A9H3Kg
+    youtube_id: kR2r-A9H3Kg
+    by: 'Trailer: fiction film by Stanley Kubrick'
+    date: '1968'
+    why: "HAL 9000, the ship's computer, decides that its crew stands in the way of its mission."
   - title: Investigation of the OpenAI / Hugging Face hacking incident
     type: reading
     url: https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
