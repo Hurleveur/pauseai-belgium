@@ -50,3 +50,11 @@ npm test        # iCalendar parser, translation round trip
 ```
 
 Plan and open decisions: `docs/plans/v1-site.md`.
+
+## Licence
+
+- **Code** (everything outside the folders below): MIT, see `LICENSE`.
+- **Text** in `src/content/`: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Reuse it freely and credit "PauseAI Belgium".
+- **Photos and videos** (`static/images/`, `static/videos/`): not licensed for reuse. They show volunteers who agreed to appear on this site, not elsewhere.
+- **Flyers and posters** (`static/materials/`, `flyers/`): print and hand them out as they are, anywhere.
+- **The PauseAI name and logo** belong to the international PauseAI movement and are not covered by either licence.
