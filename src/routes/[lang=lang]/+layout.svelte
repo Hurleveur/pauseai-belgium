@@ -220,13 +220,17 @@
 		nav {
 			order: 3;
 			width: 100%;
-			overflow-x: auto;
 		}
 		nav ul {
-			gap: 1.1rem;
-			white-space: nowrap;
+			flex-wrap: wrap;
+			gap: 0 clamp(0.7rem, 3vw, 1.1rem);
 		}
-		/* The menu scrolls sideways here and Join, its last item, would start off-screen: it moves up beside the logo. */
+		nav a {
+			display: block;
+			padding-block: 0.3rem;
+			font-size: clamp(0.875rem, 3.7vw, 1rem);
+		}
+		/* The menu takes its own row here: Join moves up beside the logo to stay prominent. */
 		.join-item {
 			display: none;
 		}

@@ -729,4 +729,15 @@
 			padding-top: 11.5rem;
 		}
 	}
+	/* The header lies over the photo and grows by a row or two on the narrowest phones. */
+	@media (max-width: 389px) {
+		.hero-inner {
+			padding-top: 13.5rem;
+		}
+	}
+	@media (max-width: 340px) {
+		.hero-inner {
+			padding-top: 16.2rem;
+		}
+	}
 </style>
