@@ -5,7 +5,7 @@ actions:
   - label: Meld u aan als vrijwilliger
     href: https://pauseai.info/join
   - label: Stuur ons een e-mail
-    href: mailto:alexandre@pauseai.info
+    href: mailto:belgium@pauseai.info
 actions_note: 'Het formulier vindt u op pauseai.info: kies voor België en wij nemen contact met u op. Elk nieuw lid wordt gebeld om een eerste stap te bespreken.'
 aside:
   image: /images/demo-2026-09-21-overview.jpg
@@ -20,7 +20,7 @@ band:
   alt: 'Een vrouw in een spijkerjasje spreekt onder een strakblauwe hemel door een megafoon.'
   caption: 'Toespraken op de Place du Luxembourg, 21 september 2026.'
 machine_translated: true
-translated_from: 3f3f120c11e3
+translated_from: 12d215967c89
 ---
 
 PauseAI Belgium is één afdeling voor het hele land en werkt in het Nederlands, Frans en Engels. Wij zijn vreedzaam en geweldloos. Wij zijn niet tegen AI: wij maken zelf gebruik van AI-tools. Wij willen alleen een pauze voor de krachtigste en minst begrepen systemen.
@@ -41,7 +41,7 @@ _Met de megafoon op de Place du Luxembourg._
 2. **Kom naar een evenement.** Onze evenementen in België staan vermeld op [de kalender van PauseAI Belgium](https://luma.com/PauseAI.be); protesten en online-evenementen van alle afdelingen staan op [de wereldwijde kalender van PauseAI](https://lu.ma/PauseAI). Organiseert u zelf een AI-evenement in België? Meld het aan bij [onze kalender](https://luma.com/PauseAI.be) en wij zullen het toevoegen.
 3. **Volg ons** op [Instagram](https://www.instagram.com/pauseaibelgium/).
 
-De snelste manier om lid te worden is door een e-mail te sturen naar [alexandre@pauseai.info](mailto:alexandre@pauseai.info). Vertel ons iets over uzelf en wat u graag zou willen doen: wij begeleiden elk nieuw lid tijdens een telefoongesprek en helpen u bij het zetten van de eerste stap. Bent u geïnteresseerd in politiek? Lees dan [hoe u uw volksvertegenwoordigers kunt aanschrijven](/nl/representatives/). Meer [over ons](/nl/about/).
+De snelste manier om lid te worden is door een e-mail te sturen naar [belgium@pauseai.info](mailto:belgium@pauseai.info). Vertel ons iets over uzelf en wat u graag zou willen doen: wij begeleiden elk nieuw lid tijdens een telefoongesprek en helpen u bij het zetten van de eerste stap. Bent u geïnteresseerd in politiek? Lees dan [hoe u uw volksvertegenwoordigers kunt aanschrijven](/nl/representatives/). Meer [over ons](/nl/about/).
 
 ## Op eigen initiatief, vandaag nog
 

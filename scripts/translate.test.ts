@@ -14,7 +14,7 @@ image: /images/a.jpg
 ## What we do {#what}
 
 - **Demonstrations.** See [the calendar](https://luma.com/x) or [our proposal](/en/proposal/).
-Write to [alexandre@pauseai.info](mailto:alexandre@pauseai.info): https://pauseai.info/join
+Write to [belgium@pauseai.info](mailto:belgium@pauseai.info): https://pauseai.info/join
 
 _First published by me._
 `;
@@ -42,7 +42,7 @@ translated_from: ${hashOf(sample)}
 ## WHAT WE DO {#what}
 
 - **DEMONSTRATIONS.** SEE [THE CALENDAR](https://luma.com/x) OR [OUR PROPOSAL](/nl/proposal/).
-WRITE TO [alexandre@pauseai.info](mailto:alexandre@pauseai.info): https://pauseai.info/join
+WRITE TO [belgium@pauseai.info](mailto:belgium@pauseai.info): https://pauseai.info/join
 
 _FIRST PUBLISHED BY ME._
 `
@@ -87,7 +87,7 @@ actions:
   - label: Sign up as a volunteer
     href: https://pauseai.info/join
   - label: Email us
-    href: mailto:alexandre@pauseai.info
+    href: mailto:belgium@pauseai.info
 actions_note: We will contact you.
 ---
 `;
@@ -99,7 +99,7 @@ actions_note: We will contact you.
 	);
 	assert.deepEqual(sent.sort(), ['Email us', 'Sign up as a volunteer', 'We will contact you.']);
 	assert.match(text, /href: https:\/\/pauseai\.info\/join\n/);
-	assert.match(text, /href: mailto:alexandre@pauseai\.info\n/);
+	assert.match(text, /href: mailto:belgium@pauseai\.info\n/);
 });
 
 test('translates the email variants and keeps slot keys, audience ids and placeholders', async () => {

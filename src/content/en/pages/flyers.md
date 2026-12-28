@@ -50,4 +50,4 @@ Three designs to wear at a march or a stand: a direct call to act, the bridge wi
 
 ## Use them
 
-Print as many as you like, for a stand, a march or a notice board, or use them as a starting point for a flyer of your own. If you plan an action, [tell us](mailto:alexandre@pauseai.info) so we can coordinate and add it to [our calendar](https://luma.com/PauseAI.be).
+Print as many as you like, for a stand, a march or a notice board, or use them as a starting point for a flyer of your own. If you plan an action, [tell us](mailto:belgium@pauseai.info) so we can coordinate and add it to [our calendar](https://luma.com/PauseAI.be).

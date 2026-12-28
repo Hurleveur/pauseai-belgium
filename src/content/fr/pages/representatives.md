@@ -102,7 +102,7 @@ email:
             - body: 'Tout d’abord, veuillez signer la Déclaration sur la superintelligence (superintelligence-statement.org). Ensuite, je vous invite à présenter une résolution demandant au gouvernement fédéral de soutenir une initiative internationale visant à interdire le développement de la superintelligence jusqu’à ce qu’il soit scientifiquement établi qu’elle peut être mise en œuvre de manière sûre et contrôlable.'
             - body: 'Je vous invite à signer la Déclaration sur la superintelligence (superintelligence-statement.org) et à soutenir une résolution appelant le gouvernement fédéral à appuyer un accord international interdisant le développement de la superintelligence jusqu’à ce qu’un consensus scientifique s’établisse quant à la possibilité de la mettre en œuvre de manière sûre et contrôlée.'
 machine_translated: true
-translated_from: 455789964cef
+translated_from: 900dab26c1c2
 ---
 
 ## À qui écrire
@@ -135,7 +135,7 @@ _Avec WeMove Europe, 60 000 Européens affirment que l'IA doit être au service 
 2. **Soyez concis.** Précisez qui vous êtes et où vous habitez, expliquez pourquoi cette question vous tient à cœur et formulez une demande claire. Insérez un lien vers une source plutôt que de copier-coller de longs arguments.
 3. **Parlez leur langage.** Un responsable politique chargé des questions de sécurité, d’économie ou des droits des travailleurs sera plus réceptif s’il aborde le sujet sous cet angle : la sécurité, l’indépendance de l’Europe vis-à-vis d’une poignée d’entreprises étrangères, ou l’emploi.
 4. **Faites le suivi.** Les réponses arrivent souvent après le deuxième ou le troisième message. Restez poli et patient.
-5. **Faites-le-nous savoir.** Transférez la réponse à [alexandre@pauseai.info](mailto:alexandre@pauseai.info). Savoir qui a répondu et comment nous permet d'assurer ensemble le suivi, plutôt que d'envoyer au même élu cinq e-mails sans rapport les uns avec les autres.
+5. **Faites-le-nous savoir.** Transférez la réponse à [belgium@pauseai.info](mailto:belgium@pauseai.info). Savoir qui a répondu et comment nous permet d'assurer ensemble le suivi, plutôt que d'envoyer au même élu cinq e-mails sans rapport les uns avec les autres.
 
 ## Rejoignez le groupe de travail
 
@@ -143,4 +143,4 @@ Nous sommes quelques-uns à coordonner ce travail : nous recensons les responsab
 
 Aucune expérience en politique n'est requise. Si vous êtes capable de rédiger un e-mail clair, de lire un document politique ou si vous connaissez quelqu'un qui travaille au sein d'un parlement, vous pouvez apporter votre aide.
 
-Écrivez à [alexandre@pauseai.info](mailto:alexandre@pauseai.info) et [inscrivez-vous en tant que membre de PauseAI](https://pauseai.info/join), en sélectionnant la Belgique. Nous vous accueillerons lors d'un appel et vous présenterons le groupe.
+Écrivez à [belgium@pauseai.info](mailto:belgium@pauseai.info) et [inscrivez-vous en tant que membre de PauseAI](https://pauseai.info/join), en sélectionnant la Belgique. Nous vous accueillerons lors d'un appel et vous présenterons le groupe.

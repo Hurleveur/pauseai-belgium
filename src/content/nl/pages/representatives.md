@@ -102,7 +102,7 @@ email:
             - body: 'Teken alstublieft eerst de Verklaring over superintelligentie (superintelligence-statement.org). Vervolgens verzoek ik u een motie in te dienen waarin de federale regering wordt verzocht een internationaal initiatief te steunen om de ontwikkeling van superintelligentie te verbieden totdat er wetenschappelijke overeenstemming bestaat dat dit op een veilige en beheersbare manier kan worden gerealiseerd.'
             - body: 'Ik verzoek u de Verklaring inzake superintelligentie (superintelligence-statement.org) te ondertekenen en uw steun te betuigen aan een resolutie waarin de federale regering wordt opgeroepen een internationale overeenkomst te ondersteunen die de ontwikkeling van superintelligentie verbiedt totdat er wetenschappelijke consensus bestaat dat dit op een veilige en beheersbare manier kan worden gerealiseerd.'
 machine_translated: true
-translated_from: 455789964cef
+translated_from: 900dab26c1c2
 ---
 
 ## Aan wie kunt u schrijven?
@@ -135,7 +135,7 @@ _Via WeMove Europe laten 60.000 Europeanen weten dat AI ons ten dienste moet sta
 2. **Houd het kort.** Geef aan wie u bent en waar u woont, waarom dit u na aan het hart ligt, en stel één duidelijk verzoek. Verwijs naar een bron in plaats van lange betogen te plakken.
 3. **Spreek hun taal.** Een politicus die zich bezighoudt met veiligheid, de economie of werknemersrechten, begrijpt dit het beste vanuit die invalshoek: veiligheid, de onafhankelijkheid van Europa ten opzichte van een handvol buitenlandse bedrijven, of werkgelegenheid.
 4. **Volg dit op.** Antwoorden komen vaak pas na het tweede of derde bericht. Blijf beleefd en geduldig.
-5. **Laat het ons weten.** Stuur het antwoord door naar [alexandre@pauseai.info](mailto:alexandre@pauseai.info). Als wij weten wie er heeft gereageerd en hoe, kunnen wij gezamenlijk opvolging geven in plaats van dezelfde politicus vijf e-mails te sturen die niets met elkaar te maken hebben.
+5. **Laat het ons weten.** Stuur het antwoord door naar [belgium@pauseai.info](mailto:belgium@pauseai.info). Als wij weten wie er heeft gereageerd en hoe, kunnen wij gezamenlijk opvolging geven in plaats van dezelfde politicus vijf e-mails te sturen die niets met elkaar te maken hebben.
 
 ## Sluit u aan bij de werkgroep
 
@@ -143,4 +143,4 @@ Een aantal van ons coördineert dit werk: wij houden bij met welke politici cont
 
 Ervaring in de politiek is niet vereist. Als u een duidelijke e-mail kunt schrijven, een beleidsdocument kunt lezen of iemand kent die in een parlement werkt, kunt u helpen.
 
-Stuur een e-mail naar [alexandre@pauseai.info](mailto:alexandre@pauseai.info) en [meld u aan als lid van PauseAI](https://pauseai.info/join), waarbij u België selecteert. Wij zullen u tijdens een telefoongesprek wegwijs maken en u aan de groep voorstellen.
+Stuur een e-mail naar [belgium@pauseai.info](mailto:belgium@pauseai.info) en [meld u aan als lid van PauseAI](https://pauseai.info/join), waarbij u België selecteert. Wij zullen u tijdens een telefoongesprek wegwijs maken en u aan de groep voorstellen.

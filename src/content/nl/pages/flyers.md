@@ -3,7 +3,7 @@ title: Flyers en posters
 lead: De flyers en sandwichborden die onze vrijwilligers voor onze acties hebben gemaakt, om te laten zien wat wij uitdelen. Druk ze af zoals ze zijn, of pas ze aan voor uw eigen actie.
 description: Flyers en sandwichborden van PauseAI Belgium, die u vrij mag afdrukken, hergebruiken en aanpassen.
 machine_translated: true
-translated_from: efa0da890891
+translated_from: e37e16d95f75
 ---
 
 Klik op een afbeelding om het bestand op volledige grootte te openen, klaar om af te drukken.
@@ -52,4 +52,4 @@ Drie ontwerpen om te dragen tijdens een demonstratie of bij een stand: een direc
 
 ## Maak er gebruik van
 
-Druk er zoveel af als u wilt, voor een stand, een demonstratie of een prikbord, of gebruik ze als uitgangspunt voor uw eigen flyer. Als u een actie plant, [laat het ons dan weten,](mailto:alexandre@pauseai.info) zodat wij deze kunnen coördineren en aan [onze agenda](https://luma.com/PauseAI.be) kunnen toevoegen.
+Druk er zoveel af als u wilt, voor een stand, een demonstratie of een prikbord, of gebruik ze als uitgangspunt voor uw eigen flyer. Als u een actie plant, [laat het ons dan weten,](mailto:belgium@pauseai.info) zodat wij deze kunnen coördineren en aan [onze agenda](https://luma.com/PauseAI.be) kunnen toevoegen.

@@ -14,7 +14,7 @@ band:
   alt: 'Vrijwilligers in oranje PauseAI-T-shirts houden tijdlijnposters vast op de Place du Luxembourg terwijl een tv-camera dit filmt.'
   caption: 'Onze eerste demonstratie, Place du Luxembourg, Brussel, 21 september 2026.'
 machine_translated: true
-translated_from: 49ad78ae2d4c
+translated_from: 1eaec0c97863
 ---
 
 PauseAI Belgium is de Belgische afdeling van [PauseAI](https://pauseai.info/about), een internationale grassrootsbeweging die oproept tot een pauze in de ontwikkeling van de krachtigste AI-systemen totdat wij weten hoe wij deze veilig kunnen maken. Sommigen van ons zijn werkzaam in de AI-sector, op het gebied van cyberbeveiliging of binnen het EU-beleid; velen van ons zijn dat niet. Niemand wordt hiervoor betaald.
@@ -86,4 +86,4 @@ Elk lid draagt bij op een manier die past bij zijn of haar beschikbare tijd en v
 
 ## Neem contact op
 
-De eenvoudigste manier om mee te doen is door een e-mail te sturen naar [alexandre@pauseai.info](mailto:alexandre@pauseai.info). Vertel ons iets over uzelf en wat u graag zou willen doen, dan nodigen wij u uit voor een telefoongesprek, voegen wij u toe aan de groep en helpen wij u bij het zetten van een eerste stap. U kunt [zich ook aanmelden als PauseAI-vrijwilliger](https://pauseai.info/join) en daarbij België selecteren.
+De eenvoudigste manier om mee te doen is door een e-mail te sturen naar [belgium@pauseai.info](mailto:belgium@pauseai.info). Vertel ons iets over uzelf en wat u graag zou willen doen, dan nodigen wij u uit voor een telefoongesprek, voegen wij u toe aan de groep en helpen wij u bij het zetten van een eerste stap. U kunt [zich ook aanmelden als PauseAI-vrijwilliger](https://pauseai.info/join) en daarbij België selecteren.

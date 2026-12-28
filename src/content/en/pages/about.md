@@ -84,4 +84,4 @@ Each member does what fits their time and skills. Some come to one demonstration
 
 ## Get in touch
 
-The easiest way in is to write to [alexandre@pauseai.info](mailto:alexandre@pauseai.info). Tell us a little about yourself and what you would like to do, and we will welcome you on a call, add you to the group and help you take a first step. You can also [sign up as a PauseAI volunteer](https://pauseai.info/join) and choose Belgium.
+The easiest way in is to write to [belgium@pauseai.info](mailto:belgium@pauseai.info). Tell us a little about yourself and what you would like to do, and we will welcome you on a call, add you to the group and help you take a first step. You can also [sign up as a PauseAI volunteer](https://pauseai.info/join) and choose Belgium.

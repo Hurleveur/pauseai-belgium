@@ -5,7 +5,7 @@ actions:
   - label: Sign up as a volunteer
     href: https://pauseai.info/join
   - label: Email us
-    href: mailto:alexandre@pauseai.info
+    href: mailto:belgium@pauseai.info
 actions_note: 'The form is on pauseai.info: choose Belgium and we will get in touch. Every new member gets a call to find a first step.'
 aside:
   image: /images/demo-2026-09-21-overview.jpg
@@ -39,7 +39,7 @@ _Taking the megaphone on Place du Luxembourg._
 2. **Come to an event.** Our events in Belgium are on [the PauseAI Belgium calendar](https://luma.com/PauseAI.be); protests and online events from all chapters are on [the PauseAI worldwide calendar](https://lu.ma/PauseAI). Organising an AI event in Belgium yourself? Submit it to [our calendar](https://luma.com/PauseAI.be) and we will add it.
 3. **Follow us** on [Instagram](https://www.instagram.com/pauseaibelgium/).
 
-The quickest way in is to write to [alexandre@pauseai.info](mailto:alexandre@pauseai.info). Tell us a bit about yourself and what you would like to do: we onboard every new member on a call and help you take a first step. Interested in politics? See [how to write to your representatives](/en/representatives/). More [about us](/en/about/).
+The quickest way in is to write to [belgium@pauseai.info](mailto:belgium@pauseai.info). Tell us a bit about yourself and what you would like to do: we onboard every new member on a call and help you take a first step. Interested in politics? See [how to write to your representatives](/en/representatives/). More [about us](/en/about/).
 
 ## On your own, today
 

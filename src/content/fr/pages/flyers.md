@@ -3,7 +3,7 @@ title: Dépliants et affiches
 lead: Voici les tracts et les panneaux publicitaires que nos bénévoles ont réalisés pour nos actions, afin de vous montrer ce que nous distribuons. Imprimez-les tels quels ou adaptez-les à votre propre action.
 description: Dépliants et panneaux publicitaires de PauseAI Belgium, que vous pouvez imprimer, réutiliser et adapter librement.
 machine_translated: true
-translated_from: efa0da890891
+translated_from: e37e16d95f75
 ---
 
 Cliquez sur une image pour ouvrir le fichier en taille réelle, prêt à être imprimé.
@@ -52,4 +52,4 @@ Trois visuels à arborer lors d’une manifestation ou sur un stand : un appel d
 
 ## Utilisez-les
 
-Imprimez-en autant que vous le souhaitez, que ce soit pour un stand, une manifestation ou un panneau d’affichage, ou utilisez-les comme base pour créer votre propre tract. Si vous prévoyez une action, [faites-le-nous savoir](mailto:alexandre@pauseai.info) afin que nous puissions nous coordonner et l’ajouter à [notre calendrier](https://luma.com/PauseAI.be).
+Imprimez-en autant que vous le souhaitez, que ce soit pour un stand, une manifestation ou un panneau d’affichage, ou utilisez-les comme base pour créer votre propre tract. Si vous prévoyez une action, [faites-le-nous savoir](mailto:belgium@pauseai.info) afin que nous puissions nous coordonner et l’ajouter à [notre calendrier](https://luma.com/PauseAI.be).

@@ -5,7 +5,7 @@ actions:
   - label: Inscrivez-vous en tant que bénévole
     href: https://pauseai.info/join
   - label: Écrivez-nous par e-mail
-    href: mailto:alexandre@pauseai.info
+    href: mailto:belgium@pauseai.info
 actions_note: 'Le formulaire se trouve sur pauseai.info : sélectionnez « Belgique » et nous vous contacterons. Chaque nouveau membre reçoit un appel afin de définir une première démarche.'
 aside:
   image: /images/demo-2026-09-21-overview.jpg
@@ -20,7 +20,7 @@ band:
   alt: "Une femme vêtue d'une veste en jean s'exprime dans un mégaphone sous un ciel bleu limpide."
   caption: 'Discours prononcés sur la place du Luxembourg, le 21 septembre 2026.'
 machine_translated: true
-translated_from: 3f3f120c11e3
+translated_from: 12d215967c89
 ---
 
 PauseAI Belgium est une section couvrant l’ensemble du pays, qui travaille en néerlandais, en français et en anglais. Nous sommes pacifiques et non violents. Nous ne sommes pas contre l’IA : nous utilisons nous-mêmes des outils d’IA. Nous souhaitons uniquement une pause concernant les systèmes les plus puissants et les moins bien compris.
@@ -41,7 +41,7 @@ _Prendre le mégaphone sur la place du Luxembourg._
 2. **Venez participer à un événement.** Nos événements en Belgique figurent sur [le calendrier de PauseAI Belgium](https://luma.com/PauseAI.be) ; les manifestations et les événements en ligne organisés par toutes les sections sont répertoriés sur [le calendrier mondial de PauseAI](https://lu.ma/PauseAI). Vous organisez vous-même un événement consacré à l'IA en Belgique ? Signalez-le-nous et nous l'ajouterons à [notre calendrier](https://luma.com/PauseAI.be).
 3. **Suivez-nous** sur [Instagram](https://www.instagram.com/pauseaibelgium/).
 
-Le moyen le plus rapide de nous rejoindre est d'écrire à [alexandre@pauseai.info](mailto:alexandre@pauseai.info). Parlez-nous un peu de vous et de ce que vous aimeriez faire : nous accueillons chaque nouveau membre lors d'un appel et vous aidons à faire vos premiers pas. La politique vous intéresse ? Découvrez [comment écrire à vos élus](/fr/representatives/). En savoir plus [sur nous](/fr/about/).
+Le moyen le plus rapide de nous rejoindre est d'écrire à [belgium@pauseai.info](mailto:belgium@pauseai.info). Parlez-nous un peu de vous et de ce que vous aimeriez faire : nous accueillons chaque nouveau membre lors d'un appel et vous aidons à faire vos premiers pas. La politique vous intéresse ? Découvrez [comment écrire à vos élus](/fr/representatives/). En savoir plus [sur nous](/fr/about/).
 
 ## Par vous-même, dès aujourd’hui
 

@@ -14,7 +14,7 @@ band:
   alt: "Des bénévoles vêtus de t-shirts orange PauseAI tiennent des affiches représentant une frise chronologique sur la place du Luxembourg, sous l'œil d'une caméra de télévision."
   caption: 'Notre première manifestation, Place du Luxembourg, à Bruxelles, le 21 septembre 2026.'
 machine_translated: true
-translated_from: 49ad78ae2d4c
+translated_from: 1eaec0c97863
 ---
 
 PauseAI Belgium est la section belge de [PauseAI](https://pauseai.info/about), un mouvement citoyen international qui demande une pause dans le développement des systèmes d’IA les plus puissants jusqu’à ce que l’on sache comment les rendre sûrs. Certains d’entre nous travaillent dans le domaine de l’IA, de la cybersécurité ou de la politique européenne ; beaucoup d’entre nous n’y travaillent pas. Personne n’est rémunéré.
@@ -86,4 +86,4 @@ Chaque membre s'implique en fonction de son temps disponible et de ses compéten
 
 ## Nous contacter
 
-Le moyen le plus simple de nous rejoindre est d'écrire à [alexandre@pauseai.info](mailto:alexandre@pauseai.info). Parlez-nous un peu de vous et de ce que vous aimeriez faire, et nous vous accueillerons lors d'un appel, vous ajouterons au groupe et vous aiderons à faire vos premiers pas. Vous pouvez également [vous inscrire en tant que bénévole chez PauseAI](https://pauseai.info/join) et choisir la Belgique.
+Le moyen le plus simple de nous rejoindre est d'écrire à [belgium@pauseai.info](mailto:belgium@pauseai.info). Parlez-nous un peu de vous et de ce que vous aimeriez faire, et nous vous accueillerons lors d'un appel, vous ajouterons au groupe et vous aiderons à faire vos premiers pas. Vous pouvez également [vous inscrire en tant que bénévole chez PauseAI](https://pauseai.info/join) et choisir la Belgique.

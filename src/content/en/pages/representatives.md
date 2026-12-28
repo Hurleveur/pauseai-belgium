@@ -133,7 +133,7 @@ _With WeMove Europe, 60,000 Europeans say AI should serve us, not tech billionai
 2. **Keep it short.** Say who you are and where you live, why you care, and one clear ask. Link to a source instead of pasting long arguments.
 3. **Speak their language.** A politician who works on security, the economy or workers' rights hears this best through that lens: security, Europe's independence from a handful of foreign companies, or jobs.
 4. **Follow up.** Replies often come after the second or third message. Stay polite and patient.
-5. **Tell us.** Forward the reply to [alexandre@pauseai.info](mailto:alexandre@pauseai.info). Knowing who answered, and how, lets us follow up together instead of sending the same politician five unrelated emails.
+5. **Tell us.** Forward the reply to [belgium@pauseai.info](mailto:belgium@pauseai.info). Knowing who answered, and how, lets us follow up together instead of sending the same politician five unrelated emails.
 
 ## Join the working group
 
@@ -141,4 +141,4 @@ A few of us coordinate this work: we track which politicians have been contacted
 
 No experience in politics is needed. If you can write a clear email, read a policy document, or know someone working in a parliament, you can help.
 
-Write to [alexandre@pauseai.info](mailto:alexandre@pauseai.info) and [sign up as a PauseAI member](https://pauseai.info/join), choosing Belgium. We will onboard you on a call and introduce you to the group.
+Write to [belgium@pauseai.info](mailto:belgium@pauseai.info) and [sign up as a PauseAI member](https://pauseai.info/join), choosing Belgium. We will onboard you on a call and introduce you to the group.
