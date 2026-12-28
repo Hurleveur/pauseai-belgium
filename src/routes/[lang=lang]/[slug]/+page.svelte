@@ -190,11 +190,13 @@
 		width: 100%;
 		aspect-ratio: 4 / 3;
 		object-fit: cover;
+		/* Faces sit in the upper part of these photos. */
+		object-position: 50% 10%;
 		border-radius: var(--radius-photo);
 	}
 	@media (min-width: 700px) {
 		.band img {
-			aspect-ratio: 21 / 9;
+			aspect-ratio: 2 / 1;
 		}
 	}
 	.band figcaption {
