@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { afterNavigate } from '$app/navigation';
 	import { page } from '$app/state';
 	import Logo from '#lib/Logo.svelte';
 	import { locales, localeNames, t } from '#lib/i18n.js';
@@ -13,6 +14,10 @@
 		{ href: `/${lang}/representatives/`, label: t(lang, 'nav_representatives') },
 		{ href: `/${lang}/about/`, label: t(lang, 'nav_about') }
 	]);
+
+	// The header outlives a page change, so an open menu would stay over the new page.
+	let menu: HTMLElement;
+	afterNavigate(() => menu.hidePopover?.());
 
 	// Same page in another language: swap the first path segment.
 	const switchTo = (l: string) => page.url.pathname.replace(/^\/[a-z]{2}\//, `/${l}/`);
@@ -38,40 +43,49 @@
 				>{lang === 'nl' ? 'België' : lang === 'fr' ? 'Belgique' : 'Belgium'}</span
 			>
 		</a>
-		<a class="join-top" href="/{lang}/join/">{t(lang, 'nav_join')}</a>
-		<nav aria-label="Main">
-			<ul>
-				{#each nav as item (item.href)}
-					<li>
-						<a href={item.href} aria-current={page.url.pathname === item.href ? 'page' : undefined}
-							>{item.label}</a
-						>
-					</li>
-				{/each}
-				<li class="join-item"><a class="join" href="/{lang}/join/">{t(lang, 'nav_join')}</a></li>
-			</ul>
-		</nav>
-		<div class="tools">
-			<ul class="langs" aria-label="Language">
-				{#each locales as l (l)}
-					<li>
-						<a
-							href={switchTo(l)}
-							hreflang={l}
-							lang={l}
-							aria-current={l === lang ? 'true' : undefined}
-							title={localeNames[l]}>{l.toUpperCase()}</a
-						>
-					</li>
-				{/each}
-			</ul>
-			<button class="theme" type="button" onclick={toggleTheme} title={t(lang, 'theme')}>
-				<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
-					<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2" />
-					<path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" />
-				</svg>
-				<span class="visually-hidden">{t(lang, 'theme')}</span>
-			</button>
+		<button class="burger" type="button" popovertarget="menu" aria-label="Menu">
+			<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+				<path class="bars" d="M3 6h18M3 12h18M3 18h18" />
+				<path class="cross" d="M5 5l14 14M19 5L5 19" />
+			</svg>
+		</button>
+		<!-- A native popover on narrow screens: it opens without JavaScript and closes on Escape or a tap outside. -->
+		<div class="menu" id="menu" popover bind:this={menu}>
+			<nav aria-label="Main">
+				<ul>
+					{#each nav as item (item.href)}
+						<li>
+							<a
+								href={item.href}
+								aria-current={page.url.pathname === item.href ? 'page' : undefined}>{item.label}</a
+							>
+						</li>
+					{/each}
+					<li><a class="join" href="/{lang}/join/">{t(lang, 'nav_join')}</a></li>
+				</ul>
+			</nav>
+			<div class="tools">
+				<ul class="langs" aria-label="Language">
+					{#each locales as l (l)}
+						<li>
+							<a
+								href={switchTo(l)}
+								hreflang={l}
+								lang={l}
+								aria-current={l === lang ? 'true' : undefined}
+								title={localeNames[l]}>{l.toUpperCase()}</a
+							>
+						</li>
+					{/each}
+				</ul>
+				<button class="theme" type="button" onclick={toggleTheme} title={t(lang, 'theme')}>
+					<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+						<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2" />
+						<path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" />
+					</svg>
+					<span class="visually-hidden">{t(lang, 'theme')}</span>
+				</button>
+			</div>
 		</div>
 	</div>
 </header>
@@ -165,7 +179,7 @@
 		color: var(--link);
 		font-weight: 700;
 	}
-	.join-top {
+	.burger {
 		display: none;
 	}
 	.langs {
@@ -212,42 +226,80 @@
 		font-size: 0.95rem;
 	}
 
-	@media (max-width: 1200px) {
+	@media (min-width: 1081px) {
+		.menu {
+			display: contents;
+			color: inherit;
+		}
+	}
+	@media (max-width: 1080px) {
 		.bar {
 			flex-wrap: wrap;
-			gap: 0.8rem 1rem;
+			gap: 1rem;
+			padding-block: 1rem;
 		}
-		nav {
-			order: 3;
-			width: 100%;
+		.burger {
+			display: grid;
+			place-items: center;
+			width: 2.75rem;
+			height: 2.75rem;
+			/* The icon, not its tap area, lines up with the page edge. */
+			margin-right: -0.55rem;
+			padding: 0;
+			border: 0;
+			border-radius: 8px;
+			background: none;
+			color: var(--text);
+			cursor: pointer;
+		}
+		.burger:hover {
+			background: var(--bg-raised);
+		}
+		.burger path {
+			fill: none;
+			stroke: currentColor;
+			stroke-width: 2.4;
+			stroke-linecap: round;
+		}
+		.burger .cross,
+		.bar:has(.menu:popover-open) .bars {
+			display: none;
+		}
+		.bar:has(.menu:popover-open) .cross {
+			display: inline;
+		}
+		.menu:popover-open {
+			position: absolute;
+			inset: 4.75rem 0 auto;
+			width: auto;
+			margin: 0;
+			padding: 0.5rem var(--gutter) 1.5rem;
+			border: 0;
+			border-block: 1px solid var(--line);
+			background: var(--bg);
+			color: var(--text);
+			box-shadow: 0 1.5rem 2rem -1rem rgb(0 0 0 / 0.35);
 		}
 		nav ul {
-			flex-wrap: wrap;
-			gap: 0 clamp(0.7rem, 3vw, 1.1rem);
+			display: block;
 		}
 		nav a {
 			display: block;
-			padding-block: 0.3rem;
-			font-size: clamp(0.875rem, 3.7vw, 1rem);
+			padding-block: 0.75rem;
+			border-bottom: 1px solid var(--line);
+			font-size: 1.15rem;
 		}
-		/* The menu takes its own row here: Join moves up beside the logo to stay prominent. */
-		.join-item {
-			display: none;
+		.tools {
+			justify-content: space-between;
+			margin-top: 1rem;
 		}
-		.join-top {
-			display: inline-flex;
-			align-items: center;
-			min-height: 2.5rem;
-			padding: 0 1rem;
-			border-radius: 999px;
-			box-shadow: inset 0 0 0 2px color-mix(in oklab, var(--orange) 60%, transparent);
-			color: var(--link);
-			font-weight: 700;
-			text-decoration: none;
-			white-space: nowrap;
+		.langs a {
+			padding: 0.6rem 0.9rem;
+			font-size: 1rem;
 		}
-		.join-top:hover {
-			box-shadow: inset 0 0 0 2px var(--orange);
+		.theme {
+			width: 2.75rem;
+			height: 2.75rem;
 		}
 	}
 </style>

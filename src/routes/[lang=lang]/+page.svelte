@@ -723,21 +723,9 @@
 			grid-template-columns: 1fr;
 		}
 	}
-	/* Below this width the site header, laid over the photo, can wrap to three rows (about 150px in French) and would touch the title. */
 	@media (max-width: 620px) {
 		.hero-inner {
-			padding-top: 11.5rem;
-		}
-	}
-	/* The header lies over the photo and grows by a row or two on the narrowest phones. */
-	@media (max-width: 389px) {
-		.hero-inner {
-			padding-top: 13.5rem;
-		}
-	}
-	@media (max-width: 340px) {
-		.hero-inner {
-			padding-top: 16.2rem;
+			padding-top: 7rem;
 		}
 	}
 </style>
