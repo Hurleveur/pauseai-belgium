@@ -141,4 +141,4 @@ A few of us coordinate this work: we track which politicians have been contacted
 
 No experience in politics is needed. If you can write a clear email, read a policy document, or know someone working in a parliament, you can help.
 
-Write to [belgium@pauseai.info](mailto:belgium@pauseai.info) and [sign up as a PauseAI member](https://pauseai.info/join), choosing Belgium. We will onboard you on a call and introduce you to the group.
+Write to [belgium@pauseai.info](mailto:belgium@pauseai.info) and [sign up as a PauseAI member](https://pauseai.info/join), choosing Belgium. Then join one of our [weekly online calls](https://luma.com/PauseAI.be) to meet the group.

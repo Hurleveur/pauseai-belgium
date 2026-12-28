@@ -5,7 +5,7 @@ aside:
   image: /images/demo-2026-09-21-speaker.jpg
   alt: 'A woman in a denim jacket speaks into a megaphone under a clear blue sky.'
   heading: Want to help?
-  body: No experience needed. Every new member gets a call to find a first step.
+  body: No experience needed. Join a weekly online call to meet us and find a first step.
   label: Join us
   href: /en/join/
 description: Who PauseAI Belgium is, how we work and what we have done so far.
@@ -64,7 +64,7 @@ Worried too? You do not need a background in AI to help: [see how you can join](
 ## What we have done
 
 - **21–23 February 2026:** [PauseCon](https://forum.effectivealtruism.org/posts/BpzBacaPFFnnAPdbK/one-year-of-pauseai-uk) came to Brussels: two days of training for PauseAI organisers from many countries, then a public conference in the European Parliament with Stuart Russell and Brando Benifei MEP, who steered the AI Act through Parliament as co-rapporteur.
-- **Since July 2026**, a call every week, open to all members.
+- **Since July 2026**, a call every week, open to everyone.
 - **Summer 2026:** we helped write to Members of the European Parliament about the OpenAI and Hugging Face incident, asking them to question the Commission on whether the AI Act covers it and to sign the [Statement on Superintelligence](https://superintelligence-statement.org/).
 - **5–7 September 2026:** some of us went to [PauseCon in London](https://luma.com/4be2eqz9), where chapters from many countries trained together and met British members of parliament.
 - **21 September 2026:** a [demonstration](https://luma.com/s8bbku99) of over 30 people in front of the European Parliament, as part of a PauseAI week of action across the world. Two journalists came.
@@ -73,15 +73,28 @@ Worried too? You do not need a background in AI to help: [see how you can join](
 ![Three volunteers wearing PauseAI sandwich boards in French at the climate march.](/images/climate-march-2026-10-11-boards.jpg)
 _Sandwich boards at the Climate March, Brussels, 11 October 2026. We handed out 750 flyers._
 
+## How our work leads to a pause
+
+Our goal is a global pause on the development of the most powerful AI systems, until we know how to build them safely and keep them under democratic control. [Our proposal](/en/proposal/) explains what that means. What we do as volunteers serves it in three ways:
+
+1. **Reaching new people**, with flyers, stands and demonstrations, so that more of Belgium knows what is at stake.
+2. **Helping them act.** Someone who is worried gets a first task, and later may lead a project of their own.
+3. **Turning that into political pressure**, because politicians move when enough of their voters ask them to.
+
+PauseAI describes the reasoning behind this in its [theory of change](https://pauseai.info/theory-of-change).
+
 ## How we are organised
 
-Everything is coordinated in a weekly online call and a group chat. Two working groups carry most of the work:
+**The country chapter** welcomes new members, coordinates the work and keeps in touch with PauseAI in other countries. It meets in a [weekly online call](https://luma.com/PauseAI.be), open to everyone for now. Between calls we use WhatsApp groups and email.
 
-- **MEPs and politicians**: writing to Belgian MEPs and members of parliament, and building a relationship with them over time. [How you can help](/en/representatives/).
-- **Events**: demonstrations, stands, [flyering](/en/flyers/), and a monthly in-person meetup we are starting on weekends.
+**Projects** are where the work happens, from writing to politicians to running events. [See our projects and how to help](/en/projects/).
+
+**New ideas** are brought to the weekly call, where you can find people to do them with. Not everything has to go through us: if an idea clearly fits the spirit of PauseAI, go ahead, and keep us informed.
+
+**Local groups** are the next step. We are planning a first one in Ghent, so that people there can meet in person and run their own events. To take part, or to start one in your own city, write to us. PauseAI has a [guide to local organising](https://pauseai.info/local-organizing).
 
 Each member does what fits their time and skills. Some come to one demonstration a year, others write emails every week, translate, take photos or keep our social media going.
 
 ## Get in touch
 
-The easiest way in is to write to [belgium@pauseai.info](mailto:belgium@pauseai.info). Tell us a little about yourself and what you would like to do, and we will welcome you on a call, add you to the group and help you take a first step. You can also [sign up as a PauseAI volunteer](https://pauseai.info/join) and choose Belgium.
+The easiest way in is to join a [weekly online call](https://luma.com/PauseAI.be). You can also write to [belgium@pauseai.info](mailto:belgium@pauseai.info) and tell us a little about yourself and what you would like to do, or [sign up as a PauseAI volunteer](https://pauseai.info/join) and choose Belgium.

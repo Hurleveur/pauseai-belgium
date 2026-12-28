@@ -6,7 +6,7 @@ actions:
     href: https://pauseai.info/join
   - label: Email us
     href: mailto:belgium@pauseai.info
-actions_note: 'The form is on pauseai.info: choose Belgium and we will get in touch. Every new member gets a call to find a first step.'
+actions_note: 'The form is on pauseai.info: choose Belgium and we will get in touch. You can also come straight to a weekly online call.'
 aside:
   image: /images/demo-2026-09-21-overview.jpg
   alt: Volunteers in orange PauseAI T-shirts hold timeline posters on Place du Luxembourg while a TV camera films.
@@ -25,10 +25,10 @@ PauseAI Belgium is one chapter for the whole country, working in Dutch, French a
 
 ## What we do
 
-- **Demonstrations.** Our [first](https://luma.com/s8bbku99) was on 21 September 2026 in front of the European Parliament. The next global PauseAI protest is on [5 December 2026](https://lu.ma/pauseai-dec26).
+- **Demonstrations.** Our [first](https://luma.com/s8bbku99) was on 21 September 2026 in front of the European Parliament. The next ones will be on [our calendar](https://luma.com/PauseAI.be).
 - **Flyering and outreach.** At the Brussels Climate March on 11 October 2026 we handed out 750 flyers. [Our flyers and posters](/en/flyers/) are free to print.
 - **Talking to decision makers.** We write to Belgian ministers, members of parliament and MEPs, and ask them to support an international treaty.
-- **Weekly calls** online for all members, and a monthly meetup in person that we are starting on weekends.
+- **Weekly calls** online, open to everyone, and a monthly meetup in person that we are starting on weekends.
 
 ![A grey-haired man in an orange PauseAI T-shirt speaks into a megaphone.](/images/demo-2026-09-21-megaphone.jpg)
 _Taking the megaphone on Place du Luxembourg._
@@ -36,10 +36,10 @@ _Taking the megaphone on Place du Luxembourg._
 ## How to start
 
 1. **Sign up** with the [PauseAI volunteer form](https://pauseai.info/join) and choose Belgium. We will contact you.
-2. **Come to an event.** Our events in Belgium are on [the PauseAI Belgium calendar](https://luma.com/PauseAI.be); protests and online events from all chapters are on [the PauseAI worldwide calendar](https://lu.ma/PauseAI). Organising an AI event in Belgium yourself? Submit it to [our calendar](https://luma.com/PauseAI.be) and we will add it.
+2. **Join a weekly call or come to an event.** Our calls and events in Belgium are on [the PauseAI Belgium calendar](https://luma.com/PauseAI.be); protests and online events from all chapters are on [the PauseAI worldwide calendar](https://lu.ma/PauseAI). Organising an AI event in Belgium yourself? Submit it to [our calendar](https://luma.com/PauseAI.be) and we will add it.
 3. **Follow us** on [Instagram](https://www.instagram.com/pauseaibelgium/).
 
-The quickest way in is to write to [belgium@pauseai.info](mailto:belgium@pauseai.info). Tell us a bit about yourself and what you would like to do: we onboard every new member on a call and help you take a first step. Interested in politics? See [how to write to your representatives](/en/representatives/). More [about us](/en/about/).
+Questions? Write to [belgium@pauseai.info](mailto:belgium@pauseai.info). To find something to do, see [our projects](/en/projects/). Interested in politics? See [how to write to your representatives](/en/representatives/). More [about us](/en/about/).
 
 ## On your own, today
 
