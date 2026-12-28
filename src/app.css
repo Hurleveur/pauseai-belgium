@@ -140,6 +140,10 @@ img {
 	background: var(--orange);
 	color: var(--on-orange);
 	font-weight: 700;
+	/* A long label can take two lines on a phone. */
+	line-height: 1.3;
+	text-align: center;
+	text-wrap: balance;
 	text-decoration: none;
 }
 .button:hover {

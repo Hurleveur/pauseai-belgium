@@ -667,7 +667,7 @@
 		/* Its edge lines up with the text of the sections above, not with the wider .wrap box. */
 		width: calc(100% - 2 * var(--gutter));
 		max-width: calc(1240px - 2 * var(--gutter));
-		padding: clamp(2rem, 5vw, 4rem);
+		padding: clamp(1.5rem, 5vw, 4rem);
 		/* A tint, not a slab: its button stays the one orange thing on screen. */
 		border: 1px solid color-mix(in oklab, var(--orange) 35%, transparent);
 		border-radius: calc(var(--radius-photo) * 2);
@@ -683,6 +683,7 @@
 		gap: 0.8rem;
 		max-width: none;
 		margin-bottom: 0;
+		font-size: 1em;
 	}
 
 	/* The title block is as tall as three full-size lines in every language, and the lead keeps room for its longest translation, so the title starts and ends at the same height. The width, in em, gives each title its line count at any window size. */
