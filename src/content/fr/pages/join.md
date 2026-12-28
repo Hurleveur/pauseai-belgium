@@ -6,7 +6,7 @@ actions:
     href: https://pauseai.info/join
   - label: Écrivez-nous par e-mail
     href: mailto:belgium@pauseai.info
-actions_note: 'Le formulaire se trouve sur pauseai.info : sélectionnez « Belgique » et nous vous contacterons. Chaque nouveau membre reçoit un appel afin de définir une première démarche.'
+actions_note: "Le formulaire se trouve sur pauseai.info : sélectionnez « Belgique » et nous vous contacterons. Vous pouvez également vous joindre directement à l'une de nos réunions hebdomadaires en ligne."
 aside:
   image: /images/demo-2026-09-21-overview.jpg
   alt: Des bénévoles vêtus de t-shirts orange PauseAI tiennent des affiches représentant une frise chronologique sur la place du Luxembourg, sous l'œil d'une caméra de télévision.
@@ -20,17 +20,17 @@ band:
   alt: "Une femme vêtue d'une veste en jean s'exprime dans un mégaphone sous un ciel bleu limpide."
   caption: 'Discours prononcés sur la place du Luxembourg, le 21 septembre 2026.'
 machine_translated: true
-translated_from: 12d215967c89
+translated_from: b0cb01b7fb9a
 ---
 
 PauseAI Belgium est une section couvrant l’ensemble du pays, qui travaille en néerlandais, en français et en anglais. Nous sommes pacifiques et non violents. Nous ne sommes pas contre l’IA : nous utilisons nous-mêmes des outils d’IA. Nous souhaitons uniquement une pause concernant les systèmes les plus puissants et les moins bien compris.
 
 ## Nos actions
 
-- **Manifestations.** Notre [première manifestation](https://luma.com/s8bbku99) a eu lieu le 21 septembre 2026 devant le Parlement européen. La prochaine manifestation mondiale de PauseAI aura lieu le 5 [décembre 2026](https://lu.ma/pauseai-dec26).
+- **Manifestations.** Notre [première](https://luma.com/s8bbku99) manifestation a eu lieu le 21 septembre 2026 devant le Parlement européen. Les prochaines seront indiquées dans [notre calendrier](https://luma.com/PauseAI.be).
 - **Distribution de tracts et actions de sensibilisation.** Lors de la Marche pour le climat de Bruxelles, le 11 octobre 2026, nous avons distribué 750 tracts. [Nos tracts et affiches](/fr/flyers/) peuvent être imprimés gratuitement.
 - **Nous dialoguons avec les décideurs.** Nous écrivons aux ministres belges, aux députés belges et aux députés européens pour leur demander de soutenir un traité international.
-- **Des réunions hebdomadaires** en ligne pour tous les membres, ainsi qu’une rencontre mensuelle en présentiel que nous commençons à organiser le week-end.
+- **Des appels hebdomadaires** en ligne, ouverts à tous, et une rencontre mensuelle en présentiel que nous organisons désormais le week-end.
 
 ![Un homme aux cheveux gris, vêtu d'un t-shirt orange PauseAI, s'exprime dans un mégaphone.](/images/demo-2026-09-21-megaphone.jpg)
 _Prendre le mégaphone sur la place du Luxembourg._
@@ -38,10 +38,10 @@ _Prendre le mégaphone sur la place du Luxembourg._
 ## Comment commencer
 
 1. **Inscrivez-vous** via le [formulaire de bénévolat de PauseAI](https://pauseai.info/join) et sélectionnez la Belgique. Nous vous contacterons.
-2. **Venez participer à un événement.** Nos événements en Belgique figurent sur [le calendrier de PauseAI Belgium](https://luma.com/PauseAI.be) ; les manifestations et les événements en ligne organisés par toutes les sections sont répertoriés sur [le calendrier mondial de PauseAI](https://lu.ma/PauseAI). Vous organisez vous-même un événement consacré à l'IA en Belgique ? Signalez-le-nous et nous l'ajouterons à [notre calendrier](https://luma.com/PauseAI.be).
+2. **Participez à une réunion hebdomadaire ou venez à un événement.** Nos réunions et événements en Belgique figurent sur [le calendrier de PauseAI Belgium](https://luma.com/PauseAI.be) ; les manifestations et les événements en ligne organisés par toutes les sections sont répertoriés sur [le calendrier mondial de PauseAI](https://lu.ma/PauseAI). Vous organisez vous-même un événement consacré à l'IA en Belgique ? Signalez-le-nous et nous l'ajouterons à [notre calendrier](https://luma.com/PauseAI.be).
 3. **Suivez-nous** sur [Instagram](https://www.instagram.com/pauseaibelgium/).
 
-Le moyen le plus rapide de nous rejoindre est d'écrire à [belgium@pauseai.info](mailto:belgium@pauseai.info). Parlez-nous un peu de vous et de ce que vous aimeriez faire : nous accueillons chaque nouveau membre lors d'un appel et vous aidons à faire vos premiers pas. La politique vous intéresse ? Découvrez [comment écrire à vos élus](/fr/representatives/). En savoir plus [sur nous](/fr/about/).
+Des questions ? Écrivez à [belgium@pauseai.info](mailto:belgium@pauseai.info). Pour trouver une activité, consultez [nos projets](/fr/projects/). La politique vous intéresse ? Découvrez [comment écrire à vos élus](/fr/representatives/). En savoir plus [sur nous](/fr/about/).
 
 ## Par vous-même, dès aujourd’hui
 

@@ -5,7 +5,7 @@ aside:
   image: /images/demo-2026-09-21-speaker.jpg
   alt: 'Een vrouw in een spijkerjasje spreekt onder een strakblauwe hemel door een megafoon.'
   heading: Wilt u helpen?
-  body: Ervaring is niet vereist. Elk nieuw lid wordt gebeld om een eerste stap te bepalen.
+  body: Ervaring is niet vereist. Neem deel aan een wekelijks online gesprek om ons te leren kennen en een eerste stap te zetten.
   label: Sluit u bij ons aan
   href: /nl/join/
 description: Wie PauseAI Belgium is, hoe wij te werk gaan en wat wij tot nu toe hebben gedaan.
@@ -14,7 +14,7 @@ band:
   alt: 'Vrijwilligers in oranje PauseAI-T-shirts houden tijdlijnposters vast op de Place du Luxembourg terwijl een tv-camera dit filmt.'
   caption: 'Onze eerste demonstratie, Place du Luxembourg, Brussel, 21 september 2026.'
 machine_translated: true
-translated_from: 1eaec0c97863
+translated_from: cc4566211a53
 ---
 
 PauseAI Belgium is de Belgische afdeling van [PauseAI](https://pauseai.info/about), een internationale grassrootsbeweging die oproept tot een pauze in de ontwikkeling van de krachtigste AI-systemen totdat wij weten hoe wij deze veilig kunnen maken. Sommigen van ons zijn werkzaam in de AI-sector, op het gebied van cyberbeveiliging of binnen het EU-beleid; velen van ons zijn dat niet. Niemand wordt hiervoor betaald.
@@ -66,7 +66,7 @@ Maakt u zich ook zorgen? U hoeft geen achtergrond in AI te hebben om te helpen: 
 ## Wat wij hebben gedaan
 
 - **21–23 februari 2026:** [PauseCon](https://forum.effectivealtruism.org/posts/BpzBacaPFFnnAPdbK/one-year-of-pauseai-uk) vond plaats in Brussel: twee dagen training voor PauseAI-organisatoren uit tal van landen, gevolgd door een openbare conferentie in het Europees Parlement met Stuart Russell en Europarlementariër Brando Benifei, die als mederapporteur de AI-wet door het Parlement heeft geloodst.
-- **Sinds juli 2026 vindt er** wekelijks een telefonische vergadering plaats, die openstaat voor alle leden.
+- **Sinds juli 2026 vindt er** wekelijks een telefonische vergadering plaats, die voor iedereen toegankelijk is.
 - **Zomer 2026:** wij hebben meegeholpen bij het opstellen van een brief aan de leden van het Europees Parlement over het incident met OpenAI en Hugging Face, waarin wij hen verzochten de Commissie te vragen of de AI-wet hierop van toepassing is en de [Verklaring over superintelligentie](https://superintelligence-statement.org/) te ondertekenen.
 - **5–7 september 2026:** een aantal van ons is naar [PauseCon in Londen](https://luma.com/4be2eqz9) geweest, waar afdelingen uit vele landen gezamenlijk een training hebben gevolgd en Britse parlementsleden hebben ontmoet.
 - **21 september 2026:** een [demonstratie](https://luma.com/s8bbku99) van meer dan 30 mensen voor het Europees Parlement, als onderdeel van een wereldwijde actieweek van PauseAI. Er waren twee journalisten aanwezig.
@@ -75,15 +75,28 @@ Maakt u zich ook zorgen? U hoeft geen achtergrond in AI te hebben om te helpen: 
 ![Drie vrijwilligers met sandwichborden van PauseAI in het Frans tijdens de klimaatmars.](/images/climate-march-2026-10-11-boards.jpg)
 _Bordjes tijdens de Klimaatmars in Brussel, 11 oktober 2026. Wij hebben 750 flyers uitgedeeld._
 
+## Hoe ons werk tot een pauze leidt
+
+Ons doel is een wereldwijde pauze in de ontwikkeling van de krachtigste AI-systemen, totdat wij weten hoe wij deze op een veilige manier kunnen bouwen en onder democratische controle kunnen houden. [In ons voorstel](/nl/proposal/) wordt uitgelegd wat dit inhoudt. Wat wij als vrijwilligers doen, draagt hier op drie manieren aan bij:
+
+1. **Wij bereiken nieuwe mensen** via flyers, stands en demonstraties, zodat meer Belgen beseffen wat er op het spel staat.
+2. **Wij helpen hen om actie te ondernemen.** Iemand die zich zorgen maakt, krijgt een eerste taak toegewezen en kan later wellicht een eigen project leiden.
+3. **Dit omzetten in politieke druk**, want politici komen in actie wanneer voldoende kiezers hen daarom vragen.
+
+PauseAI beschrijft de redenen hierachter in haar [veranderingstheorie](https://pauseai.info/theory-of-change).
+
 ## Hoe wij zijn georganiseerd
 
-De coördinatie vindt plaats via een wekelijks online overleg en een groepschat. Twee werkgroepen nemen het grootste deel van het werk voor hun rekening:
+**De nationale afdeling** verwelkomt nieuwe leden, coördineert de werkzaamheden en onderhoudt contacten met PauseAI in andere landen. Er wordt [wekelijks een onlinevergadering](https://luma.com/PauseAI.be) gehouden, die voorlopig voor iedereen toegankelijk is. Tussen de vergaderingen door maken wij gebruik van WhatsApp-groepen en e-mail.
 
-- **Leden van het Europees Parlement en politici**: brieven schrijven aan Belgische leden van het Europees Parlement en parlementsleden, en in de loop van de tijd een band met hen opbouwen. [Hoe u kunt helpen](/nl/representatives/).
-- **Evenementen**: demonstraties, stands, [het uitdelen van flyers](/nl/flyers/) en een maandelijkse bijeenkomst waar u persoonlijk aanwezig kunt zijn, die wij in het weekend gaan organiseren.
+**De projecten** vormen de kern van ons werk, van het schrijven van brieven aan politici tot het organiseren van evenementen. [Bekijk onze projecten en ontdek hoe u kunt helpen](/nl/projects/).
+
+Tijdens de wekelijkse vergadering worden **nieuwe ideeën** aangedragen, waar u mensen kunt vinden om deze samen met hen uit te voeren. Niet alles hoeft via ons te verlopen: als een idee duidelijk aansluit bij de geest van PauseAI, ga dan gerust uw gang en houd ons op de hoogte.
+
+**Lokale groepen** vormen de volgende stap. Wij zijn van plan een eerste groep in Gent op te richten, zodat mensen daar elkaar persoonlijk kunnen ontmoeten en hun eigen evenementen kunnen organiseren. Wilt u meedoen of een groep in uw eigen stad oprichten, neem dan contact met ons op. PauseAI heeft een [handleiding voor lokale organisatie](https://pauseai.info/local-organizing).
 
 Elk lid draagt bij op een manier die past bij zijn of haar beschikbare tijd en vaardigheden. Sommigen nemen één keer per jaar deel aan een demonstratie, anderen schrijven wekelijks e-mails, vertalen, maken foto’s of onderhouden onze sociale media.
 
 ## Neem contact op
 
-De eenvoudigste manier om mee te doen is door een e-mail te sturen naar [belgium@pauseai.info](mailto:belgium@pauseai.info). Vertel ons iets over uzelf en wat u graag zou willen doen, dan nodigen wij u uit voor een telefoongesprek, voegen wij u toe aan de groep en helpen wij u bij het zetten van een eerste stap. U kunt [zich ook aanmelden als PauseAI-vrijwilliger](https://pauseai.info/join) en daarbij België selecteren.
+De eenvoudigste manier om mee te doen is door deel te nemen aan een [wekelijks online gesprek](https://luma.com/PauseAI.be). U kunt ook een e-mail sturen naar [belgium@pauseai.info](mailto:belgium@pauseai.info) en ons iets over uzelf vertellen en wat u graag zou willen doen, of [u aanmelden als PauseAI-vrijwilliger](https://pauseai.info/join) en België selecteren.

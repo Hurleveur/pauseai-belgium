@@ -102,7 +102,7 @@ email:
             - body: 'Teken alstublieft eerst de Verklaring over superintelligentie (superintelligence-statement.org). Vervolgens verzoek ik u een motie in te dienen waarin de federale regering wordt verzocht een internationaal initiatief te steunen om de ontwikkeling van superintelligentie te verbieden totdat er wetenschappelijke overeenstemming bestaat dat dit op een veilige en beheersbare manier kan worden gerealiseerd.'
             - body: 'Ik verzoek u de Verklaring inzake superintelligentie (superintelligence-statement.org) te ondertekenen en uw steun te betuigen aan een resolutie waarin de federale regering wordt opgeroepen een internationale overeenkomst te ondersteunen die de ontwikkeling van superintelligentie verbiedt totdat er wetenschappelijke consensus bestaat dat dit op een veilige en beheersbare manier kan worden gerealiseerd.'
 machine_translated: true
-translated_from: 900dab26c1c2
+translated_from: f21f43227a6c
 ---
 
 ## Aan wie kunt u schrijven?
@@ -143,4 +143,4 @@ Een aantal van ons coördineert dit werk: wij houden bij met welke politici cont
 
 Ervaring in de politiek is niet vereist. Als u een duidelijke e-mail kunt schrijven, een beleidsdocument kunt lezen of iemand kent die in een parlement werkt, kunt u helpen.
 
-Stuur een e-mail naar [belgium@pauseai.info](mailto:belgium@pauseai.info) en [meld u aan als lid van PauseAI](https://pauseai.info/join), waarbij u België selecteert. Wij zullen u tijdens een telefoongesprek wegwijs maken en u aan de groep voorstellen.
+Stuur een e-mail naar [belgium@pauseai.info](mailto:belgium@pauseai.info) en [meld u aan als lid van PauseAI](https://pauseai.info/join), waarbij u België selecteert. Neem vervolgens deel aan een van onze [wekelijkse online bijeenkomsten](https://luma.com/PauseAI.be) om de groep te leren kennen.

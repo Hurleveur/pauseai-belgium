@@ -6,7 +6,7 @@ actions:
     href: https://pauseai.info/join
   - label: Stuur ons een e-mail
     href: mailto:belgium@pauseai.info
-actions_note: 'Het formulier vindt u op pauseai.info: kies voor België en wij nemen contact met u op. Elk nieuw lid wordt gebeld om een eerste stap te bespreken.'
+actions_note: 'Het formulier vindt u op pauseai.info: kies voor België en wij nemen contact met u op. U kunt ook direct deelnemen aan een wekelijks online gesprek.'
 aside:
   image: /images/demo-2026-09-21-overview.jpg
   alt: Vrijwilligers in oranje PauseAI-T-shirts houden tijdlijnposters vast op de Place du Luxembourg terwijl een tv-camera dit filmt.
@@ -20,17 +20,17 @@ band:
   alt: 'Een vrouw in een spijkerjasje spreekt onder een strakblauwe hemel door een megafoon.'
   caption: 'Toespraken op de Place du Luxembourg, 21 september 2026.'
 machine_translated: true
-translated_from: 12d215967c89
+translated_from: b0cb01b7fb9a
 ---
 
 PauseAI Belgium is één afdeling voor het hele land en werkt in het Nederlands, Frans en Engels. Wij zijn vreedzaam en geweldloos. Wij zijn niet tegen AI: wij maken zelf gebruik van AI-tools. Wij willen alleen een pauze voor de krachtigste en minst begrepen systemen.
 
 ## Wat wij doen
 
-- **Demonstraties.** Onze [eerste](https://luma.com/s8bbku99) vond plaats op 21 september 2026 voor het Europees Parlement. De volgende wereldwijde PauseAI-demonstratie vindt plaats op 5 [december 2026](https://lu.ma/pauseai-dec26).
+- **Demonstraties.** Onze [eerste](https://luma.com/s8bbku99) vond plaats op 21 september 2026 voor het Europees Parlement. De volgende staan op [onze agenda](https://luma.com/PauseAI.be).
 - **Flyeracties en voorlichting.** Tijdens de Klimaatmars in Brussel op 11 oktober 2026 hebben wij 750 flyers uitgedeeld. [Onze flyers en posters](/nl/flyers/) mogen gratis worden afgedrukt.
 - **In gesprek met besluitvormers.** Wij schrijven brieven aan Belgische ministers, parlementsleden en leden van het Europees Parlement en verzoeken hen een internationaal verdrag te steunen.
-- **Wekelijkse** online **vergaderingen** voor alle leden en een maandelijkse bijeenkomst in persoon, die wij vanaf nu in het weekend organiseren.
+- **Wekelijkse** online **bijeenkomsten**, die voor iedereen toegankelijk zijn, en een maandelijkse fysieke bijeenkomst die wij vanaf nu in het weekend organiseren.
 
 ![Een grijze man in een oranje PauseAI-T-shirt spreekt door een megafoon.](/images/demo-2026-09-21-megaphone.jpg)
 _Met de megafoon op de Place du Luxembourg._
@@ -38,10 +38,10 @@ _Met de megafoon op de Place du Luxembourg._
 ## Aan de slag
 
 1. **Meld u aan** via het [PauseAI-vrijwilligersformulier](https://pauseai.info/join) en kies voor België. Wij nemen dan contact met u op.
-2. **Kom naar een evenement.** Onze evenementen in België staan vermeld op [de kalender van PauseAI Belgium](https://luma.com/PauseAI.be); protesten en online-evenementen van alle afdelingen staan op [de wereldwijde kalender van PauseAI](https://lu.ma/PauseAI). Organiseert u zelf een AI-evenement in België? Meld het aan bij [onze kalender](https://luma.com/PauseAI.be) en wij zullen het toevoegen.
+2. **Neem deel aan een wekelijks telefoongesprek of kom naar een evenement.** Onze telefoongesprekken en evenementen in België staan vermeld op [de kalender van PauseAI Belgium](https://luma.com/PauseAI.be); protesten en online-evenementen van alle afdelingen staan vermeld op [de wereldwijde kalender van PauseAI](https://lu.ma/PauseAI). Organiseert u zelf een AI-evenement in België? Meld het aan bij [onze kalender](https://luma.com/PauseAI.be) en wij zullen het toevoegen.
 3. **Volg ons** op [Instagram](https://www.instagram.com/pauseaibelgium/).
 
-De snelste manier om lid te worden is door een e-mail te sturen naar [belgium@pauseai.info](mailto:belgium@pauseai.info). Vertel ons iets over uzelf en wat u graag zou willen doen: wij begeleiden elk nieuw lid tijdens een telefoongesprek en helpen u bij het zetten van de eerste stap. Bent u geïnteresseerd in politiek? Lees dan [hoe u uw volksvertegenwoordigers kunt aanschrijven](/nl/representatives/). Meer [over ons](/nl/about/).
+Heeft u vragen? Schrijf dan naar [belgium@pauseai.info](mailto:belgium@pauseai.info). Wilt u iets ondernemen? Bekijk dan [onze projecten](/nl/projects/). Bent u geïnteresseerd in politiek? Lees dan [hoe u uw volksvertegenwoordigers kunt aanschrijven](/nl/representatives/). Meer [over ons](/nl/about/).
 
 ## Op eigen initiatief, vandaag nog
 

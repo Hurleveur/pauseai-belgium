@@ -102,7 +102,7 @@ email:
             - body: 'Tout d’abord, veuillez signer la Déclaration sur la superintelligence (superintelligence-statement.org). Ensuite, je vous invite à présenter une résolution demandant au gouvernement fédéral de soutenir une initiative internationale visant à interdire le développement de la superintelligence jusqu’à ce qu’il soit scientifiquement établi qu’elle peut être mise en œuvre de manière sûre et contrôlable.'
             - body: 'Je vous invite à signer la Déclaration sur la superintelligence (superintelligence-statement.org) et à soutenir une résolution appelant le gouvernement fédéral à appuyer un accord international interdisant le développement de la superintelligence jusqu’à ce qu’un consensus scientifique s’établisse quant à la possibilité de la mettre en œuvre de manière sûre et contrôlée.'
 machine_translated: true
-translated_from: 900dab26c1c2
+translated_from: f21f43227a6c
 ---
 
 ## À qui écrire
@@ -143,4 +143,4 @@ Nous sommes quelques-uns à coordonner ce travail : nous recensons les responsab
 
 Aucune expérience en politique n'est requise. Si vous êtes capable de rédiger un e-mail clair, de lire un document politique ou si vous connaissez quelqu'un qui travaille au sein d'un parlement, vous pouvez apporter votre aide.
 
-Écrivez à [belgium@pauseai.info](mailto:belgium@pauseai.info) et [inscrivez-vous en tant que membre de PauseAI](https://pauseai.info/join), en sélectionnant la Belgique. Nous vous accueillerons lors d'un appel et vous présenterons le groupe.
+Écrivez à [belgium@pauseai.info](mailto:belgium@pauseai.info) et [inscrivez-vous en tant que membre de PauseAI](https://pauseai.info/join), en sélectionnant la Belgique. Participez ensuite à l'une de nos [réunions hebdomadaires en ligne](https://luma.com/PauseAI.be) pour faire connaissance avec le groupe.
