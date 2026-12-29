@@ -473,13 +473,6 @@
 			margin: 1.4rem 0 0;
 			padding-bottom: 0;
 		}
-		/* Two columns: the height goes to the email. */
-		.email .side-toc ul {
-			grid-template-columns: auto auto;
-			justify-content: start;
-			column-gap: 1.4rem;
-			font-size: 1.05rem;
-		}
 	}
 	/* No room for a useful strip of the photo beside the button and the list. */
 	@media (min-width: 1100px) and (max-height: 760px) {
@@ -502,6 +495,15 @@
 			flex: 0 1 auto;
 			min-height: 0;
 			max-height: none;
+		}
+	}
+	@media (min-width: 1100px) and (max-height: 800px) {
+		/* Two columns in a short window: the email needs the height. */
+		.email .side-toc ul {
+			grid-template-columns: auto auto;
+			justify-content: start;
+			column-gap: 1.4rem;
+			font-size: 1.05rem;
 		}
 	}
 	/* A sticky card taller than the window would hide its own button. */
