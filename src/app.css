@@ -255,6 +255,21 @@ img {
 .prose .voice details[open] summary:not(:focus-visible) + p {
 	margin-top: 1em;
 }
+/* The fold saves scrolling on a phone; wider screens show the whole quote. A browser without `::details-content` keeps the fold. */
+@supports selector(::details-content) {
+	@media (min-width: 700px) {
+		.prose .voice summary {
+			display: none;
+		}
+		.prose .voice details::details-content {
+			display: block;
+			content-visibility: visible;
+		}
+		.prose .voice details summary + p {
+			margin-top: 1em;
+		}
+	}
+}
 /* A photo in Markdown: `![alt](src)`, with an `_italic_` caption on the next line. */
 .prose p:has(> img) {
 	margin: 2em 0;
