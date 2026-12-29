@@ -172,7 +172,7 @@
 	}
 	@media (hover: hover) and (prefers-reduced-motion: no-preference) {
 		.brand:hover {
-			scale: 1.15;
+			scale: 1.07;
 		}
 		.theme:hover svg {
 			rotate: 180deg;
@@ -232,6 +232,13 @@
 		font-size: 0.85rem;
 		font-weight: 600;
 		text-decoration: none;
+		transition:
+			background 150ms ease-out,
+			color 150ms ease-out;
+	}
+	.langs a:hover {
+		background: var(--bg-hover);
+		color: var(--link);
 	}
 	.tools {
 		display: flex;
@@ -249,8 +256,8 @@
 		cursor: pointer;
 	}
 	.theme:hover {
-		color: var(--text);
-		background: var(--bg-raised);
+		color: var(--link);
+		background: var(--bg-hover);
 	}
 	.langs a[aria-current='true'] {
 		color: var(--text);
