@@ -161,7 +161,7 @@ img {
 		scale 200ms cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 .button:hover {
-	background: #ffb354;
+	background: #ffa940;
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
 	.button:not(.ghost):hover {
