@@ -256,7 +256,16 @@
 		<footer>{home.thoughts.author}</footer>
 	</blockquote>
 	{#if home.thoughts.link_href}
-		<a class="button ghost" href={home.thoughts.link_href}>{home.thoughts.link_label}</a>
+		<div class="why-joined">
+			{#if home.thoughts.faces?.length}
+				<div class="faces">
+					{#each home.thoughts.faces as face (face.image)}
+						<img src={face.image} alt="" width="320" height="320" loading="lazy" />
+					{/each}
+				</div>
+			{/if}
+			<a class="button ghost" href={home.thoughts.link_href}>{home.thoughts.link_label}</a>
+		</div>
 	{/if}
 </section>
 
@@ -609,8 +618,7 @@
 
 	.thoughts {
 		display: grid;
-		justify-items: start;
-		gap: 1.5rem;
+		gap: 1.8rem 4rem;
 	}
 	.thoughts blockquote {
 		margin: 0;
@@ -621,7 +629,13 @@
 		line-height: 1.15;
 		letter-spacing: -0.02em;
 	}
+	.thoughts blockquote p {
+		margin-bottom: 0.4em;
+	}
+	/* The mark hangs in the margin, so the lines of the quote start level. */
 	.thoughts blockquote p::before {
+		position: absolute;
+		translate: -100%;
 		content: '“';
 		color: var(--link);
 	}
@@ -635,6 +649,42 @@
 		font-size: 1rem;
 		letter-spacing: 0;
 		color: var(--muted);
+	}
+
+	.why-joined {
+		display: flex;
+		align-items: center;
+		gap: 1rem;
+	}
+	.faces {
+		display: flex;
+		flex: none;
+		gap: 0.6rem;
+	}
+	.faces img {
+		width: 4rem;
+		height: 4rem;
+		object-fit: cover;
+		border-radius: var(--radius-photo);
+	}
+	/* Beside the quote on a wide screen, larger, with the button under them. */
+	@media (min-width: 861px) {
+		.thoughts {
+			grid-template-columns: 1fr auto;
+			align-items: center;
+		}
+		.why-joined {
+			display: grid;
+			gap: 1.2rem;
+			width: 19rem;
+		}
+		.faces {
+			gap: 1rem;
+		}
+		.faces img {
+			width: 9rem;
+			height: 9rem;
+		}
 	}
 
 	.gallery ul {

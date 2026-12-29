@@ -201,8 +201,11 @@ gallery:
 thoughts:
   quote: In tijden van nood komt de mensheid samen. Wij moeten ervoor zorgen dat het niet te laat is.
   author: Een vrijwilliger van PauseAI België
-  link_label: Waarom wij ons bij deze groep hebben aangesloten
+  link_label: Waarom wij meedoen
   link_href: /nl/about/#why-we-joined
+  faces:
+    - image: /images/voice-alexandre-megaphone.jpg
+    - image: /images/voice-thomas.jpg
 join:
   heading: Maakt u zich zorgen over AI? U kunt het verschil maken.
   body: Wij zijn vrijwilligers uit heel België en communiceren in het Nederlands, Frans en Engels. Wij organiseren demonstraties, delen flyers uit, schrijven brieven aan politici en komen wekelijks bijeen. Ervaring is niet vereist.
@@ -211,5 +214,5 @@ join:
   link_label: Schrijf naar uw volksvertegenwoordigers
   link_href: /nl/representatives/
 machine_translated: true
-translated_from: 9067ff5e686e
+translated_from: 4430599e81d2
 ---

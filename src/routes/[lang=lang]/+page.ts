@@ -32,7 +32,13 @@ export type Home = {
 	points: Point[];
 	resources: Resource[];
 	gallery: Photo[];
-	thoughts: { quote: string; author: string; link_label: string; link_href?: string };
+	thoughts: {
+		quote: string;
+		author: string;
+		link_label: string;
+		link_href?: string;
+		faces?: { image: string }[];
+	};
 	join: {
 		heading: string;
 		body: string;

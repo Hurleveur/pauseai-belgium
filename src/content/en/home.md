@@ -203,6 +203,9 @@ thoughts:
   author: A PauseAI Belgium volunteer
   link_label: Why we joined
   link_href: /en/about/#why-we-joined
+  faces:
+    - image: /images/voice-alexandre-megaphone.jpg
+    - image: /images/voice-thomas.jpg
 join:
   heading: Worried about AI? You can make a difference.
   body: We are volunteers from all over Belgium, in Dutch, French and English. We demonstrate, hand out flyers, write to politicians and meet every week. No experience needed.

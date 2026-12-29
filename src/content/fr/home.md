@@ -201,8 +201,11 @@ gallery:
 thoughts:
   quote: En cas de besoin, l'humanité se mobilise. Il faut simplement veiller à ce qu'il ne soit pas trop tard.
   author: Un bénévole de PauseAI Belgium
-  link_label: Pourquoi nous avons rejoint ce mouvement
+  link_label: Pourquoi nous nous engageons
   link_href: /fr/about/#why-we-joined
+  faces:
+    - image: /images/voice-alexandre-megaphone.jpg
+    - image: /images/voice-thomas.jpg
 join:
   heading: L'IA vous inquiète ? Vous pouvez faire bouger les choses.
   body: Nous sommes des bénévoles venus de toute la Belgique, et nous communiquons en néerlandais, en français et en anglais. Nous organisons des manifestations, distribuons des tracts, écrivons aux responsables politiques et nous réunissons chaque semaine. Aucune expérience n'est requise.
@@ -211,5 +214,5 @@ join:
   link_label: Écrivez à vos élus
   link_href: /fr/representatives/
 machine_translated: true
-translated_from: 9067ff5e686e
+translated_from: 4430599e81d2
 ---

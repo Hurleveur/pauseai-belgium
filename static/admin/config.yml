@@ -98,6 +98,13 @@ collections:
               - { name: author, label: Author, widget: string, i18n: true }
               - { name: link_label, label: Link text, widget: string, i18n: true }
               - { name: link_href, label: Link, widget: string, required: false, i18n: true }
+              - name: faces
+                label: Portraits above the button
+                widget: list
+                required: false
+                i18n: duplicate
+                fields:
+                  - { name: image, label: Photo, widget: image, i18n: duplicate }
           - name: join
             label: Join block
             widget: object
