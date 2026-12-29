@@ -497,7 +497,7 @@
 			max-height: none;
 		}
 	}
-	@media (min-width: 1100px) and (max-height: 800px) {
+	@media (min-width: 1100px) and (max-height: 860px) {
 		/* Two columns in a short window: the email needs the height. */
 		.email .side-toc ul {
 			grid-template-columns: auto auto;
