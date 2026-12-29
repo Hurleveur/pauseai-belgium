@@ -208,7 +208,7 @@ thoughts:
       image: /images/voice-thomas.jpg
       quote: Je suis enseignant et père de deux jeunes. Je m’inquiète pour leur avenir dans un monde où l’intelligence artificielle me semble aujourd’hui représenter davantage une menace qu’une opportunité.
   link_label: Lire nos témoignages
-  link_href: /fr/about/#why-we-joined
+  link_href: /fr/join/#why-we-joined
 join:
   heading: L'IA vous inquiète ? Vous pouvez faire bouger les choses.
   body: Nous sommes des bénévoles venus de toute la Belgique, et nous communiquons en néerlandais, en français et en anglais. Nous organisons des manifestations, distribuons des tracts, écrivons aux responsables politiques et nous réunissons chaque semaine. Aucune expérience n'est requise.
@@ -217,5 +217,5 @@ join:
   link_label: Écrivez à vos élus
   link_href: /fr/representatives/
 machine_translated: true
-translated_from: d963c5f6050d
+translated_from: b1a08f08fb1c
 ---

@@ -208,7 +208,7 @@ thoughts:
       image: /images/voice-thomas.jpg
       quote: I am a teacher and the father of two young people. I worry about their future in a world where artificial intelligence currently seems to me to represent more of a threat than an opportunity.
   link_label: Read our stories
-  link_href: /en/about/#why-we-joined
+  link_href: /en/join/#why-we-joined
 join:
   heading: Worried about AI? You can make a difference.
   body: We are volunteers from all over Belgium, in Dutch, French and English. We demonstrate, hand out flyers, write to politicians and meet every week. No experience needed.

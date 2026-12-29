@@ -208,7 +208,7 @@ thoughts:
       image: /images/voice-thomas.jpg
       quote: Ik ben leraar en vader van twee jongeren. Ik maak me zorgen over hun toekomst in een wereld waarin artificiële intelligentie mij op dit moment eerder een bedreiging dan een kans lijkt.
   link_label: Lees onze verhalen
-  link_href: /nl/about/#why-we-joined
+  link_href: /nl/join/#why-we-joined
 join:
   heading: Maakt u zich zorgen over AI? U kunt het verschil maken.
   body: Wij zijn vrijwilligers uit heel België en communiceren in het Nederlands, Frans en Engels. Wij organiseren demonstraties, delen flyers uit, schrijven brieven aan politici en komen wekelijks bijeen. Ervaring is niet vereist.
@@ -217,5 +217,5 @@ join:
   link_label: Schrijf naar uw volksvertegenwoordigers
   link_href: /nl/representatives/
 machine_translated: true
-translated_from: d963c5f6050d
+translated_from: b1a08f08fb1c
 ---
