@@ -114,13 +114,28 @@
 				{/each}
 			</fieldset>
 			{#if mail}
-				<!-- A scrolling box must take focus so a keyboard can scroll it (WCAG 2.1.1). -->
-				<!-- svelte-ignore a11y_no_noninteractive_tabindex -->
-				<div class="email-text" bind:this={textBox} tabindex="0" lang={fallbackLang}>
-					<p class="email-subject" aria-live="polite">
-						{t(data.lang, 'email_subject')}: {mail.subject}
-					</p>
-					{#each mail.paragraphs as p, i (i)}<p>{p}</p>{/each}
+				<div class="email-box">
+					<div class="email-head">
+						<p class="email-subject" aria-live="polite" lang={fallbackLang}>
+							{t(data.lang, 'email_subject')}: {mail.subject}
+						</p>
+						<button
+							type="button"
+							class="reroll"
+							onclick={reroll}
+							aria-label={t(data.lang, 'email_reroll')}
+							title={t(data.lang, 'email_reroll')}
+						>
+							<svg viewBox="0 0 24 24" aria-hidden="true">
+								<path d="M20 12a8 8 0 1 1-2.35-5.65L20 8.7M20 3.7v5h-5" />
+							</svg>
+						</button>
+					</div>
+					<!-- A scrolling box must take focus so a keyboard can scroll it (WCAG 2.1.1). -->
+					<!-- svelte-ignore a11y_no_noninteractive_tabindex -->
+					<div class="email-text" bind:this={textBox} tabindex="0" lang={fallbackLang}>
+						{#each mail.paragraphs as p, i (i)}<p>{p}</p>{/each}
+					</div>
 				</div>
 				<p class="email-actions">
 					<a class="button" href={mailto(mail)} onclick={() => countClick('open')}
@@ -128,9 +143,6 @@
 					>
 					<button type="button" class="button ghost" onclick={copyEmail} aria-live="polite"
 						>{t(data.lang, copied ? 'email_copied' : 'email_copy')}</button
-					>
-					<button type="button" class="button ghost" onclick={reroll}
-						>{t(data.lang, 'email_reroll')}</button
 					>
 				</p>
 			{/if}
@@ -308,10 +320,8 @@
 		box-shadow: inset 0 0 0 2px var(--text);
 	}
 	.audience label:has(input:checked) {
-		background: var(--orange);
-		color: var(--on-orange);
 		font-weight: 700;
-		box-shadow: none;
+		box-shadow: inset 0 0 0 2px var(--text);
 	}
 	/* The radio itself is hidden but stays focusable; the pill shows the focus ring. */
 	.audience input {
@@ -325,21 +335,65 @@
 		outline: 3px solid var(--text);
 		outline-offset: 2px;
 	}
-	.email-text {
+	.email-box {
+		display: flex;
+		flex-direction: column;
 		/* The whole card, buttons included, fits a laptop screen on arrival. */
-		max-height: clamp(12rem, 100vh - 42rem, 22rem);
-		overflow-y: auto;
-		padding: 1rem 1.2rem;
+		max-height: clamp(15rem, 100vh - 38rem, 22rem);
+		overflow: hidden;
 		border: 1px solid var(--line);
 		border-radius: var(--radius-photo);
 		background: var(--bg);
 		font-size: 0.95rem;
+	}
+	.email-head {
+		display: flex;
+		align-items: start;
+		justify-content: space-between;
+		gap: 0.6rem;
+		flex: none;
+		padding: 0.6rem 0.6rem 0.6rem 1.2rem;
+		border-bottom: 1px solid var(--line);
+	}
+	.reroll {
+		flex: none;
+		display: grid;
+		place-items: center;
+		width: 2.4rem;
+		height: 2.4rem;
+		padding: 0;
+		border: 0;
+		border-radius: 999px;
+		background: none;
+		color: var(--muted);
+		cursor: pointer;
+	}
+	.reroll:hover {
+		background: var(--bg-raised);
+		color: var(--text);
+	}
+	.reroll svg {
+		width: 1.25rem;
+		fill: none;
+		stroke: currentColor;
+		stroke-width: 2;
+		stroke-linecap: round;
+		stroke-linejoin: round;
+	}
+	.email-text {
+		min-height: 0;
+		overflow-y: auto;
+		padding: 0.8rem 1.2rem;
 	}
 	.email-text p {
 		margin: 0 0 0.8em;
 		white-space: pre-line;
 	}
 	.email-subject {
+		margin: 0;
+		/* Level with the icon beside it. */
+		padding-block: 0.4rem;
+		line-height: 1.5;
 		font-weight: 700;
 	}
 	.email-actions {
@@ -419,11 +473,12 @@
 			margin: 1.4rem 0 0;
 			padding-bottom: 0;
 		}
-		/* Side by side where they fit: the height goes to the email. */
+		/* Two columns: the height goes to the email. */
 		.email .side-toc ul {
-			display: flex;
-			flex-wrap: wrap;
-			column-gap: 1.4rem;
+			grid-template-columns: auto auto;
+			justify-content: start;
+			column-gap: 1.6rem;
+			font-size: 1rem;
 		}
 	}
 	/* No room for a useful strip of the photo beside the button and the list. */
@@ -443,7 +498,7 @@
 		.email > * {
 			flex: none;
 		}
-		.email .email-text {
+		.email .email-box {
 			flex: 0 1 auto;
 			min-height: 0;
 			max-height: 22rem;

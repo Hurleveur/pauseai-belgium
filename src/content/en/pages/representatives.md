@@ -4,7 +4,7 @@ lead: Belgian politicians at every level, from your regional parliament to the E
 description: How to write to Belgian members of the European, federal and regional parliaments about the risks of advanced AI, with an example email.
 email:
   heading: An example email to start from
-  body: 'Choose who you are writing to, then open the email in your email app and make it your own. Each version is put together from different wordings, and a personal email from a voter carries far more weight than a copied one, so rewrite at least the part in brackets.'
+  body: 'Make it your own: a personal email carries far more weight than a copied one. Rewrite at least the part in brackets.'
   slots:
     - key: greeting
       variants:

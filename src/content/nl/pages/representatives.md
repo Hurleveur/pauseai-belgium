@@ -3,8 +3,8 @@ title: "Schrijf naar uw volks\u00ADvertegen\u00ADwoordigers"
 lead: Belgische politici op elk niveau, van uw regionaal parlement tot het Europees Parlement, krijgen zelden reacties van kiezers over AI. Een kort persoonlijk e-mailtje is al voldoende om een begin te maken.
 description: Hoe u Belgische leden van het Europees Parlement, het federaal parlement en de gewestparlementen kunt aanschrijven over de risico’s van geavanceerde AI, met een voorbeeld van een e-mail.
 email:
-  heading: Een voorbeeld van een e-mail om mee te beginnen
-  body: 'Kies aan wie u schrijft, open vervolgens de e-mail in uw e-mailprogramma en pas deze aan uw eigen situatie aan. Elke versie is samengesteld uit verschillende formuleringen, en een persoonlijke e-mail van een kiezer heeft veel meer gewicht dan een gekopieerde e-mail; herschrijf daarom ten minste het gedeelte tussen haakjes.'
+  heading: Een voorbeeldmail om mee te beginnen
+  body: 'Maak er uw eigen e-mail van: een persoonlijke e-mail weegt veel zwaarder dan een gekopieerde. Herschrijf ten minste het gedeelte tussen vierkante haken.'
   slots:
     - key: greeting
       variants:
@@ -102,7 +102,7 @@ email:
             - body: 'Teken alstublieft eerst de Verklaring over superintelligentie (superintelligence-statement.org). Vervolgens verzoek ik u een motie in te dienen waarin de federale regering wordt verzocht een internationaal initiatief te steunen om de ontwikkeling van superintelligentie te verbieden totdat er wetenschappelijke overeenstemming bestaat dat dit op een veilige en beheersbare manier kan worden gerealiseerd.'
             - body: 'Ik verzoek u de Verklaring inzake superintelligentie (superintelligence-statement.org) te ondertekenen en uw steun te betuigen aan een resolutie waarin de federale regering wordt opgeroepen een internationale overeenkomst te ondersteunen die de ontwikkeling van superintelligentie verbiedt totdat er wetenschappelijke consensus bestaat dat dit op een veilige en beheersbare manier kan worden gerealiseerd.'
 machine_translated: true
-translated_from: f21f43227a6c
+translated_from: 82db0c616f98
 ---
 
 ## Aan wie kunt u schrijven?

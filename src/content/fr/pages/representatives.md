@@ -4,7 +4,7 @@ lead: Les responsables politiques belges, à tous les niveaux, du parlement rég
 description: Comment écrire aux députés belges du Parlement européen, du Parlement fédéral et des parlements régionaux au sujet des risques liés à l'IA avancée, avec un exemple d'e-mail.
 email:
   heading: Un exemple d'e-mail pour commencer
-  body: "Choisissez le destinataire de votre message, puis ouvrez l'e-mail dans votre application de messagerie et personnalisez-le. Chaque version est composée de formulations différentes, et un e-mail personnel envoyé par un électeur a bien plus de poids qu'un message copié-collé ; veillez donc à réécrire au moins la partie entre parenthèses."
+  body: "Personnalisez-le : un e-mail personnel a bien plus de poids qu'un message copié-collé. Réécrivez au moins la partie entre crochets."
   slots:
     - key: greeting
       variants:
@@ -102,7 +102,7 @@ email:
             - body: 'Tout d’abord, veuillez signer la Déclaration sur la superintelligence (superintelligence-statement.org). Ensuite, je vous invite à présenter une résolution demandant au gouvernement fédéral de soutenir une initiative internationale visant à interdire le développement de la superintelligence jusqu’à ce qu’il soit scientifiquement établi qu’elle peut être mise en œuvre de manière sûre et contrôlable.'
             - body: 'Je vous invite à signer la Déclaration sur la superintelligence (superintelligence-statement.org) et à soutenir une résolution appelant le gouvernement fédéral à appuyer un accord international interdisant le développement de la superintelligence jusqu’à ce qu’un consensus scientifique s’établisse quant à la possibilité de la mettre en œuvre de manière sûre et contrôlée.'
 machine_translated: true
-translated_from: f21f43227a6c
+translated_from: 82db0c616f98
 ---
 
 ## À qui écrire
