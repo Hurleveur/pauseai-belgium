@@ -477,8 +477,8 @@
 		.email .side-toc ul {
 			grid-template-columns: auto auto;
 			justify-content: start;
-			column-gap: 1.6rem;
-			font-size: 1rem;
+			column-gap: 1.4rem;
+			font-size: 1.05rem;
 		}
 	}
 	/* No room for a useful strip of the photo beside the button and the list. */
@@ -487,7 +487,7 @@
 			display: none;
 		}
 	}
-	/* Same for the example email, which scrolls in its own box. */
+	/* The example email takes the height that is left, and scrolls in its own box if it needs more. */
 	@media (min-width: 1100px) and (min-height: 721px) {
 		.email {
 			display: flex;
@@ -501,7 +501,7 @@
 		.email .email-box {
 			flex: 0 1 auto;
 			min-height: 0;
-			max-height: 22rem;
+			max-height: none;
 		}
 	}
 	/* A sticky card taller than the window would hide its own button. */
