@@ -208,14 +208,62 @@ img {
 	font-size: 0.875rem;
 	font-weight: 700;
 }
-@media (max-width: 480px) {
+.prose .voice summary {
+	width: fit-content;
+	padding-block: 0.6em;
+	color: var(--link);
+	font-weight: 700;
+	cursor: pointer;
+}
+/* Opened, the quote reads on without a break; a keyboard user keeps the control to close it. */
+.prose .voice details[open] summary:not(:focus-visible) {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	overflow: hidden;
+	clip-path: inset(50%);
+}
+/* On a phone the portrait and name share a row above the text, which gets the full width. */
+@media (max-width: 600px) {
 	.prose .voice {
 		grid-template-columns: 4rem 1fr;
-		column-gap: 0.9rem;
+		gap: 0.8rem 0.9rem;
+		align-items: center;
 	}
 	.prose .voice img {
+		grid-row: 1;
 		width: 4rem;
 		height: 4rem;
+	}
+	.prose .voice figcaption {
+		grid-area: 1 / 2;
+		margin: 0;
+		padding: 0;
+		font-size: 1rem;
+	}
+	.prose .voice blockquote {
+		grid-column: 1 / -1;
+		padding: 0;
+		border: 0;
+	}
+	.prose .voice blockquote > p {
+		margin-bottom: 0;
+	}
+	.prose .voice details[open] summary:not(:focus-visible) + p {
+		margin-top: 1em;
+	}
+}
+/* With room to spare the whole quote shows; a browser without ::details-content keeps "Read more". */
+@media (min-width: 601px) {
+	@supports selector(::details-content) {
+		.prose .voice summary {
+			display: none;
+		}
+		.prose .voice details::details-content {
+			display: block;
+			content-visibility: visible;
+		}
 	}
 }
 /* A photo in Markdown: `![alt](src)`, with an `_italic_` caption on the next line. */

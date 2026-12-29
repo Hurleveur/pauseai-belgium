@@ -27,8 +27,16 @@ People come to PauseAI Belgium for different reasons. Here are two of them:
 <img src="/images/voice-alexandre-megaphone.jpg" alt="" width="320" height="320" />
 <blockquote>
 
-I am fascinated by AI. I experimented with it in a small lab, and with my master’s in cybersecurity it was only a matter of time before I saw how dangerous it can be in the wrong hands. It is moving so fast that when its builders warn of the danger, some call it a marketing stunt and others are too stunned to act, while the software the world runs on is already under pressure. I joined PauseAI to share what I have seen, because I believe citizens can still shape the future.
+I am fascinated by AI. I experimented with it in a small lab, and with my master’s in cybersecurity it was only a matter of time before I saw how dangerous it can be in the wrong hands.
 
+<details>
+<summary>
+Read more
+</summary>
+
+It is moving so fast that when its builders warn of the danger, some call it a marketing stunt and others are too stunned to act, while the software the world runs on is already under pressure. I joined PauseAI to share what I have seen, because I believe citizens can still shape the future.
+
+</details>
 </blockquote>
 <figcaption>Alexandre</figcaption>
 </figure>
@@ -39,10 +47,16 @@ I am fascinated by AI. I experimented with it in a small lab, and with my master
 
 I am a teacher and the father of two young people. I worry about their future in a world where artificial intelligence currently seems to me to represent more of a threat than an opportunity.
 
+<details>
+<summary>
+Read more
+</summary>
+
 I believe it is urgent to ensure that the development and use of this technology are guided by responsible, humanist and democratic values.
 
 Rather than standing by or simply voicing my concerns, I have chosen to join PauseAI and contribute in my own small way.
 
+</details>
 </blockquote>
 <figcaption>Thomas</figcaption>
 </figure>
