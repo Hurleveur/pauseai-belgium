@@ -13,6 +13,9 @@
 	// Longer titles get more, smaller lines: 39 characters take 3, 66 take 4.
 	const titleLines = $derived(Math.round(Math.sqrt(home.hero.heading.length / 4)));
 
+	// One line for the question, one for the answer; French puts a space before "?", which must not break.
+	const joinTitle = $derived(home.join.heading.replace(' ?', '\u00A0?').match(/[^?]+\??/g));
+
 	// A row with copies of its cards on each side loops: it starts on the real cards, and once
 	// scrolling stops inside a copy it jumps to the same place among the real ones. Copies are
 	// added after load, so search engines and readers without JavaScript get each card once.
@@ -281,14 +284,18 @@
 {/if}
 
 <section class="wrap join">
-	<h2>{home.join.heading}</h2>
-	<p>{home.join.body}</p>
-	<p class="join-actions">
-		<a class="button" href={home.join.cta_href}>{home.join.cta_label}</a>
-		{#if home.join.link_href}
-			<a class="button ghost" href={home.join.link_href}>{home.join.link_label}</a>
-		{/if}
-	</p>
+	<h2>
+		{#each joinTitle as sentence (sentence)}<span>{sentence}</span>{' '}{/each}
+	</h2>
+	<div>
+		<p>{home.join.body}</p>
+		<p class="join-actions">
+			<a class="button" href={home.join.cta_href}>{home.join.cta_label}</a>
+			{#if home.join.link_href}
+				<a class="button ghost" href={home.join.link_href}>{home.join.link_label}</a>
+			{/if}
+		</p>
+	</div>
 </section>
 
 <style>
@@ -685,25 +692,31 @@
 		font-size: 0.875rem;
 	}
 
+	/* The closing call sits on the page itself: a large title on the left, what to do about it on the right. */
 	.join {
-		/* Its edge lines up with the text of the sections above, not with the wider .wrap box. */
-		width: calc(100% - 2 * var(--gutter));
-		max-width: calc(1240px - 2 * var(--gutter));
-		padding: clamp(1.5rem, 5vw, 4rem);
-		/* A tint, not a slab: its button stays the one orange thing on screen. */
-		border: 1px solid color-mix(in oklab, var(--orange) 35%, transparent);
-		border-radius: calc(var(--radius-photo) * 2);
-		background: color-mix(in oklab, var(--orange) 6%, var(--bg-raised));
+		display: grid;
+		grid-template-columns: 1.15fr 1fr;
+		align-items: center;
+		gap: 1.5rem clamp(2rem, 5vw, 5rem);
+	}
+	.join h2 {
+		margin: 0;
+		font-size: clamp(2.2rem, 4vw, 3.4rem);
+		line-height: 1.05;
+	}
+	.join h2 span {
+		display: block;
+		text-wrap: balance;
 	}
 	.join p {
 		max-width: 50ch;
+		margin-top: 0;
 		font-size: 1.15em;
 	}
 	.join .join-actions {
 		display: flex;
 		flex-wrap: wrap;
 		gap: 0.8rem;
-		max-width: none;
 		margin-bottom: 0;
 		font-size: 1em;
 	}
@@ -742,7 +755,8 @@
 		.row-arrow {
 			display: none;
 		}
-		.news {
+		.news,
+		.join {
 			grid-template-columns: 1fr;
 		}
 	}
