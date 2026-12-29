@@ -64,6 +64,15 @@
 	{#if data.meta.description}<meta name="description" content={data.meta.description} />{/if}
 </svelte:head>
 
+{#snippet contents(id: string, kind: string)}
+	<nav class={kind} aria-labelledby={id} lang={fallbackLang}>
+		<h2 {id}>{t(data.lang, 'toc')}</h2>
+		<ul>
+			{#each toc as item (item.id)}<li><a href="#{item.id}">{item.text}</a></li>{/each}
+		</ul>
+	</nav>
+{/snippet}
+
 <article class={['wrap page', (email || aside) && 'with-side']}>
 	{#if data.fallback}
 		<p class="notice" lang="en">{t(data.lang, 'untranslated')}</p>
@@ -81,14 +90,7 @@
 			{#if data.meta.actions_note}<p class="actions-note">{data.meta.actions_note}</p>{/if}
 		{/if}
 	</header>
-	{#if toc.length}
-		<nav class="toc" aria-labelledby="toc-title" lang={fallbackLang}>
-			<h2 id="toc-title">{t(data.lang, 'toc')}</h2>
-			<ul>
-				{#each toc as item (item.id)}<li><a href="#{item.id}">{item.text}</a></li>{/each}
-			</ul>
-		</nav>
-	{/if}
+	{#if toc.length}{@render contents('toc-title', 'toc')}{/if}
 	<!-- Between the introduction and the text on a phone; beside both on a wide screen. -->
 	{#if email}
 		<aside class="side email" aria-labelledby="email-title">
@@ -145,6 +147,8 @@
 				<p>{aside.body}</p>
 				<a class="button" href={aside.href}>{aside.label}</a>
 			</div>
+			<!-- On a wide screen the list follows the reader here, and the one above the text is hidden. -->
+			{#if toc.length}{@render contents('side-toc-title', 'toc side-toc')}{/if}
 		</aside>
 	{/if}
 </article>
@@ -226,6 +230,9 @@
 	}
 	.toc a:hover {
 		text-decoration-color: var(--orange);
+	}
+	.side-toc {
+		display: none;
 	}
 	/* Same tint as the home page's join box: the page's call to action. */
 	.side {
@@ -369,14 +376,51 @@
 			top: 2rem;
 			margin-block: 0;
 		}
+		.with-side:has(.side-toc) > .toc {
+			display: none;
+		}
+		/* The photo gives up height first, so the button and the whole list stay in the window. */
+		.next {
+			display: flex;
+			flex-direction: column;
+			max-height: calc(100vh - 4rem);
+		}
 		.next img {
 			display: block;
+			flex: 0 1 auto;
+			min-height: 0;
+		}
+		.next-text,
+		.side-toc {
+			flex: none;
+		}
+		.side-toc {
+			display: block;
+			margin: 0 clamp(1.2rem, 3vw, 2rem);
+			padding-block: 1.2rem 1.6rem;
+			border-top: 1px solid var(--line);
+			font-size: 0.95rem;
+		}
+		.next .side-toc h2 {
+			font-size: 0.95rem;
+		}
+	}
+	/* No room for a useful strip of the photo beside the button and the list. */
+	@media (min-width: 1100px) and (max-height: 760px) {
+		.next:has(.side-toc) img {
+			display: none;
 		}
 	}
 	/* A sticky card taller than the window would hide its own button. */
 	@media (min-width: 1100px) and (max-height: 720px) {
+		.with-side .side:not(:has(.side-toc)) {
+			position: static;
+		}
+	}
+	@media (min-width: 1100px) and (max-height: 640px) {
 		.with-side .side {
 			position: static;
+			max-height: none;
 		}
 	}
 	.notice {
