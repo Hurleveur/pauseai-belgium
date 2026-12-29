@@ -91,7 +91,8 @@
 		{/if}
 	</header>
 	{#if toc.length}{@render contents('toc-title', 'toc')}{/if}
-	<!-- Between the introduction and the text on a phone; beside both on a wide screen. -->
+	<!-- Between the introduction and the text on a phone; beside both on a wide screen,
+	     where the list follows the reader inside the card and the one above the text is hidden. -->
 	{#if email}
 		<aside class="side email" aria-labelledby="email-title">
 			<!-- Its text is the English one on an untranslated page; its buttons are not. -->
@@ -133,6 +134,7 @@
 					>
 				</p>
 			{/if}
+			{#if toc.length}{@render contents('side-toc-title', 'toc side-toc')}{/if}
 		</aside>
 	{/if}
 	<div class="prose" lang={fallbackLang}>
@@ -147,7 +149,6 @@
 				<p>{aside.body}</p>
 				<a class="button" href={aside.href}>{aside.label}</a>
 			</div>
-			<!-- On a wide screen the list follows the reader here, and the one above the text is hidden. -->
 			{#if toc.length}{@render contents('side-toc-title', 'toc side-toc')}{/if}
 		</aside>
 	{/if}
@@ -162,7 +163,7 @@
 
 <style>
 	.page {
-		padding-top: clamp(1.5rem, 7vw, 6rem);
+		padding-top: clamp(1.5rem, 3vw, 2.5rem);
 	}
 	header {
 		margin-bottom: 2.5rem;
@@ -170,6 +171,8 @@
 	header h1 {
 		max-width: 16ch;
 		font-size: clamp(2.4rem, 5vw, 4.2rem);
+		/* A word wider than a phone; a soft hyphen in the title picks where it breaks. */
+		overflow-wrap: break-word;
 	}
 	.lead {
 		font-size: 1.25em;
@@ -353,6 +356,7 @@
 		border: 0;
 		font: inherit;
 		font-weight: 700;
+		line-height: 1.3;
 		cursor: pointer;
 	}
 	/* The card fills the column beside the title and the text, and stays in view while reading. */
@@ -397,12 +401,29 @@
 		.side-toc {
 			display: block;
 			margin: 0 clamp(1.2rem, 3vw, 2rem);
-			padding-block: 1.2rem 1.6rem;
+			padding-block: 1rem 1.4rem;
 			border-top: 1px solid var(--line);
-			font-size: 0.95rem;
+			font-size: 1.15rem;
+			line-height: 1.3;
 		}
-		.next .side-toc h2 {
-			font-size: 0.95rem;
+		.side .side-toc h2 {
+			font-size: 1.05rem;
+		}
+		.next:has(.side-toc) .next-text {
+			padding-block: 1.4rem;
+		}
+		.next:has(.side-toc) p {
+			margin-bottom: 1rem;
+		}
+		.email .side-toc {
+			margin: 1.4rem 0 0;
+			padding-bottom: 0;
+		}
+		/* Side by side where they fit: the height goes to the email. */
+		.email .side-toc ul {
+			display: flex;
+			flex-wrap: wrap;
+			column-gap: 1.4rem;
 		}
 	}
 	/* No room for a useful strip of the photo beside the button and the list. */
@@ -411,8 +432,26 @@
 			display: none;
 		}
 	}
+	/* Same for the example email, which scrolls in its own box. */
+	@media (min-width: 1100px) and (min-height: 721px) {
+		.email {
+			display: flex;
+			flex-direction: column;
+			max-height: calc(100vh - 4rem);
+			padding-block: 1.4rem;
+		}
+		.email > * {
+			flex: none;
+		}
+		.email .email-text {
+			flex: 0 1 auto;
+			min-height: 0;
+			max-height: 22rem;
+		}
+	}
 	/* A sticky card taller than the window would hide its own button. */
 	@media (min-width: 1100px) and (max-height: 720px) {
+		.with-side .email,
 		.with-side .side:not(:has(.side-toc)) {
 			position: static;
 		}
