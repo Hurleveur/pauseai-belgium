@@ -19,6 +19,9 @@
 	let menu: HTMLElement;
 	afterNavigate(() => menu.hidePopover?.());
 
+	// Once the page moves under the header, it needs a background and an edge.
+	let scrolled = $state(false);
+
 	// Same page in another language: swap the first path segment.
 	const switchTo = (l: string) => page.url.pathname.replace(/^\/[a-z]{2}\//, `/${l}/`);
 
@@ -33,9 +36,11 @@
 	}
 </script>
 
+<svelte:window onscroll={() => (scrolled = scrollY > 8)} />
+
 <a class="skip visually-hidden" href="#main">{t(lang, 'skip')}</a>
 
-<header class="site-header" class:overlay={page.route.id === '/[lang=lang]'}>
+<header class={['site-header', { overlay: page.route.id === '/[lang=lang]', scrolled }]}>
 	<div class="wrap bar">
 		<a class="brand" href="/{lang}/">
 			<span class="mark"><Logo label="PauseAI" /></span>
@@ -119,20 +124,40 @@
 		color: var(--on-orange);
 	}
 
+	/* Stays at the top. The first bit of scrolling takes its spare padding out of the window, so it is slim while reading. */
 	.site-header {
-		position: relative;
+		--spare: 0.7rem;
+		position: sticky;
+		top: calc(-1 * var(--spare));
 		z-index: 5;
+		height: calc(var(--header) + var(--spare));
+		padding-top: var(--spare);
+		background: var(--bg);
+		transition:
+			background 200ms ease-out,
+			box-shadow 200ms ease-out;
 	}
-	/* Only the home page has a photo to show through the header. */
+	.site-header.scrolled {
+		box-shadow: 0 1px 0 var(--line);
+	}
+	/* Only the home page has a photo, which starts behind the header and shows through until the page scrolls. */
 	.site-header.overlay {
-		position: absolute;
-		inset: 0 0 auto;
+		margin-bottom: calc(-1 * (var(--header) + var(--spare)));
+	}
+	.site-header.overlay:not(.scrolled, :has(:popover-open)) {
+		background: transparent;
+	}
+	/* Nothing would give it a background. */
+	@media (scripting: none) {
+		.site-header.overlay {
+			position: relative;
+		}
 	}
 	.bar {
 		display: flex;
 		align-items: center;
 		gap: 1.5rem;
-		padding-block: 1.4rem;
+		height: var(--header);
 	}
 	.brand {
 		display: flex;
@@ -141,6 +166,20 @@
 		color: var(--text);
 		text-decoration: none;
 		margin-right: auto;
+		transform-origin: left center;
+		/* Overshoots a little, then settles. */
+		transition: scale 300ms cubic-bezier(0.34, 1.56, 0.64, 1);
+	}
+	@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+		.brand:hover {
+			scale: 1.15;
+		}
+		.theme:hover svg {
+			rotate: 180deg;
+		}
+	}
+	.theme svg {
+		transition: rotate 300ms ease-out;
 	}
 	.mark {
 		height: 2.1rem;
@@ -231,12 +270,25 @@
 			display: contents;
 			color: inherit;
 		}
+		/* A line that draws itself under the link; it stays under the current page. */
+		nav a {
+			padding-block: 0.3rem;
+			background: linear-gradient(currentColor, currentColor) left bottom / 0 2px no-repeat;
+			transition:
+				background-size 200ms ease-out,
+				color 150ms ease-out;
+		}
+		nav a:hover,
+		nav a[aria-current='page'] {
+			background-size: 100% 2px;
+		}
 	}
 	@media (max-width: 1080px) {
+		.site-header {
+			--spare: 0rem;
+		}
 		.bar {
-			flex-wrap: wrap;
 			gap: 1rem;
-			padding-block: 1rem;
 		}
 		.burger {
 			display: grid;
@@ -269,9 +321,11 @@
 			display: inline;
 		}
 		.menu:popover-open {
-			position: absolute;
-			inset: 4.75rem 0 auto;
+			position: fixed;
+			inset: var(--header) 0 auto;
 			width: auto;
+			max-height: calc(100dvh - var(--header));
+			overflow-y: auto;
 			margin: 0;
 			padding: 0.5rem var(--gutter) 1.5rem;
 			border: 0;

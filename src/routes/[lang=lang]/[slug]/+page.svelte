@@ -126,7 +126,12 @@
 							aria-label={t(data.lang, 'email_reroll')}
 							title={t(data.lang, 'email_reroll')}
 						>
-							<svg viewBox="0 0 24 24" aria-hidden="true">
+							<!-- One turn per click; the first roll is the page's own. -->
+							<svg
+								viewBox="0 0 24 24"
+								aria-hidden="true"
+								style:rotate="{Math.max(0, rolls - 1)}turn"
+							>
 								<path d="M20 12a8 8 0 1 1-2.35-5.65L20 8.7M20 3.7v5h-5" />
 							</svg>
 						</button>
@@ -242,6 +247,7 @@
 		color: var(--text);
 		text-decoration-color: var(--line);
 		text-underline-offset: 0.2em;
+		transition: text-decoration-color 150ms ease-out;
 	}
 	.toc a:hover {
 		text-decoration-color: var(--orange);
@@ -249,7 +255,7 @@
 	.side-toc {
 		display: none;
 	}
-	/* Same tint as the home page's join box: the page's call to action. */
+	/* Tinted: the page's call to action. */
 	.side {
 		padding: clamp(1.2rem, 3vw, 2rem);
 		border: 1px solid color-mix(in oklab, var(--orange) 35%, transparent);
@@ -379,6 +385,7 @@
 		stroke-width: 2;
 		stroke-linecap: round;
 		stroke-linejoin: round;
+		transition: rotate 450ms ease-out;
 	}
 	.email-text {
 		min-height: 0;
@@ -431,7 +438,7 @@
 			grid-column: 2;
 			grid-row: 1 / -1;
 			position: sticky;
-			top: 2rem;
+			top: calc(var(--header) + 1rem);
 			margin-block: 0;
 		}
 		.with-side:has(.side-toc) > .toc {
@@ -441,7 +448,7 @@
 		.next {
 			display: flex;
 			flex-direction: column;
-			max-height: calc(100vh - 4rem);
+			max-height: calc(100vh - var(--header) - 2rem);
 		}
 		.next img {
 			display: block;
@@ -485,7 +492,7 @@
 		.email {
 			display: flex;
 			flex-direction: column;
-			max-height: calc(100vh - 4rem);
+			max-height: calc(100vh - var(--header) - 2rem);
 			padding-block: 1.4rem;
 		}
 		.email > * {
@@ -513,7 +520,7 @@
 			position: static;
 		}
 	}
-	@media (min-width: 1100px) and (max-height: 640px) {
+	@media (min-width: 1100px) and (max-height: 650px) {
 		.with-side .side {
 			position: static;
 			max-height: none;

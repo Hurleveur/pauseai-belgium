@@ -549,6 +549,7 @@
 		color: var(--text);
 		text-decoration: none;
 		scroll-snap-align: start;
+		transition: background 150ms ease-out;
 	}
 	.resource:hover {
 		background: var(--bg-hover);
@@ -565,6 +566,12 @@
 		width: 100%;
 		height: 100%;
 		object-fit: cover;
+		transition: scale 300ms ease-out;
+	}
+	@media (prefers-reduced-motion: no-preference) {
+		.resource:is(:hover, :focus-visible) .thumb img {
+			scale: 1.04;
+		}
 	}
 	.play {
 		position: absolute;

@@ -25,6 +25,8 @@
 	/* About 70 characters of DM Sans text: its letters average well under the width of a 0, which `ch` measures. */
 	--measure: 48ch;
 	--radius-photo: 14px;
+	/* What the header covers while the page scrolls under it. */
+	--header: 3.5rem;
 
 	color-scheme: dark;
 }
@@ -65,7 +67,15 @@
 	box-sizing: border-box;
 }
 
+@media (max-width: 1080px) {
+	:root {
+		--header: 3.75rem;
+	}
+}
+
 html {
+	/* A link to a section stops below the header. */
+	scroll-padding-top: calc(var(--header) + 1.25rem);
 	-webkit-text-size-adjust: 100%;
 }
 
@@ -145,6 +155,13 @@ img {
 	text-align: center;
 	text-wrap: balance;
 	text-decoration: none;
+	transition:
+		background 150ms ease-out,
+		box-shadow 150ms ease-out,
+		scale 150ms ease-out;
+}
+.button:active {
+	scale: 0.97;
 }
 .button:hover {
 	background: #ffa940;
