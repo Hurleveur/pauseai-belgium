@@ -1,5 +1,5 @@
 ---
-title: Schrijf naar uw volksvertegenwoordigers
+title: "Schrijf naar uw volks\u00ADvertegen\u00ADwoordigers"
 lead: Belgische politici op elk niveau, van uw regionaal parlement tot het Europees Parlement, krijgen zelden reacties van kiezers over AI. Een kort persoonlijk e-mailtje is al voldoende om een begin te maken.
 description: Hoe u Belgische leden van het Europees Parlement, het federaal parlement en de gewestparlementen kunt aanschrijven over de risico’s van geavanceerde AI, met een voorbeeld van een e-mail.
 email:
