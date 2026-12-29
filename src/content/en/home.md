@@ -199,13 +199,16 @@ gallery:
     alt: A man in a flat cap and PauseAI T-shirt speaks into a megaphone.
     caption: Megaphone speeches in front of the Parliament.
 thoughts:
-  quote: In times of need, humanity comes together. We must only make sure it is not too late.
-  author: A PauseAI Belgium volunteer
-  link_label: Why we joined
+  heading: Why we joined
+  voices:
+    - name: Alexandre
+      image: /images/voice-alexandre-megaphone.jpg
+      quote: I am fascinated by AI. I experimented with it in a small lab, and with my master’s in cybersecurity it was only a matter of time before I saw how dangerous it can be in the wrong hands.
+    - name: Thomas
+      image: /images/voice-thomas.jpg
+      quote: I am a teacher and the father of two young people. I worry about their future in a world where artificial intelligence currently seems to me to represent more of a threat than an opportunity.
+  link_label: Read our stories
   link_href: /en/about/#why-we-joined
-  faces:
-    - image: /images/voice-alexandre-megaphone.jpg
-    - image: /images/voice-thomas.jpg
 join:
   heading: Worried about AI? You can make a difference.
   body: We are volunteers from all over Belgium, in Dutch, French and English. We demonstrate, hand out flyers, write to politicians and meet every week. No experience needed.

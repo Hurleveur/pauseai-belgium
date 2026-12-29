@@ -33,11 +33,10 @@ export type Home = {
 	resources: Resource[];
 	gallery: Photo[];
 	thoughts: {
-		quote: string;
-		author: string;
+		heading: string;
+		voices: { name: string; image: string; quote: string }[];
 		link_label: string;
-		link_href?: string;
-		faces?: { image: string }[];
+		link_href: string;
 	};
 	join: {
 		heading: string;

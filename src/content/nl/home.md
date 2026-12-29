@@ -199,13 +199,16 @@ gallery:
     alt: Een man met een platte pet en een PauseAI-T-shirt spreekt in een megafoon.
     caption: Toespraken via een megafoon voor het parlement.
 thoughts:
-  quote: In tijden van nood komt de mensheid samen. Wij moeten ervoor zorgen dat het niet te laat is.
-  author: Een vrijwilliger van PauseAI België
-  link_label: Waarom wij meedoen
+  heading: Waarom wij meedoen
+  voices:
+    - name: Alexandre
+      image: /images/voice-alexandre-megaphone.jpg
+      quote: AI fascineert me. Ik heb ermee geëxperimenteerd in een klein lab, en met mijn master in cyberbeveiliging was het slechts een kwestie van tijd voordat ik zag hoe gevaarlijk het in de verkeerde handen kan zijn.
+    - name: Thomas
+      image: /images/voice-thomas.jpg
+      quote: Ik ben leraar en vader van twee jongeren. Ik maak me zorgen over hun toekomst in een wereld waarin artificiële intelligentie mij op dit moment eerder een bedreiging dan een kans lijkt.
+  link_label: Lees onze verhalen
   link_href: /nl/about/#why-we-joined
-  faces:
-    - image: /images/voice-alexandre-megaphone.jpg
-    - image: /images/voice-thomas.jpg
 join:
   heading: Maakt u zich zorgen over AI? U kunt het verschil maken.
   body: Wij zijn vrijwilligers uit heel België en communiceren in het Nederlands, Frans en Engels. Wij organiseren demonstraties, delen flyers uit, schrijven brieven aan politici en komen wekelijks bijeen. Ervaring is niet vereist.
@@ -214,5 +217,5 @@ join:
   link_label: Schrijf naar uw volksvertegenwoordigers
   link_href: /nl/representatives/
 machine_translated: true
-translated_from: 4430599e81d2
+translated_from: d963c5f6050d
 ---

@@ -250,23 +250,18 @@
 	</section>
 {/if}
 
-<section class="wrap thoughts">
-	<blockquote>
-		<p>{home.thoughts.quote}</p>
-		<footer>{home.thoughts.author}</footer>
-	</blockquote>
-	{#if home.thoughts.link_href}
-		<div class="why-joined">
-			{#if home.thoughts.faces?.length}
-				<div class="faces">
-					{#each home.thoughts.faces as face (face.image)}
-						<img src={face.image} alt="" width="320" height="320" loading="lazy" />
-					{/each}
-				</div>
-			{/if}
-			<a class="button ghost" href={home.thoughts.link_href}>{home.thoughts.link_label}</a>
-		</div>
-	{/if}
+<section class="wrap thoughts" aria-labelledby="thoughts-title">
+	<h2 id="thoughts-title">{home.thoughts.heading}</h2>
+	<div class="voices">
+		{#each home.thoughts.voices as voice (voice.name)}
+			<figure>
+				<img src={voice.image} alt="" width="320" height="320" loading="lazy" />
+				<blockquote>{voice.quote}</blockquote>
+				<figcaption>{voice.name}</figcaption>
+			</figure>
+		{/each}
+	</div>
+	<a class="button ghost" href={home.thoughts.link_href}>{home.thoughts.link_label}</a>
 </section>
 
 {#if home.gallery?.length}
@@ -616,74 +611,51 @@
 		font-size: 0.95rem;
 	}
 
-	.thoughts {
+	.voices {
 		display: grid;
-		gap: 1.8rem 4rem;
+		gap: 2.5rem 4rem;
+		margin-bottom: 2rem;
 	}
-	.thoughts blockquote {
-		margin: 0;
-		max-width: 30ch;
-		font-family: var(--font-display);
-		font-weight: 700;
-		font-size: clamp(1.6rem, 3.2vw, 2.6rem);
-		line-height: 1.15;
-		letter-spacing: -0.02em;
-	}
-	.thoughts blockquote p {
-		margin-bottom: 0.4em;
-	}
-	/* The mark hangs in the margin, so the lines of the quote start level. */
-	.thoughts blockquote p::before {
-		position: absolute;
-		translate: -100%;
-		content: '“';
-		color: var(--link);
-	}
-	.thoughts blockquote p::after {
-		content: '”';
-		color: var(--link);
-	}
-	.thoughts footer {
-		font-family: var(--font-body);
-		font-weight: 400;
-		font-size: 1rem;
-		letter-spacing: 0;
-		color: var(--muted);
-	}
-
-	.why-joined {
-		display: flex;
+	.voices figure {
+		display: grid;
+		grid-template-columns: 4rem 1fr;
+		gap: 0.8rem 0.9rem;
 		align-items: center;
-		gap: 1rem;
+		margin: 0;
 	}
-	.faces {
-		display: flex;
-		flex: none;
-		gap: 0.6rem;
-	}
-	.faces img {
-		width: 4rem;
-		height: 4rem;
-		object-fit: cover;
+	.voices img {
+		width: 100%;
+		height: auto;
 		border-radius: var(--radius-photo);
 	}
-	/* Beside the quote on a wide screen, larger, with the button under them. */
+	.voices figcaption {
+		grid-area: 1 / 2;
+		font-weight: 700;
+	}
+	.voices blockquote {
+		grid-column: 1 / -1;
+		max-width: 50ch;
+		margin: 0;
+	}
+	/* Side by side on a wide screen, with room for a larger portrait beside the words. */
 	@media (min-width: 861px) {
-		.thoughts {
-			grid-template-columns: 1fr auto;
-			align-items: center;
+		.voices {
+			grid-template-columns: 1fr 1fr;
 		}
-		.why-joined {
-			display: grid;
-			gap: 1.2rem;
-			width: 19rem;
+		.voices figure {
+			grid-template-columns: 8rem 1fr;
+			grid-template-rows: auto 1fr;
+			gap: 0.5rem 1.4rem;
+			align-items: start;
 		}
-		.faces {
-			gap: 1rem;
+		.voices img {
+			grid-row: 1 / 3;
 		}
-		.faces img {
-			width: 9rem;
-			height: 9rem;
+		.voices figcaption {
+			grid-area: 2 / 2;
+		}
+		.voices blockquote {
+			grid-area: 1 / 2;
 		}
 	}
 

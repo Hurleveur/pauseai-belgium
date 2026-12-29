@@ -199,13 +199,16 @@ gallery:
     alt: Un homme portant une casquette plate et un t-shirt PauseAI s'exprime dans un mégaphone.
     caption: Discours au mégaphone devant le Parlement.
 thoughts:
-  quote: En cas de besoin, l'humanité se mobilise. Il faut simplement veiller à ce qu'il ne soit pas trop tard.
-  author: Un bénévole de PauseAI Belgium
-  link_label: Pourquoi nous nous engageons
+  heading: Pourquoi nous nous engageons
+  voices:
+    - name: Alexandre
+      image: /images/voice-alexandre-megaphone.jpg
+      quote: L’IA me fascine. Je l’ai expérimentée dans un petit laboratoire et, avec mon master en cybersécurité, ce n’était qu’une question de temps avant que je voie à quel point elle peut être dangereuse entre de mauvaises mains.
+    - name: Thomas
+      image: /images/voice-thomas.jpg
+      quote: Je suis enseignant et père de deux jeunes. Je m’inquiète pour leur avenir dans un monde où l’intelligence artificielle me semble aujourd’hui représenter davantage une menace qu’une opportunité.
+  link_label: Lire nos témoignages
   link_href: /fr/about/#why-we-joined
-  faces:
-    - image: /images/voice-alexandre-megaphone.jpg
-    - image: /images/voice-thomas.jpg
 join:
   heading: L'IA vous inquiète ? Vous pouvez faire bouger les choses.
   body: Nous sommes des bénévoles venus de toute la Belgique, et nous communiquons en néerlandais, en français et en anglais. Nous organisons des manifestations, distribuons des tracts, écrivons aux responsables politiques et nous réunissons chaque semaine. Aucune expérience n'est requise.
@@ -214,5 +217,5 @@ join:
   link_label: Écrivez à vos élus
   link_href: /fr/representatives/
 machine_translated: true
-translated_from: 4430599e81d2
+translated_from: d963c5f6050d
 ---

@@ -90,21 +90,22 @@ collections:
               - { name: alt, label: Description for screen readers, widget: string, i18n: true }
               - { name: caption, label: Caption, widget: string, i18n: true }
           - name: thoughts
-            label: Quote
+            label: Volunteers' words
             widget: object
             i18n: true
             fields:
-              - { name: quote, label: Quote, widget: text, i18n: true }
-              - { name: author, label: Author, widget: string, i18n: true }
-              - { name: link_label, label: Link text, widget: string, i18n: true }
-              - { name: link_href, label: Link, widget: string, required: false, i18n: true }
-              - name: faces
-                label: Portraits above the button
+              - { name: heading, label: Heading, widget: string, i18n: true }
+              - name: voices
+                label: Volunteers
                 widget: list
-                required: false
-                i18n: duplicate
+                i18n: true
+                summary: '{{fields.name}}'
                 fields:
-                  - { name: image, label: Photo, widget: image, i18n: duplicate }
+                  - { name: name, label: First name, widget: string, i18n: duplicate }
+                  - { name: image, label: Portrait, widget: image, i18n: duplicate }
+                  - { name: quote, label: Their words, widget: text, i18n: true }
+              - { name: link_label, label: Button text, widget: string, i18n: true }
+              - { name: link_href, label: Button link, widget: string, i18n: true }
           - name: join
             label: Join block
             widget: object
