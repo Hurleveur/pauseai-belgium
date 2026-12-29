@@ -307,20 +307,21 @@
 		/* From the viewport alone: `cover` would zoom the photo with the text, which is longer in some languages. The photo is 16:9. */
 		--photo-width: max(100vw, 100vh * 16 / 9);
 		--photo-size: var(--photo-width) calc(var(--photo-width) * 9 / 16);
+		--wash: linear-gradient(
+			90deg,
+			rgb(var(--bg-rgb) / 0.92) 0%,
+			rgb(var(--bg-rgb) / var(--hero-mid)) 45%,
+			rgb(var(--bg-rgb) / var(--hero-end)) 100%
+		);
 		background:
 			/* Under the site header, so its links stay readable over the photo. */
 			linear-gradient(
 				180deg,
 				rgb(var(--bg-rgb) / 0.95) 0%,
-				rgb(var(--bg-rgb) / 0.8) 4rem,
-				transparent 10rem
+				rgb(var(--bg-rgb) / 0.92) 3.5rem,
+				transparent 9rem
 			),
-			linear-gradient(
-				90deg,
-				rgb(var(--bg-rgb) / 0.92) 0%,
-				rgb(var(--bg-rgb) / var(--hero-mid)) 45%,
-				rgb(var(--bg-rgb) / var(--hero-end)) 100%
-			),
+			var(--wash),
 			linear-gradient(0deg, var(--bg) 0%, transparent 16rem),
 			linear-gradient(0deg, var(--bg) 0%, transparent 25%) center top / var(--photo-size) no-repeat,
 			var(--hero) center top / var(--photo-size) no-repeat;
@@ -388,6 +389,14 @@
 		color: var(--link);
 		font-weight: 600;
 		font-size: 0.9rem;
+	}
+	.hero h1,
+	.lead,
+	.hero-events h2 {
+		text-shadow:
+			0 0 0.25rem rgb(var(--bg-rgb) / 0.7),
+			0 0 0.9rem rgb(var(--bg-rgb) / 0.7),
+			0 0 2rem rgb(var(--bg-rgb) / 0.5);
 	}
 	.hero h1 {
 		max-width: 18ch;
@@ -730,6 +739,30 @@
 
 	/* The title block is as tall as three full-size lines in every language, and the lead keeps room for its longest translation, so the title starts and ends at the same height. The width, in em, gives each title its line count at any window size. */
 	@media (min-width: 861px) {
+		/* Side by side, one even tint covers the photo; the text blocks add a light wash that fades out slowly, so no part of the photo looks lit. */
+		.hero {
+			--wash: linear-gradient(rgb(var(--bg-rgb) / 0.32) 0 0);
+			isolation: isolate;
+			overflow: clip;
+		}
+		.hero-inner > * {
+			position: relative;
+		}
+		.hero-inner > ::before {
+			content: '';
+			position: absolute;
+			z-index: -1;
+			pointer-events: none;
+		}
+		.hero-inner > :first-child::before {
+			inset: -100vh -24rem -100vh -100vw;
+			background: linear-gradient(270deg, transparent, rgb(var(--bg-rgb) / 0.5) 36rem);
+		}
+		.hero-events::before {
+			inset: -12rem -100vw -100vh -24rem;
+			background: linear-gradient(transparent, rgb(var(--bg-rgb) / 0.8) 24rem);
+			mask-image: linear-gradient(90deg, transparent, #000 24rem);
+		}
 		.hero-inner {
 			padding-top: 7.5rem;
 		}
