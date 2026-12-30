@@ -78,7 +78,7 @@ Rather than standing by or simply voicing my concerns, I have chosen to join Pau
 ## How to start
 
 1. **Sign up** with the [PauseAI volunteer form](https://pauseai.info/join) and choose Belgium. We will contact you.
-2. **Join a weekly call or come to an event.** Our calls and events in Belgium are on [the PauseAI Belgium calendar](https://luma.com/PauseAI.be); protests and online events from all chapters are on [the PauseAI worldwide calendar](https://lu.ma/PauseAI). Organising an AI event in Belgium yourself? Submit it to [our calendar](https://luma.com/PauseAI.be) and we will add it.
+2. **Join a weekly call or come to an event.** Our calls and events in Belgium are on [the PauseAI Belgium calendar](https://luma.com/PauseAI.be); protests and online events from all chapters are on [the PauseAI worldwide calendar](https://lu.ma/PauseAI). [The AI safety events calendar](https://aisafetyevents.com) lists events by other organisations too. Organising an AI event in Belgium yourself? Submit it to [our calendar](https://luma.com/PauseAI.be) and we will add it.
 3. **Follow us** on [Instagram](https://www.instagram.com/pauseaibelgium/).
 
 Questions? Write to [belgium@pauseai.info](mailto:belgium@pauseai.info). To find something to do, see [our projects](/en/projects/). Interested in politics? See [how to write to your representatives](/en/representatives/). More [about us](/en/about/).

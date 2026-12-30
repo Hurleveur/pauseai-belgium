@@ -105,6 +105,9 @@
 					>{t(lang, 'cal_global')}</a
 				>
 			</p>
+			<p class="e-submit">
+				<a href={data.calendars.aiSafety} rel="noopener">{t(lang, 'cal_ai_safety')}</a>
+			</p>
 			<!-- Luma's calendar page has a Submit Event button; we approve each one there. -->
 			<p class="e-submit">
 				{t(lang, 'events_submit')}
