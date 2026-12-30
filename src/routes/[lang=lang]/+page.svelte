@@ -86,10 +86,17 @@
 				<ul>
 					{#each data.events as e (e.title + e.start)}
 						<li>
-							<a href={e.url || data.calendars.chapter} rel="noopener">
+							<a
+								class:ours={e.organiser === undefined}
+								href={e.url || data.calendars.chapter}
+								rel="noopener"
+							>
 								<time datetime={e.start}>{when(e.start)}</time>
 								<span class="e-title">{e.title}</span>
 								<span class="e-where">{where(e.location)}</span>
+								{#if e.organiser}
+									<span class="e-where">{t(lang, 'event_by')} {e.organiser}</span>
+								{/if}
 							</a>
 						</li>
 					{/each}
@@ -364,6 +371,10 @@
 		backdrop-filter: blur(8px);
 		color: var(--text);
 		text-decoration: none;
+	}
+	/* PauseAI's own events; the others name their organiser. */
+	.hero-events li a.ours {
+		border: 2px solid var(--orange);
 	}
 	.hero-events li a:hover {
 		background: var(--bg-hover);

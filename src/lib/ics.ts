@@ -1,4 +1,11 @@
-export type CalEvent = { title: string; start: string; location: string; url: string };
+export type CalEvent = {
+	title: string;
+	start: string;
+	location: string;
+	url: string;
+	/** Set only when another group runs the event; null when its name is unknown. */
+	organiser?: string | null;
+};
 
 const unescape = (s: string) => s.replace(/\\n/gi, '\n').replace(/\\([,;\\])/g, '$1');
 

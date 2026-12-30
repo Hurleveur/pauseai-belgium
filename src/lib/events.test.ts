@@ -38,6 +38,7 @@ const listed = (over: object) => ({
 	city: 'Brussels',
 	country: 'Belgium',
 	applyBy: '2027-01-21',
+	organizer: 'FAR.AI',
 	url: 'https://www.far.ai/events/tiap-brussels-2027',
 	...over
 });
@@ -50,15 +51,27 @@ test('aisafetyevents.com: exact start when known, else the day', () => {
 			title: 'Technical Innovations for AI Policy (TIAP) Brussels Conference 2027',
 			start: '2027-02-04',
 			location: 'Brussels, Belgium',
-			url: 'https://www.far.ai/events/tiap-brussels-2027'
+			url: 'https://www.far.ai/events/tiap-brussels-2027',
+			organiser: 'FAR.AI'
 		},
 		{
 			title: 'Technical Innovations for AI Policy (TIAP) Brussels Conference 2027',
 			start: '2027-02-04T08:00:00Z',
 			location: 'Belgium',
-			url: 'https://www.far.ai/events/tiap-brussels-2027'
+			url: 'https://www.far.ai/events/tiap-brussels-2027',
+			organiser: 'FAR.AI'
 		}
 	]);
+});
+
+test('aisafetyevents.com: only events by other groups carry an organiser', () => {
+	const events = ['PauseAI Belgium', null, 'WISE Brussels'].map((organizer) =>
+		listed({ organizer })
+	);
+	assert.deepEqual(
+		parseListed({ events }, now).map((e) => e.organiser),
+		[undefined, null, 'WISE Brussels']
+	);
 });
 
 test('aisafetyevents.com: leaves out cancelled, closed and unsafe entries', () => {

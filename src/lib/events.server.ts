@@ -29,6 +29,7 @@ type Listed = {
 	city: string | null;
 	country: string | null;
 	applyBy: string | null;
+	organizer: string | null;
 	url: string;
 };
 
@@ -44,7 +45,8 @@ export function parseListed(json: { events: Listed[] }, now: Date): CalEvent[] {
 			title: e.title,
 			start: e.startsAt ?? e.startDate,
 			location: [e.city, e.country].filter(Boolean).join(', '),
-			url: e.url
+			url: e.url,
+			...(!/pause\s?ai/i.test(e.organizer ?? '') && { organiser: e.organizer })
 		}));
 }
 
