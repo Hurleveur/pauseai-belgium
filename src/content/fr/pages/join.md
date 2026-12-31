@@ -20,7 +20,7 @@ band:
   alt: "Une femme vêtue d'une veste en jean s'exprime dans un mégaphone sous un ciel bleu limpide."
   caption: 'Discours prononcés sur la place du Luxembourg, le 21 septembre 2026.'
 machine_translated: true
-translated_from: a781692d2a83
+translated_from: 081a7845dd19
 ---
 
 PauseAI Belgium est une section couvrant l’ensemble du pays, qui travaille en néerlandais, en français et en anglais. Nous sommes pacifiques et non violents. Nous ne sommes pas contre l’IA : nous utilisons nous-mêmes des outils d’IA. Nous souhaitons uniquement une pause concernant les systèmes les plus puissants et les moins bien compris.
@@ -80,7 +80,7 @@ Plutôt que de rester spectateur ou de me contenter d’exprimer mes inquiétude
 ## Comment commencer
 
 1. **Inscrivez-vous** via le [formulaire de bénévolat de PauseAI](https://pauseai.info/join) et sélectionnez la Belgique. Nous vous contacterons.
-2. **Participez à une réunion hebdomadaire ou venez à un événement.** Nos réunions et événements en Belgique figurent sur [le calendrier de PauseAI Belgium](https://luma.com/PauseAI.be) ; les manifestations et les événements en ligne organisés par toutes les sections sont répertoriés sur [le calendrier mondial de PauseAI](https://lu.ma/PauseAI). Vous organisez vous-même un événement consacré à l'IA en Belgique ? Signalez-le-nous et nous l'ajouterons à [notre calendrier](https://luma.com/PauseAI.be).
+2. **Participez à une visioconférence hebdomadaire ou venez à un événement.** Nos visioconférences et événements en Belgique figurent sur [le calendrier de PauseAI Belgium](https://luma.com/PauseAI.be) ; les manifestations et les événements en ligne organisés par toutes les sections sont répertoriés sur [le calendrier mondial de PauseAI](https://lu.ma/PauseAI). [Le calendrier des événements consacrés à la sécurité de l’IA](https://aisafetyevents.com) répertorie également les événements organisés par d’autres organisations. Vous organisez vous-même un événement consacré à l’IA en Belgique ? Signalez-le-nous et nous l’ajouterons à [notre calendrier](https://luma.com/PauseAI.be).
 3. **Suivez-nous** sur [Instagram](https://www.instagram.com/pauseaibelgium/).
 
 Des questions ? Écrivez à [belgium@pauseai.info](mailto:belgium@pauseai.info). Pour trouver une activité, consultez [nos projets](/fr/projects/). La politique vous intéresse ? Découvrez [comment écrire à vos élus](/fr/representatives/). En savoir plus [sur nous](/fr/about/).

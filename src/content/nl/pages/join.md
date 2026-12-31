@@ -20,7 +20,7 @@ band:
   alt: 'Een vrouw in een spijkerjasje spreekt onder een strakblauwe hemel door een megafoon.'
   caption: 'Toespraken op de Place du Luxembourg, 21 september 2026.'
 machine_translated: true
-translated_from: a781692d2a83
+translated_from: 081a7845dd19
 ---
 
 PauseAI Belgium is één afdeling voor het hele land en werkt in het Nederlands, Frans en Engels. Wij zijn vreedzaam en geweldloos. Wij zijn niet tegen AI: wij maken zelf gebruik van AI-tools. Wij willen alleen een pauze voor de krachtigste en minst begrepen systemen.
@@ -80,7 +80,7 @@ In plaats van toe te kijken of alleen mijn bezorgdheid te uiten, heb ik ervoor g
 ## Aan de slag
 
 1. **Meld u aan** via het [PauseAI-vrijwilligersformulier](https://pauseai.info/join) en kies voor België. Wij nemen dan contact met u op.
-2. **Neem deel aan een wekelijks telefoongesprek of kom naar een evenement.** Onze telefoongesprekken en evenementen in België staan vermeld op [de kalender van PauseAI Belgium](https://luma.com/PauseAI.be); protesten en online-evenementen van alle afdelingen staan vermeld op [de wereldwijde kalender van PauseAI](https://lu.ma/PauseAI). Organiseert u zelf een AI-evenement in België? Meld het aan bij [onze kalender](https://luma.com/PauseAI.be) en wij zullen het toevoegen.
+2. **Neem deel aan een wekelijks telefoongesprek of kom naar een evenement.** Onze telefoongesprekken en evenementen in België staan vermeld op [de kalender van PauseAI Belgium](https://luma.com/PauseAI.be); protesten en online-evenementen van alle afdelingen staan op [de wereldwijde kalender van PauseAI](https://lu.ma/PauseAI). [De evenementenkalender voor AI-veiligheid](https://aisafetyevents.com) bevat ook evenementen van andere organisaties. Organiseert u zelf een AI-evenement in België? Meld het aan bij [onze kalender](https://luma.com/PauseAI.be) en wij zullen het toevoegen.
 3. **Volg ons** op [Instagram](https://www.instagram.com/pauseaibelgium/).
 
 Heeft u vragen? Schrijf dan naar [belgium@pauseai.info](mailto:belgium@pauseai.info). Wilt u iets ondernemen? Bekijk dan [onze projecten](/nl/projects/). Bent u geïnteresseerd in politiek? Lees dan [hoe u uw volksvertegenwoordigers kunt aanschrijven](/nl/representatives/). Meer [over ons](/nl/about/).
