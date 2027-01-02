@@ -20,7 +20,7 @@ band:
   alt: "Une femme vêtue d'une veste en jean s'exprime dans un mégaphone sous un ciel bleu limpide."
   caption: 'Discours prononcés sur la place du Luxembourg, le 21 septembre 2026.'
 machine_translated: true
-translated_from: 081a7845dd19
+translated_from: e9033cb091c2
 ---
 
 PauseAI Belgium est une section couvrant l’ensemble du pays, qui travaille en néerlandais, en français et en anglais. Nous sommes pacifiques et non violents. Nous ne sommes pas contre l’IA : nous utilisons nous-mêmes des outils d’IA. Nous souhaitons uniquement une pause concernant les systèmes les plus puissants et les moins bien compris.
@@ -87,7 +87,8 @@ Des questions ? Écrivez à [belgium@pauseai.info](mailto:belgium@pauseai.info).
 
 ## Par vous-même, dès aujourd’hui
 
-- Signez la [déclaration sur la superintelligence](https://superintelligence-statement.org/).
 - Parlez-en à vos amis et à votre famille. Beaucoup de gens ignorent encore ce qui se passe.
+- Signez la [Déclaration sur la superintelligence](https://superintelligence-statement.org/) et la [Déclaration pour une IA au service de l’humanité](https://stoptheracetoreplace.org), une campagne menée par Ekō. Les signatures montrent aux responsables politiques combien de personnes se sentent concernées, mais elles ne suffiront pas à elles seules à mettre un terme à cette course effrénée.
+- Participez à la prochaine réunion en ligne de PauseAI Belgium : [la date et le lien figurent sur notre calendrier](https://luma.com/PauseAI.be).
 - Écrivez à vos représentants au Parlement européen, au Parlement fédéral ou au Parlement régional : [voici comment procéder, avec un exemple d'e-mail](/fr/representatives/).
 - [Faites un don à PauseAI](https://pauseai.info/donate).

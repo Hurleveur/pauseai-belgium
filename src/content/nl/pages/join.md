@@ -20,7 +20,7 @@ band:
   alt: 'Een vrouw in een spijkerjasje spreekt onder een strakblauwe hemel door een megafoon.'
   caption: 'Toespraken op de Place du Luxembourg, 21 september 2026.'
 machine_translated: true
-translated_from: 081a7845dd19
+translated_from: e9033cb091c2
 ---
 
 PauseAI Belgium is één afdeling voor het hele land en werkt in het Nederlands, Frans en Engels. Wij zijn vreedzaam en geweldloos. Wij zijn niet tegen AI: wij maken zelf gebruik van AI-tools. Wij willen alleen een pauze voor de krachtigste en minst begrepen systemen.
@@ -87,7 +87,8 @@ Heeft u vragen? Schrijf dan naar [belgium@pauseai.info](mailto:belgium@pauseai.i
 
 ## Op eigen initiatief, vandaag nog
 
-- Onderteken de [verklaring over superintelligentie](https://superintelligence-statement.org/).
 - Praat erover met vrienden en familie. Veel mensen weten nog steeds niet wat er gaande is.
+- Onderteken de [Verklaring over superintelligentie](https://superintelligence-statement.org/) en de [Pro-Human AI-verklaring](https://stoptheracetoreplace.org), een campagne van Ekō. Handtekeningen laten politici zien hoeveel mensen zich hier zorgen over maken, maar zullen de wedloop op zichzelf niet tot stilstand brengen.
+- Neem deel aan de volgende onlinebijeenkomst van PauseAI Belgium: [de datum en de link vindt u op onze kalender](https://luma.com/PauseAI.be).
 - Schrijf naar uw volksvertegenwoordigers in het Europees, federaal of regionaal parlement: [hier leest u hoe u dat kunt doen, met een voorbeeld van een e-mail](/nl/representatives/).
 - [Doneer aan PauseAI](https://pauseai.info/donate).
