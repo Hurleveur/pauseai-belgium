@@ -85,7 +85,8 @@ Questions? Write to [belgium@pauseai.info](mailto:belgium@pauseai.info). To find
 
 ## On your own, today
 
-- Sign the [Statement on Superintelligence](https://superintelligence-statement.org/).
 - Talk about it with friends and family. Many people still do not know what is happening.
+- Sign the [Statement on Superintelligence](https://superintelligence-statement.org/) and the [Pro-Human AI Declaration](https://stoptheracetoreplace.org), a campaign run by Ekō. Signatures show politicians how many people care, but they will not stop the race on their own.
+- Join the next PauseAI Belgium online meeting: [the date and link are on our calendar](https://luma.com/PauseAI.be).
 - Write to your representatives, in the European, federal or regional parliament: [here is how, with an example email](/en/representatives/).
 - [Donate to PauseAI](https://pauseai.info/donate).
